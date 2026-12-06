@@ -1,0 +1,10 @@
+{
+  "remote_backup": "/home/ray/dase7503_backups/round2_capture_i631o44y",
+  "sha256": "bad5e61ce62e3ea1fd8db08a337a5b4708b1a3497bb8f1237db0e7797c377674",
+  "entries": 1160,
+  "stable": true,
+  "verified_entries": 1160,
+  "run": "run_20261125T232123_751188Z",
+  "result": "operator_aborted_while_waiting_for_END",
+  "source_commit": "4b9d5a184f1b060f446c4ed4d3e9ddcf2054a27a"
+}

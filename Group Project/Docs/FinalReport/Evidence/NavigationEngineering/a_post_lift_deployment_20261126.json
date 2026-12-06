@@ -1,0 +1,17 @@
+{
+  "release": "2a606147cd1f05cc",
+  "previous_release": "f71584140a7964a0",
+  "ros_packages_built": 6,
+  "pi_decision_tests": 113,
+  "plan_generation_check": true,
+  "source_install_verified": true,
+  "source_hashes": {
+    "ros_ws/src/decision/decision/mission.py": "a68f9a82395e0274614399a49a3f8139f314dc49d1d0d8f07fadaabb59b4d588",
+    "tools/full_mission/plan.json": "5de0368ce4170c73424c7b9e8118eee2a3044b347a9016dfe69ec56bea34eb96"
+  },
+  "full_stack": "inactive",
+  "full_run": "inactive",
+  "firmware_changed": false,
+  "motion_or_lift_sent": false,
+  "next_step": "prepare then run from restored START/rack layout by operator"
+}

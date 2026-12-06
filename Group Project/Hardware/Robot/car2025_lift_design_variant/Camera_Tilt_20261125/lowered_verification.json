@@ -1,0 +1,149 @@
+{
+  "parts": [
+    {
+      "file": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\adapter 15 degree lowered 5mm.SLDPRT",
+      "lowering_mm": 5,
+      "solid_count": 1,
+      "size_xyz_mm": [
+        30.0,
+        53.0,
+        22.992767397037333
+      ],
+      "vertical_height_mm": 53.0,
+      "tilt_from_vertical_deg": 15,
+      "normal_wall_thickness_mm": 2.999999999999999,
+      "camera_holes_D2p2_centres_m": [
+        [
+          0.0045,
+          -0.04913629669484373,
+          0.01603527618041008
+        ],
+        [
+          0.0045,
+          -0.03706222386623038,
+          0.01927051424419159
+        ],
+        [
+          0.0255,
+          -0.04913629669484373,
+          0.01603527618041008
+        ],
+        [
+          0.0255,
+          -0.03706222386623038,
+          0.01927051424419159
+        ]
+      ],
+      "camera_pitch_mm": [
+        21,
+        12.5
+      ],
+      "base_holes_xz_m": [
+        [
+          0.005,
+          0.0045
+        ],
+        [
+          0.025,
+          0.0045
+        ]
+      ],
+      "sketches": [
+        [
+          "Side_profile_15deg_H53_T3",
+          3
+        ],
+        [
+          "Openings_keep_8mm_rails_and_10mm_crossbar",
+          3
+        ],
+        [
+          "Original_base_holes_D2p6_P20",
+          3
+        ],
+        [
+          "Camera_4x_D2p2_P21x12p5",
+          3
+        ]
+      ],
+      "feature_errors": [],
+      "saved_file_bytes": 148666,
+      "upper_segment_length_mm": 31.05828541230249,
+      "upper_segment_vertical_translation_mm": 5,
+      "four_camera_holes_pure_vertical_translation_verified": true
+    },
+    {
+      "file": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\adapter 15 degree lowered 10mm.SLDPRT",
+      "lowering_mm": 10,
+      "solid_count": 1,
+      "size_xyz_mm": [
+        30.0,
+        48.0,
+        22.980732879983375
+      ],
+      "vertical_height_mm": 48.0,
+      "tilt_from_vertical_deg": 15,
+      "normal_wall_thickness_mm": 3.0000000000000027,
+      "camera_holes_D2p2_centres_m": [
+        [
+          0.0045,
+          -0.04413629669484372,
+          0.016035276180410087
+        ],
+        [
+          0.0045,
+          -0.03206222386623036,
+          0.019270514244191597
+        ],
+        [
+          0.0255,
+          -0.04413629669484372,
+          0.016035276180410087
+        ],
+        [
+          0.0255,
+          -0.03206222386623036,
+          0.019270514244191597
+        ]
+      ],
+      "camera_pitch_mm": [
+        21,
+        12.5
+      ],
+      "base_holes_xz_m": [
+        [
+          0.005,
+          0.0045
+        ],
+        [
+          0.025,
+          0.0045
+        ]
+      ],
+      "sketches": [
+        [
+          "Side_profile_15deg_H48_T3",
+          3
+        ],
+        [
+          "Openings_keep_8mm_rails_and_10mm_crossbar",
+          3
+        ],
+        [
+          "Original_base_holes_D2p6_P20",
+          3
+        ],
+        [
+          "Camera_4x_D2p2_P21x12p5",
+          3
+        ]
+      ],
+      "feature_errors": [],
+      "saved_file_bytes": 149685,
+      "upper_segment_length_mm": 31.058285412302492,
+      "upper_segment_vertical_translation_mm": 10,
+      "four_camera_holes_pure_vertical_translation_verified": true
+    }
+  ],
+  "originals_unchanged": true
+}

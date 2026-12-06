@@ -1,0 +1,21 @@
+2026-11-24 整车实跑准备
+
+用户已确认：场地与 11 月 20 日实测完全相同，D 货架已恢复原位。最后报告仍在搬车或摆放中；尚未确认已到起点。
+用户要求使用今天新增锁舵保持的升降版本，不继续排查树莓派电压。
+
+已完成
+1. 真实 MS200 /scan 读取两轮通过，约 10 Hz；第二轮重启后 32 帧。
+2. 对比发现 Pi 的 control.py、lift.py、lift_client.py、两项测试文件及 decision/mission.py 落后于本地锁舵版本，已同步这 6 个文件。
+3. 备份：/home/ray/dase7503-backups/field_hold_sync_20261124_063601/source_before.tar.gz。
+4. 本地 47 项桥/升降/客户端测试全部通过；Pi 上 dase7503_chassis_bridge、decision 两包重新构建成功。
+5. ROS_DOMAIN_ID=84 的实际静止接口检查通过：v5 身份、READY、motion_enabled=false、无锁存故障、升降反馈 fresh=true，收到 60 条轮速、115 条升降状态、69 条 odom。测试进程已停止，没有发送运动或升降请求。
+6. 板端身份为 DASE7503-PI-KEYS-5 READY。本地已有今日锁舵 v5 烧录与短暂带载保持记录，本次没有重新烧录或执行抬升。
+
+当前入口及缺项
+相机和独立扫码落盘服务使用 domain 75、LOCALHOST。整车程序是 decision/run_mission；运行前需确认各模块使用同一域。
+实测地图存在：/home/ray/dase7503_field_mapping/maps/field_rescan_20261120_175620.yaml。
+/home/ray/field_plan.json 尚不存在，需要用经确认的地图坐标生成扫码、进架、投放、退出和 END 目标。
+旧 field_trial 使用 competition_car1 仿真参考地图，旧目标不能直接当成 field_rescan 坐标。旧初始位姿提示不得自动沿用。
+旧流程含人工搬架与模拟扫码，不能作为自动升降整车入口。
+尚未完成今天的起点定位、第一段实车短行程、实际进架/载货轮廓及完整任务验收。
+下一步：用户将车放到蓝色起点、车头朝内并确认平台低位后，先检查定位和路径，再决定运动。

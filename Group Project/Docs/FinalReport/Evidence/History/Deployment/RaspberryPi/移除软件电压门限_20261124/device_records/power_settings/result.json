@@ -1,0 +1,53 @@
+{
+  "on_battery": {
+    "returncode": 0,
+    "stdout": "b false",
+    "stderr": ""
+  },
+  "before": {
+    "sleep-inactive-ac-type": {
+      "returncode": 0,
+      "stdout": "'nothing'",
+      "stderr": ""
+    },
+    "sleep-inactive-battery-type": {
+      "returncode": 0,
+      "stdout": "'suspend'",
+      "stderr": ""
+    },
+    "sleep-inactive-ac-timeout": {
+      "returncode": 0,
+      "stdout": "3600",
+      "stderr": ""
+    },
+    "sleep-inactive-battery-timeout": {
+      "returncode": 0,
+      "stdout": "900",
+      "stderr": ""
+    }
+  },
+  "after": {
+    "sleep-inactive-ac-type": {
+      "returncode": 0,
+      "stdout": "'nothing'",
+      "stderr": ""
+    },
+    "sleep-inactive-battery-type": {
+      "returncode": 0,
+      "stdout": "'nothing'",
+      "stderr": ""
+    },
+    "sleep-inactive-ac-timeout": {
+      "returncode": 0,
+      "stdout": "3600",
+      "stderr": ""
+    },
+    "sleep-inactive-battery-timeout": {
+      "returncode": 0,
+      "stdout": "900",
+      "stderr": ""
+    }
+  },
+  "uptime": "440.73 1493.03",
+  "current_kernel_voltage_events": []
+}

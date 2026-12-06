@@ -1,0 +1,13 @@
+﻿新版归档：navigation_front_qr_adaptive_20261119.tgz
+SHA256：a7ddad57643d4cb360686051f0fa1e669ede7cff8561973bb44e09350d0139ae
+已与 Ubuntu 内生成的归档校验一致。
+
+95.184秒固定倒穿版：front_qr_reverse95_backup.tgz
+SHA256：7199d2a5877820cbef00458a241ef45cdecef2bace19f5aa1f2acbe7cf0ec38b
+
+新版两次验证：optimized_20261119_021123、optimized_20261119_021837。
+两次运行源文件校验一致；归档前再次核对运行核心文件，无改动。
+旧约135秒版及95.184秒版源文件校验未变化。
+
+归档包含本版工程、原始试验记录和新文档，不是整个Ubuntu虚拟机。
+已有地图、STEP网格资源及ROS软件仍由原有工程位置提供；迁移到其他电脑需一并带走原资源及安装依赖。

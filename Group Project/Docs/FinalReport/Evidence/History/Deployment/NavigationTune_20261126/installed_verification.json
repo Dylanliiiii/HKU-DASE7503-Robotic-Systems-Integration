@@ -1,0 +1,20 @@
+{
+  "all_packaged_hashes_match": true,
+  "files_checked": 254,
+  "previous_executed_sources_unchanged": true,
+  "mission_file": "/home/ray/dase7503_offline_timing/round6-ALLWZTTV/installations/build-RjPO9CPI/build/decision/decision/mission.py",
+  "docking_file": "/home/ray/dase7503_offline_timing/round6-ALLWZTTV/installations/build-RjPO9CPI/build/decision/decision/docking.py",
+  "profile": {
+    "linear": 0.7,
+    "angular": 1.6,
+    "d_scan_angular": 1.8,
+    "linear_accel": 0.6,
+    "angular_accel": 0.8,
+    "trajectory_time": 1.0,
+    "wheel_limit": 30.76
+  },
+  "plan_valid": true,
+  "services_not_started": true,
+  "main_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source",
+  "install": "/home/ray/dase7503_offline_timing/round6-ALLWZTTV/installations/build-RjPO9CPI/install"
+}

@@ -1,0 +1,53 @@
+{
+  "wait_event": {
+    "event": "WAIT_QR",
+    "timestamp": "2026-11-25T15:31:43.972916+00:00",
+    "rehearsal": false,
+    "expected": "END",
+    "after_image_stamp_ns": 1795620703972767382
+  },
+  "qr_event": {
+    "event": "QR_SAVED",
+    "timestamp": "2026-11-25T15:32:21.006953+00:00",
+    "rehearsal": false,
+    "expected": "END",
+    "raw_text": "END",
+    "kind": "end",
+    "rack": "",
+    "team_token": "",
+    "image_stamp_ns": 1795620740853505673,
+    "image_time_utc": "2026-11-25T15:32:20.853+00:00",
+    "simulated": false
+  },
+  "odom_at_wait": [
+    1795620703.9485056,
+    [
+      -0.6707010690525332,
+      -1.6635659749050682,
+      -0.6744309228871237
+    ]
+  ],
+  "odom_at_successful_image": [
+    1795620740.9061754,
+    [
+      -0.5998485070232648,
+      -1.6979275837910388,
+      -0.8184205861766558
+    ]
+  ],
+  "map_at_wait": [
+    1.6295812479339855,
+    0.09599171461508982,
+    1.0390435960044526
+  ],
+  "map_at_successful_image": [
+    1.6514992480159456,
+    0.17269367849536432,
+    0.896590445610461
+  ],
+  "body_forward_displacement_m": 0.07679748239562129,
+  "body_lateral_displacement_m": 0.017405528117181376,
+  "yaw_change_deg": -8.249999999999996,
+  "wait_s": 37.0340371131897,
+  "limitation": "Wheel encoders do not necessarily record a hand-carried displacement; map difference also contains localization correction."
+}

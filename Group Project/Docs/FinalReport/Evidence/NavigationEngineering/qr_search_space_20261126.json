@@ -1,0 +1,2184 @@
+{
+  "passed": true,
+  "run": "run_20261125T163315_831974Z",
+  "cases": 216,
+  "footprint_padding_m": 0.01,
+  "search_distance_m": 0.02,
+  "tracking_allowance_m": 0.003,
+  "pose_offsets_m": [
+    -0.03,
+    0.0,
+    0.03
+  ],
+  "yaw_offsets_rad": [
+    -0.04,
+    0.0,
+    0.04
+  ],
+  "results": [
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.43500000000000005,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.43500000000000005,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.43500000000000005,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.465,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.465,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.465,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.495,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.495,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.023,
+        0.495,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.43500000000000005,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.43500000000000005,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.43500000000000005,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.465,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.465,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.465,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.495,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.495,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.053,
+        0.495,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.43500000000000005,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.43500000000000005,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.43500000000000005,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.465,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.465,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.465,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.495,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.495,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "nominal",
+      "origin": [
+        1.083,
+        0.495,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.423738372775593,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.423738372775593,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.423738372775593,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.45373837277559304,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.45373837277559304,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.45373837277559304,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.48373837277559306,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.48373837277559306,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0364736073614507,
+        0.48373837277559306,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.423738372775593,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.423738372775593,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.423738372775593,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.45373837277559304,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.45373837277559304,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.45373837277559304,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.48373837277559306,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.48373837277559306,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0664736073614507,
+        0.48373837277559306,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.423738372775593,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.423738372775593,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.423738372775593,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.45373837277559304,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.45373837277559304,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.45373837277559304,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.48373837277559306,
+        -0.044303284939771835
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.48373837277559306,
+        -0.004303284939771834
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "A",
+      "origin_kind": "recorded",
+      "origin": [
+        1.0964736073614507,
+        0.48373837277559306,
+        0.03569671506022817
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.405,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.405,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.405,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.375,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.375,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.375,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.345,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.345,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.31100000000000005,
+        -0.345,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.405,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.405,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.405,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.375,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.375,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.375,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.345,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.345,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.341,
+        -0.345,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.405,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.405,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.405,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.375,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.375,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.375,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.345,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.345,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "nominal",
+      "origin": [
+        0.371,
+        -0.345,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.38711152182668773,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.38711152182668773,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.38711152182668773,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.3571115218266877,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.3571115218266877,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.3571115218266877,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.3271115218266877,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.3271115218266877,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.3456336653275296,
+        -0.3271115218266877,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.38711152182668773,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.38711152182668773,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.38711152182668773,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.3571115218266877,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.3571115218266877,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.3571115218266877,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.3271115218266877,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.3271115218266877,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.37563366532752956,
+        -0.3271115218266877,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.38711152182668773,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.38711152182668773,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.38711152182668773,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.3571115218266877,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.3571115218266877,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.3571115218266877,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.3271115218266877,
+        -0.05338496002796508
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.3271115218266877,
+        -0.013384960027965076
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "B",
+      "origin_kind": "recorded",
+      "origin": [
+        0.40563366532752954,
+        -0.3271115218266877,
+        0.026615039972034925
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.7150000000000001,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.7150000000000001,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.7150000000000001,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.685,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.685,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.685,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.655,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.655,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.817,
+        -0.655,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.7150000000000001,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.7150000000000001,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.7150000000000001,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.685,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.685,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.685,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.655,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.655,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.847,
+        -0.655,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.7150000000000001,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.7150000000000001,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.7150000000000001,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.685,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.685,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.685,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.655,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.655,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "nominal",
+      "origin": [
+        0.877,
+        -0.655,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.6972767089055041,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.6972767089055041,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.6972767089055041,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.6672767089055041,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.6672767089055041,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.6672767089055041,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.637276708905504,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.637276708905504,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8312813765850325,
+        -0.637276708905504,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.6972767089055041,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.6972767089055041,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.6972767089055041,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.6672767089055041,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.6672767089055041,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.6672767089055041,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.637276708905504,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.637276708905504,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8612813765850326,
+        -0.637276708905504,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.6972767089055041,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.6972767089055041,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.6972767089055041,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.6672767089055041,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.6672767089055041,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.6672767089055041,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.637276708905504,
+        -0.04478713861441216
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.637276708905504,
+        -0.004787138614412156
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "C",
+      "origin_kind": "recorded",
+      "origin": [
+        0.8912813765850326,
+        -0.637276708905504,
+        0.035212861385587844
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.575,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.575,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.575,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.605,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.605,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.605,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.635,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.635,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.217,
+        0.635,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.575,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.575,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.575,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.605,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.605,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.605,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.635,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.635,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.247,
+        0.635,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.575,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.575,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.575,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.605,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.605,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.605,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.635,
+        -0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.635,
+        0.0
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "nominal",
+      "origin": [
+        0.277,
+        0.635,
+        0.04
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.5529371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.5529371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.5529371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.5829371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.5829371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.5829371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.6129371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.6129371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.22752441123904524,
+        0.6129371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.5529371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.5529371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.5529371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.5829371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.5829371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.5829371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.6129371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.6129371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.25752441123904524,
+        0.6129371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.5529371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.5529371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.5529371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.5829371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.5829371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.5829371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.6129371873549567,
+        -0.04856820493586907
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.6129371873549567,
+        -0.008568204935869073
+      ],
+      "samples": 11
+    },
+    {
+      "rack": "D",
+      "origin_kind": "recorded",
+      "origin": [
+        0.28752441123904526,
+        0.6129371873549567,
+        0.03143179506413093
+      ],
+      "samples": 11
+    }
+  ],
+  "limitations": [
+    "Recorded map poses use latest TF by bag arrival and are not external ground truth.",
+    "Offline geometry only: QR image quality and real focus recovery remain untested."
+  ]
+}

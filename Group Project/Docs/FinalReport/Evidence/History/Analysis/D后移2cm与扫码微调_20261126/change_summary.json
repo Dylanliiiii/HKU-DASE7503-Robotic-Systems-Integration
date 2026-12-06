@@ -1,0 +1,63 @@
+{
+  "run": "run_20261125T163315_831974Z",
+  "qr_waits": [
+    {
+      "code": "START",
+      "wait_seconds": 0.255184
+    },
+    {
+      "code": "RACKA",
+      "wait_seconds": 0.281102
+    },
+    {
+      "code": "RACKB",
+      "wait_seconds": 30.181691
+    },
+    {
+      "code": "RACKC",
+      "wait_seconds": 0.601358
+    },
+    {
+      "code": "RACKD",
+      "wait_seconds": 0.249848
+    },
+    {
+      "code": "END",
+      "wait_seconds": 0.165415
+    }
+  ],
+  "user_observation": "Completed all four racks; D nose clearance still small; B QR required manual presentation. Operator requested 2cm rearward D shift and small fore/aft QR retry.",
+  "d_old_x": 0.486,
+  "d_new_x": 0.466,
+  "nominal_clearance_m": {
+    "D_nose": 0.091,
+    "START_tail": 0.051
+  },
+  "rack_qr_search": {
+    "wait_seconds": 2.0,
+    "offsets_m": [
+      -0.01,
+      -0.02,
+      0.0,
+      0.01,
+      0.02,
+      0.0
+    ],
+    "linear_mps": 0.03
+  },
+  "semantics": [
+    "One fixed odometry origin; noncumulative bounded offsets",
+    "Fresh correct-rack frames only after each stationary stop",
+    "Stop at first valid QR; one search round then stationary wait",
+    "START/END/loaded/skip-QR remain stationary"
+  ],
+  "validation": {
+    "decision_tests": 144,
+    "full_geometry_segments": 49,
+    "D_delayed_perturbation_cases": 405,
+    "QR_space_cases": 216
+  },
+  "actual_new_field_test": "pending",
+  "hardware_motion_started": false,
+  "limitations": "No raw images in the recorded bag; out-of-focus cause is not independently confirmed. Offline motion/geometry checks do not demonstrate optical focus improvement or real clearances."
+}

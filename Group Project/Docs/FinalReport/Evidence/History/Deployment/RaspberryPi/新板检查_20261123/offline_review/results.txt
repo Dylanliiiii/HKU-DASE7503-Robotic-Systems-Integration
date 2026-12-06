@@ -1,0 +1,3 @@
+PASS: 20 scenarios against actual servo_lift.cpp with mocked hardware, ASan/UBSan enabled.
+PASS: both legacy hardware entry points blocked before serial/subprocess access.
+These mocks do NOT verify electrical levels, actual RMT timing or physical protection.

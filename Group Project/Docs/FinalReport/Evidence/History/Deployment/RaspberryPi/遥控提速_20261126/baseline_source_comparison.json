@@ -1,0 +1,16 @@
+{
+  "motors.cpp": true,
+  "lift_pulse.cpp": true,
+  "pid.cpp": true,
+  "lift.h": true,
+  "config.h": true,
+  "encoders.h": true,
+  "lift_pulse.h": true,
+  "motors.h": true,
+  "lift.cpp": true,
+  "pid.h": true,
+  "encoders.cpp": true,
+  "velocity.h": true,
+  "lift_config.h": true,
+  "chassis_lift.ino": true
+}

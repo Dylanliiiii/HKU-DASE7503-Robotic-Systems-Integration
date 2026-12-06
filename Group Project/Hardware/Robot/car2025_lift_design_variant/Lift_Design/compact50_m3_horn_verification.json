@@ -1,0 +1,46 @@
+{
+  "02_Shelf_Contact": {
+    "max_position_error_mm": 1.3877787807814457e-14,
+    "max_hardware_overlap_mm3": 0,
+    "tip_beyond_flange_mm": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "pinion_rack_overlap_mm3": 0
+  },
+  "01_Folded": {
+    "max_position_error_mm": 3.469446951953614e-15,
+    "max_hardware_overlap_mm3": 0,
+    "tip_beyond_flange_mm": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "pinion_rack_overlap_mm3": 0
+  },
+  "04_Maximum_Travel": {
+    "max_position_error_mm": 3.469446951953614e-15,
+    "max_hardware_overlap_mm3": 0,
+    "tip_beyond_flange_mm": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "pinion_rack_overlap_mm3": 0
+  },
+  "05_Drag_Lift": {
+    "max_position_error_mm": 1.3877787807814457e-14,
+    "max_hardware_overlap_mm3": 0,
+    "tip_beyond_flange_mm": [
+      1.0013,
+      1.0013,
+      1.0013,
+      1.0013
+    ],
+    "pinion_rack_overlap_mm3": 0
+  }
+}

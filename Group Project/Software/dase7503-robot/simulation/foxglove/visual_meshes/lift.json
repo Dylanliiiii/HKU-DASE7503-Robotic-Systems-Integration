@@ -1,0 +1,246 @@
+{
+  "configuration": "05_Drag_Lift",
+  "linkage": {
+    "arm_length": 0.082,
+    "pitch_radius": 0.015,
+    "reference_half_height": 0.01724052728942771,
+    "platform_z": 0.13823105468316468
+  },
+  "replacements": [
+    "chassis",
+    "electronics",
+    "hardware",
+    "lidar",
+    "front_left",
+    "front_right",
+    "rear_left",
+    "rear_right"
+  ],
+  "removed": [
+    "rack",
+    "scissors"
+  ],
+  "moving": [
+    {
+      "name": "lower_fixed_arm",
+      "origin": [
+        -0.029999999999998653,
+        0.0,
+        0.09175000000000057
+      ],
+      "slide": 0,
+      "rise": 0,
+      "rotation": 1,
+      "rgba": [
+        0.12,
+        0.3,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "lower_slider_arm",
+      "origin": [
+        0.05016710184846608,
+        0.0,
+        0.09175000000000053
+      ],
+      "slide": 1,
+      "rise": 0,
+      "rotation": -1,
+      "rgba": [
+        0.12,
+        0.3,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "upper_fixed_side_arm",
+      "origin": [
+        -0.03000000000000129,
+        0.0,
+        0.10899052728942828
+      ],
+      "slide": 0,
+      "rise": 1,
+      "rotation": 1,
+      "rgba": [
+        0.12,
+        0.3,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "upper_slider_side_arm",
+      "origin": [
+        0.05016710184846832,
+        0.0,
+        0.10899052728942826
+      ],
+      "slide": 1,
+      "rise": 1,
+      "rotation": -1,
+      "rgba": [
+        0.12,
+        0.3,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "pinion",
+      "origin": [
+        -0.05999999999998641,
+        -0.004999999999999992,
+        0.10075000000001007
+      ],
+      "slide": 0,
+      "rise": 0,
+      "rotation": "pinion",
+      "rgba": [
+        0.59,
+        0.18,
+        0.12,
+        1.0
+      ]
+    },
+    {
+      "name": "pinion_hardware",
+      "origin": [
+        -0.05999999999998641,
+        -0.004999999999999992,
+        0.10075000000001007
+      ],
+      "slide": 0,
+      "rise": 0,
+      "rotation": "pinion",
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    },
+    {
+      "name": "rack",
+      "origin": [
+        0.05016710184846642,
+        0.009,
+        0.07775
+      ],
+      "slide": 1,
+      "rise": 0,
+      "rotation": 0,
+      "rgba": [
+        0.59,
+        0.18,
+        0.12,
+        1.0
+      ]
+    },
+    {
+      "name": "lower_slider_hardware",
+      "origin": [
+        0.05016710184846608,
+        0.0,
+        0.09175000000000053
+      ],
+      "slide": 1,
+      "rise": 0,
+      "rotation": 0,
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    },
+    {
+      "name": "upper_slider_hardware",
+      "origin": [
+        0.05016710184846608,
+        0.0,
+        0.12623105457885594
+      ],
+      "slide": 1,
+      "rise": 2,
+      "rotation": 0,
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    },
+    {
+      "name": "hinge_center_1",
+      "origin": [
+        0.010083550924233714,
+        0.0,
+        0.10037026364471442
+      ],
+      "slide": 0.5,
+      "rise": 0.5,
+      "rotation": 0,
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    },
+    {
+      "name": "hinge_center_2",
+      "origin": [
+        0.010083550924233714,
+        0.0,
+        0.11761079093414213
+      ],
+      "slide": 0.5,
+      "rise": 1.5,
+      "rotation": 0,
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    },
+    {
+      "name": "hinge_middle_a",
+      "origin": [
+        -0.029999999999998653,
+        0.0,
+        0.10899052728942828
+      ],
+      "slide": 0,
+      "rise": 1,
+      "rotation": 0,
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    },
+    {
+      "name": "hinge_middle_b",
+      "origin": [
+        0.05016710184846608,
+        0.0,
+        0.10899052728942828
+      ],
+      "slide": 1,
+      "rise": 1,
+      "rotation": 0,
+      "rgba": [
+        0.29,
+        0.3,
+        0.31,
+        1.0
+      ]
+    }
+  ]
+}

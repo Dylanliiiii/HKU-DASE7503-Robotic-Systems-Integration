@@ -1,0 +1,70 @@
+{
+  "simulation_only": true,
+  "qr_and_close_alignment_use_simulated_inputs": true,
+  "fresh_full_run": true,
+  "timing_note": "Fresh four-rack sequence",
+  "all_four_delivered": true,
+  "drop_elapsed_sim_seconds": {
+    "D": 37.448,
+    "B": 79.568,
+    "A": 118.588,
+    "C": 153.064
+  },
+  "delivered_within_180_sim_seconds": [
+    "D",
+    "B",
+    "A",
+    "C"
+  ],
+  "last_drop_sim_seconds": 153.064,
+  "mission_total_sim_seconds": 156.864,
+  "mission_wall_seconds": 390.699,
+  "final_racks": {
+    "rack_A": {
+      "center_world_m": [
+        0.6076663820644447,
+        1.395275266655307,
+        -8.3511266376397e-07
+      ],
+      "entire_rack_in_green": true,
+      "on_floor": true
+    },
+    "rack_D": {
+      "center_world_m": [
+        0.24881195447593105,
+        1.3970191796222753,
+        -8.351145680880475e-07
+      ],
+      "entire_rack_in_green": true,
+      "on_floor": true
+    },
+    "rack_C": {
+      "center_world_m": [
+        0.6090992022795613,
+        0.6036615313083484,
+        -8.351142810219878e-07
+      ],
+      "entire_rack_in_green": true,
+      "on_floor": true
+    },
+    "rack_B": {
+      "center_world_m": [
+        0.24972671250774736,
+        0.6010256452063444,
+        -8.351133521264343e-07
+      ],
+      "entire_rack_in_green": true,
+      "on_floor": true
+    }
+  },
+  "minimum_moving_foot_clearance_m": {
+    "D": 0.04306388632502594,
+    "B": 0.04306494333468461,
+    "A": 0.04306591213437804,
+    "C": 0.04306596768943385
+  },
+  "all_carried_feet_cleared_floor": true,
+  "carried_rack_wall_crossing_samples": 0,
+  "wall_check_limit": "Sampled carried-rack bounds only; this is not a contact-sensor collision audit.",
+  "real_camera_lift_and_raspberry_pi_verified": false
+}

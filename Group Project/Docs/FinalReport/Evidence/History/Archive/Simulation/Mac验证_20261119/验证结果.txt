@@ -1,0 +1,28 @@
+Mac 仿真验证（2026-11-19）
+
+结论：在本 Mac 的 VMware Ubuntu ARM64 + ROS 2 Jazzy 容器中，完成 D/B/A/C 四架搬运。
+并非直接在 macOS 原生运行。主机同步来的原始模型、路线、速度保持不变。
+
+发现并修复：simulation/navigation/prepare_runtime.py 用 ElementTree 重写模型时，
+将 gz:expressed_in 改为 ns0:expressed_in。首次运行出现车体偏移、起点对准失败；
+停止该试验后，注册 gz 命名空间，保留 Gazebo 摩擦方向扩展前缀，重跑成功。
+增加对应回归检查；5 项迁移检查与 47 项原有检查全部通过。
+
+完成试验：trial_5m53clux / optimized_20261119_020209。
+日志名称使用虚拟机时钟，原样保留。
+START 后搬运：102.788 仿真秒；START 前：3.388 仿真秒；总动作：106.176 仿真秒。
+START 后实际耗时：183.419 秒，不含环境启动。
+四架全部完整入绿色区并落地，车辆退出；未观测到异常接触。
+最小载货离地约 43.065 mm；峰值命令轮速约 9.5 rad/s。
+扫码停稳、接近策略、进架和运输检查通过。
+100 秒指标未通过：speed_summary.json 的 passed=false，within_100_sim_s=false。
+因此启动脚本返回 1，并清理仿真窗口；这是耗时指标失败，非搬运中断。
+本次仅验证仿真，扫码及近距离对准仍为模拟输入。
+
+Mac 日志：本目录的“首次失败”和“修复后完成”。
+成功证据：修复后完成/optimized_20261119_020209/summary.json、speed_summary.json、mission.log。
+虚拟机运行副本：~/dase7503/mac-navigation-20261119/。
+
+重新运行：打开 VMware 中 Ubuntu 的终端，执行：
+  dase-ros bash /home/ros/mac-navigation-20261119/run_simulation.sh
+每次自动创建独立运行副本。按 Ctrl+C 停止。

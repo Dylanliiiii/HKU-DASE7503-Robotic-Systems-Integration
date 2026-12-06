@@ -1,0 +1,39 @@
+2026-11-20 小组项目目录整理
+
+整理结果
+Docs：规则、分组、当前项目状态和接口说明。
+Hardware：当前/旧车 CAD、升降设计变体、场地模型及尺寸。
+Software：团队 Git 仓库、同学交付的运控代码、课程示例。
+Simulation：当前新车仿真与运行工具。
+Deployment：树莓派部署包、路线参考、扫码落盘代码及验证。
+Archive：早期仿真与记录、本次目录迁移证据。
+
+保留性
+35 个目录/文件迁移项；迁移前后共核对 1,803 个文件，3,037,597,217 字节。
+迁移本身未改变文件内容或权限；团队仓库 HEAD 与原有未提交修改保留。
+同学交付的运控源文件、固件镜像和所有 CAD 原件没有修改。
+后续仅调整了 VM 同步脚本中的两个项目路径，以及三份说明中的旧路径/历史标记。
+这四份文本的原内容保存在 text_before，前后 SHA256 记录在 text_changes.json。
+
+兼容入口
+原 Materials、Navigation、Team Repository、Gamefield、Grouping 及三个树莓派资料路径
+保留相对符号链接。原有脚本、CAD 引用和聊天中的旧路径继续可访问。
+Finder 中隐藏了旧兼容入口，实际新目录没有隐藏；Terminal ls 仍会显示旧入口。
+这些入口不复制数据。SSH 连接脚本、私钥和 VMware 文件没有改动位置。
+
+验证
+- before_manifest.json：迁移前文件内容 SHA256、尺寸、权限和新旧映射。
+- move_verification.json：目录迁移时的核对。
+- final_file_verification.json：包含有备份的文本更新后的核对。
+- git_status_before.txt / git_head_before.txt：整理前 Git 状态。
+- 当前仿真 5 项 portability 检查通过，包含新位置的全部模型和地图引用可解析。
+- 当前 Mac 重跑/停止脚本与 VM 同步脚本 bash 语法检查通过。
+- 本次没有重跑完整 Gazebo 搬运；改动未触及仿真动力学、任务策略或控制参数。
+
+手动复核
+在本目录执行：python3 migrate_directories.py verify
+
+若确需恢复旧目录，可先阅读 move_plan.json 和 text_changes.json，再执行：
+python3 migrate_directories.py restore
+restore 会先检查全部兼容链接及已更新文本是否仍匹配记录；存在后续编辑则停止，
+不会覆盖后续修改。恢复有备份的文本与旧路径，不删除本次新增的说明文件或目录。

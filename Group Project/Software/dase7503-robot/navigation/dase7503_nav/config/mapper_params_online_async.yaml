@@ -1,0 +1,25 @@
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: false
+    solver_plugin: solver_plugins::CeresSolver
+    ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner: SCHUR_JACOBI
+    ceres_trust_strategy: LEVENBERG_MARQUARDT
+    ceres_dogleg_type: TRADITIONAL_DOGLEG
+    ceres_loss_function: None
+    mode: mapping
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_link
+    scan_topic: /scan
+    resolution: 0.02
+    max_laser_range: 4.0  # processing cutoff for this small arena, not sensor specification
+    minimum_time_interval: 0.1
+    minimum_travel_distance: 0.02
+    minimum_travel_heading: 0.04
+    map_update_interval: 2.0
+    transform_publish_period: 0.02
+    transform_timeout: 0.3
+    tf_buffer_duration: 30.0
+    stack_size_to_use: 40000000
+    enable_interactive_mode: false

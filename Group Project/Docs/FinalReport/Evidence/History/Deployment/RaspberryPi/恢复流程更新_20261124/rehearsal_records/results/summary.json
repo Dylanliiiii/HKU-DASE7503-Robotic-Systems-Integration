@@ -1,0 +1,45 @@
+{
+  "normal": {
+    "outcome": "MISSION_COMPLETE",
+    "recovered": 0,
+    "lift": [
+      "INIT",
+      "UP",
+      "DOWN"
+    ]
+  },
+  "wheel_gap": {
+    "outcome": "MISSION_COMPLETE",
+    "recovered": 1,
+    "lift": [
+      "INIT",
+      "UP",
+      "DOWN"
+    ]
+  },
+  "scan_delayed_qr_retry": {
+    "outcome": "MISSION_COMPLETE",
+    "recovered": 1,
+    "lift": [
+      "INIT",
+      "UP",
+      "DOWN"
+    ],
+    "wait_seconds": 27.436787
+  },
+  "loaded_abort": {
+    "outcome": "MISSION_ABORTED",
+    "recovered": 0,
+    "lift": [
+      "INIT",
+      "UP"
+    ]
+  },
+  "pickup_abort": {
+    "outcome": "MISSION_ABORTED",
+    "recovered": 0,
+    "lift": [
+      "INIT"
+    ]
+  }
+}

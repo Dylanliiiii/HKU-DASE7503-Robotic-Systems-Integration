@@ -1,0 +1,28 @@
+{
+  "restore_destination": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/完整任务可恢复备份_20261126/verified_restore/home/ray",
+  "counts": {
+    "files": 8668,
+    "symlinks": 909,
+    "directories": 3009
+  },
+  "errors": [],
+  "all_extracted_content_permissions_and_links_verified": true,
+  "firmware_binary_matches_verified_readback": true,
+  "external_system_ros_links": [
+    "/opt/ros/jazzy/lib/python3.12/site-packages/ament_package/template/environment_hook/library_path.sh",
+    "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh",
+    "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh"
+  ],
+  "preexisting_unused_apple_metadata_links": [
+    [
+      "dase7503_lab_20261124/install/robot_bringup/share/robot_bringup/launch/._mock.launch.py",
+      "/home/ray/dase7503_lab_20261124/src/robot_bringup/launch/._mock.launch.py"
+    ],
+    [
+      "dase7503_lab_20261124/install/robot_bringup/share/robot_bringup/launch/._camera.launch.py",
+      "/home/ray/dase7503_lab_20261124/src/robot_bringup/launch/._camera.launch.py"
+    ]
+  ],
+  "no_missing_runtime_links": true,
+  "physical_robot_switched_or_run": false
+}

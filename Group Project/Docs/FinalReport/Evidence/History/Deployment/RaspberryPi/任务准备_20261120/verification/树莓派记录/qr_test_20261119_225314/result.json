@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "offline_image_decode": true,
+  "physical_camera_test": false,
+  "simulated_rejected": true,
+  "deduplication": true,
+  "utf8_raw_text_preserved": true,
+  "restart_persistence": true,
+  "record_count": 3,
+  "output_directory": "/home/ray/dase7503_preparation_checks/20261120/qr_test_20261119_225314/records"
+}

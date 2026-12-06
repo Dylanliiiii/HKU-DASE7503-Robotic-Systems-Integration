@@ -1,0 +1,1810 @@
+diff --git a/docs/camera.md b/docs/camera.md
+index 62ef081..9eb4b15 100644
+--- a/docs/camera.md
++++ b/docs/camera.md
+@@ -60,6 +60,10 @@ ros2 launch robot_bringup camera.launch.py orientation:=0
+ 
+ ## Mac 浏览器实时预览
+ 
++Foxglove 实车预览的独立配置见[实车布局说明](../tools/keyboard_teleop/foxglove/README.md#摄像头延迟设置2026-11-26)。
++2026-11-26 已将设备端旧的 10 FPS/质量 95 改为 20 FPS/质量 50，并限制 Bridge 的发送队列；
++扫码仍使用原始 1280×720 RGB 图像。以下 HTTP/MJPEG 网页预览入口保持自己的尺寸与质量设置。
++
+ 在 Mac 的本仓库目录运行（Mac 只需要 Python 3 和已配置的 SSH）：
+ 
+ ```bash
+diff --git a/docs/field_operator.md b/docs/field_operator.md
+index b8aa398..969a7f5 100644
+--- a/docs/field_operator.md
++++ b/docs/field_operator.md
+@@ -2,7 +2,14 @@
+ 
+ 本入口有两种任务：`run` 执行 **START → D 架现场扫码 → 返回本次起点 → START**，不升降；`run-full` 按老师确认的顺序执行 **START → A → B → C → D → END**，每架完成扫码、进架、抬升、搬运、落架、退出后再去下一架。二维码后缀由相机现场读取和记录，不需要提前填写。用户每次测试前将平台降到最低位，程序不重复询问；只有搬运任务执行低位初始化。
+ 
+-两种任务的导航上限统一为 **合成平移 0.30 m/s、转速 0.60 rad/s**。对应 v5 底盘固件的平移输入上限也由 250 改为 300 mm/s；**本轮源码和离线编译已完成，设备上的版本未读取或更新；若仍是旧固件，其上限为 250 mm/s，需在允许更新设备后再刷入提速版本**。`deploy` 只更新 ROS 软件，不刷底盘固件。单轮原有 0.366 m/s 上限继续生效，平移和转向同时进行时可能按比例降低速度。
++两种任务默认 `commissioning` 上限为 **合成平移 0.35 m/s、转速 1.20 rad/s**，加速度 0.30 m/s² / 0.80 rad/s²；v5 固件已烧录 350/1200、单轮 450、占空比 0.70。首次实车路径建议先用 **`validation`**（0.20 m/s / 0.40 rad/s）确认定位、路径和停车，再切回 commissioning：
++
++```bash
++python3 scripts/field_remote.py prepare --speed-profile validation
++python3 scripts/field_remote.py run
++```
++
++`deploy` 只更新 ROS 软件，不刷底盘固件。平移和转向同时进行时，单轮 450 mm/s 上限仍会按比例缩放，合成速度会低于单独动作。
+ 
+ ## Mac 终端
+ 
+diff --git a/docs/lift.md b/docs/lift.md
+index e2e3400..cf7abc3 100644
+--- a/docs/lift.md
++++ b/docs/lift.md
+@@ -1,6 +1,6 @@
+ # 升降接口与当前标定
+ 
+-2026-11-24 当前源码：用户在当前机构上选定 **低位 2500 µs、抬升位 1200 µs**，舵机接 **S2 / GPIO21**。抬升先输出 50 Hz 信号 5 秒（250 帧），随后继续以 1200 µs 提供保持脉冲；下降输出 2500 µs、5 秒后信号拉低。µs 是微秒，不是毫秒；这里没有定义“3 cm”或精确转角。
++2026-11-24 当前源码：用户在当前机构上选定 **低位 2500 µs、抬升位 1200 µs**，舵机接 **S2 / GPIO21**。抬升先输出 50 Hz 信号 2 秒（100 帧），随后继续以 1200 µs 提供保持脉冲；下降输出 2500 µs、2 秒后信号拉低。µs 是微秒，不是毫秒；这里没有定义“3 cm”或精确转角。
+ 
+ 机械关节调松后，用户观察到 1800 µs 能明显抬升、2500 µs 能回低位，最后选择 1200 µs 的高度。任务前人工把平台放到最低工作位；在齿轮、法兰连接未松动、未打滑的前提下，把该位置作为低位基准。初始化只记录这一人工操作约定，不发送舵机信号，也不自动寻找机械端点。更换齿轮、拆装对位或改变机构后需重新确认标定。
+ 
+@@ -68,6 +68,22 @@ def on_lift_finished(self, future):
+ 
+ 底盘必须已经静止，才能申请升降；板端要求连续静止至少 500 ms。请求受理时桥会清除排队速度并禁用底盘，升降期间无法重新使能。正常完成后底盘仍禁用，任务程序应在进入下一段导航前调用 `/chassis/set_enabled`，随后发送新的速度。不能用旧速度恢复行驶。整车任务已由 `decision run_mission` 调用，入口见 [实验室联调](lab_mission.md)。
+ 
++## 键盘手动升降（无导航备选）
++
++老师允许遥控完成任务，电脑键盘入口见 [tools/keyboard_teleop/README.md](../tools/keyboard_teleop/README.md)。它只走 SSH + ESP32 串口，不需要 Nav2、雷达或定位，也不启动升降 ROS 服务。
++
++| 键 | 动作 | 板端语义 |
++|---|---|---|
++| 1 | 低位初始化 | `LIFT INIT`，假定人工已把平台放到最低位 |
++| 2 | 抬升 | `LIFT UP`，2 秒后进入保持 |
++| 3 | 下降 | `LIFT DOWN`，2 秒后拉低信号 |
++| 4 | 停止升降输出 | `LIFT STOP`，取消保持并置可恢复故障 |
++| 5 | 复位升降故障 | `LIFT RESET`，需底盘停稳；不发送舵机信号 |
++
++规则由树莓派桥统一处理：按升降键先发 `STOP` 并等 0.9 秒（板端要求静止 500 ms），用递增请求号发 `LIFT <动作> <id>`，升降中每 250 ms 发 `LIFT KEEP`；被 `chassis_not_settled` 拒绝时自动重试一次。键盘窗口在升降动作中丢弃底盘速度，任何升降键都会先停车并禁用键盘，完成后需重新启用。空格停车会保留抬升保持，按 4 才会取消保持。
++
++**验证边界**：本入口已通过电脑侧单元测试、两套伪串口桥测试（含 v5 升降、KEEP、拒绝重试）和窗口构造检查；Pi 和实车尚未架空联调，首次实车必须确认「1 → 2 → 3」的动作方向、2 秒行程、保持高度和 4/5 的故障恢复。
++
+ ## 状态含义
+ 
+ `/lift/state` 的顶层包括：
+@@ -84,7 +100,7 @@ def on_lift_finished(self, future):
+ 
+ 人工初始化返回 `source=manual`、`estimated_position=down`、`command_completed=false`。正常运动结束返回 `source=timed`、`command_completed=true`、对应估计位置。`moving`、中断、超时、断线或板子重启时，当前位置为 unknown。
+ 
+-板端完成事件来自 RMT 初始 5 秒输出阶段结束，**没有测量舵机轴、实际高度、5V 电源或负载保持能力**。堵转、传动打滑、保持期间的负载回落不能仅凭此接口发现。电池电压当前仅用于显示与日志，不参与软件启停判定，也不能证明舵机 5V 供电正常。以后若加入上下限位/高度传感器，再扩展实际到位反馈。
++板端完成事件来自 RMT 初始 2 秒输出阶段结束，**没有测量舵机轴、实际高度、5V 电源或负载保持能力**。堵转、传动打滑、保持期间的负载回落不能仅凭此接口发现。电池电压当前仅用于显示与日志，不参与软件启停判定，也不能证明舵机 5V 供电正常。以后若加入上下限位/高度传感器，再扩展实际到位反馈。
+ 
+ ## 串口协议与互锁
+ 
+diff --git a/docs/status.md b/docs/status.md
+index d1db27a..57e003b 100644
+--- a/docs/status.md
++++ b/docs/status.md
+@@ -1,5 +1,21 @@
+ # 当前进度
+ 
++2026-11-25 导航提速配置：`commissioning` 0.35 m/s / 1.20 rad/s、加速度 0.30 / 0.80、单轮 450（13.85 rad/s）；新增 `validation` 0.20 / 0.40 用于首次实车路径。ROS 串口桥 v5 限速同步 350/1200/450，纯协议单测通过。尚未部署到 Pi，也未实车跑导航。
++
++
++当前手动参数、Pi 开机自启和 Demo 流程见 [手动遥控说明](manual_teleop.md)：平移目标 0.55 m/s、旋转目标 1.7 rad/s、斜向约 0.549 m/s（2026-11-26 更新，固件读回和静态指令校验通过，实际地速待测）。
++
++2026-11-25 旋转再提速：手动旋转 0.9→1.2 rad/s；v5 固件偏航上限同步改为 1200，单轮仍限 450、占空比 0.70。新固件已烧录读回（SHA256 4246dca6…），`PLAN 0 0 1200` 输出 ±198，静止自检通过。平移 0.35、斜向约 0.32 保持。
++
++
++2026-11-25 手动提速：键盘遥控平移 0.25→0.35 m/s、旋转 0.7→0.9 rad/s；v5 固件同步把 `MAX_TRANSLATION_MM_S` 改为 350、偏航上限改为 900（单轮仍限 366 mm/s，组合动作会按比例缩放）。新固件已烧录并读回校验（SHA256 34565ee5…），`PLAN 350 0 0`、`PLAN 0 0 900`、`PLAN 350 0 900` 均由板端接受，静止自检 `CHECK PASS`。实际地速、停车距离和低电量表现仍待实测。
++
++
++2026-11-24 深夜 实车升降：舵机信号线曾未接，接回后 1→2 抬升、3 下降均实测动作；抬升约为瞬时到位，5 秒脉冲其余时间在堵转，遂把 `LIFT_DURATION_MS` 从 5000 改为 2000 并去掉中断后必须重启的 RMT 锁死（停止时删除通道，下次启动重建）。新固件已烧录并读回校验（SHA256 ebb5fd9f…），板端回报 `duration_ms=2000`，静止自检通过。ROS 升降解析同时接受 2000/5000。2 秒是否足够走完全程、中断后 5→1→2 能否不重启恢复，仍待现场确认。
++
++
++2026-11-24 手动遥控备选：老师允许用遥控完成任务，[键盘遥控](../tools/keyboard_teleop/README.md) 已升级到 v5 固件并加入升降键（1 低位初始化、2 抬升、3 下降、4 停止输出、5 复位）。电脑侧单元测试、两套伪串口桥测试和窗口构造通过；树莓派当晚未开机，尚未部署和实车架空验证。相机扫码仍是独立服务，手动模式需另开终端确认 `/perception/qr`。
++
+ 当前以 [2026-11-24 项目审核记录](project_audit_20261124.md) 为准。实际场地货架、地图和轨迹已修正并通过完整 Gazebo 任务；实车任务和升降保持源码已整合。本轮未连接或更新树莓派。以下为历史验收记录，不能据此推断设备目前运行的版本。
+ 
+ ## 历史记录
+diff --git a/firmware/README.md b/firmware/README.md
+index 94332f5..94a5add 100644
+--- a/firmware/README.md
++++ b/firmware/README.md
+@@ -1,6 +1,6 @@
+ # ESP32 底盘与升降固件
+ 
+-[chassis_lift/](chassis_lift/) 是新增 v5 合并固件，基于项目现有 v4 底盘源码，加入 S2 / GPIO21 升降控制。低位 2500 µs、抬升位 1200 µs，每次 50 Hz 输出 5 秒；任务前通过显式初始化记录人工低位。
++[chassis_lift/](chassis_lift/) 是新增 v5 合并固件，基于项目现有 v4 底盘源码，加入 S2 / GPIO21 升降控制。低位 2500 µs、抬升位 1200 µs，每次 50 Hz 输出 2 秒；任务前通过显式初始化记录人工低位。
+ 
+ 2026-11-24 已使用合并 v5 固件进行实车联调。本次进一步把合成平移输入上限从 250 提高至 300 mm/s，与导航 0.30 m/s、0.60 rad/s 配套；这次提速修改仅在 Mac 源码中，尚未烧录，旧板不会接受超过 250 mm/s 的指令。v5 需配合团队仓库的 `dase7503_chassis_bridge` v5 配置，共用同一个串口进程，不可与旧底盘/舵机控制进程同时连接。
+ 
+diff --git a/firmware/chassis_lift/chassis_lift.ino b/firmware/chassis_lift/chassis_lift.ino
+index f599786..a0b7fdc 100644
+--- a/firmware/chassis_lift/chassis_lift.ino
++++ b/firmware/chassis_lift/chassis_lift.ino
+@@ -59,7 +59,11 @@ static void control(uint32_t now, uint32_t dt_ms) {
+     if (!sign) continue;
+     const int64_t ahead=(counts[i]-checkpoint[i])*sign*ENCODER_SIGN[i];
+     if (ahead>=3) { checkpoint[i]=counts[i]; progress_at[i]=now; }
+-    if (fabsf(goal[i])>=25 && (ahead < -32 || now-progress_at[i]>950)) {
++    // Simulation-tuned guard: 25 mm/s / -32 counts (about 6 mm) / 950 ms was
++    // tripped by real mecanum slip and encoder noise in tight low-speed turns.
++    // Keep stall protection at speed, but ignore tiny back-roll and give the
++    // wheel time to recover before latching the whole chassis.
++    if (fabsf(goal[i])>=60 && (ahead < -120 || now-progress_at[i]>1800)) {
+       fault=true;
+       stop_drive();
+       Serial.printf("FAULT wheel=%d\n",i+1);
+@@ -69,7 +73,7 @@ static void control(uint32_t now, uint32_t dt_ms) {
+     const float ff=.18f+.18f*fminf(magnitude/60.0f,1.45f);
+     const float fb=pid_step(pid[i],magnitude/(WHEEL_DIAMETER_MM*.5f),
+                             speed[i]*sign/(WHEEL_DIAMETER_MM*.5f),dt,.60f);
+-    float effort=fmaxf(0,fminf(.60f,ff+fb));
++    float effort=fmaxf(0,fminf(.70f,ff+fb));
+     if (now-started_at[i]<=145 && fabsf(speed[i])<12) effort=fmaxf(.50f,effort);
+     power[i]=sign*effort;
+   }
+diff --git a/firmware/chassis_lift/lift_config.h b/firmware/chassis_lift/lift_config.h
+index eed3494..2ed1f77 100644
+--- a/firmware/chassis_lift/lift_config.h
++++ b/firmware/chassis_lift/lift_config.h
+@@ -5,7 +5,7 @@
+ // These are pulse widths, not measured heights or a guarantee of physical arrival.
+ constexpr uint16_t LIFT_UP_US = 1200;
+ constexpr uint16_t LIFT_DOWN_US = 2500;
+-constexpr uint32_t LIFT_DURATION_MS = 5000;
++constexpr uint32_t LIFT_DURATION_MS = 2000;
+ constexpr uint32_t LIFT_PERIOD_US = 20000;
+ constexpr unsigned LIFT_FRAMES = LIFT_DURATION_MS / 20;
+ constexpr uint32_t LIFT_KEEPALIVE_MS = 750;
+diff --git a/firmware/chassis_lift/lift_pulse.cpp b/firmware/chassis_lift/lift_pulse.cpp
+index 1575c46..70ea4cd 100644
+--- a/firmware/chassis_lift/lift_pulse.cpp
++++ b/firmware/chassis_lift/lift_pulse.cpp
+@@ -79,6 +79,18 @@ bool lift_pulse_stop() {
+   bool ok = true;
+   if (enabled) { ok = rmt_disable(channel) == ESP_OK; enabled = false; }
+   hold_queued = false;
++  // Release the channel so an interrupted lift can start again after RESET,
++  // instead of requiring an ESP32 reboot. A real deletion failure keeps the
++  // old fail-closed behaviour (channel non-null, enabled=false).
++  if (channel) {
++    rmt_tx_wait_all_done(channel, 100);
++    if (rmt_del_channel(channel) == ESP_OK) {
++      channel = nullptr;
++      if (encoder) { rmt_del_encoder(encoder); encoder = nullptr; }
++    } else {
++      ok = false;
++    }
++  }
+   return low() && ok;
+ }
+ 
+diff --git a/firmware/chassis_lift/velocity.h b/firmware/chassis_lift/velocity.h
+index b5194cf..21d86a9 100644
+--- a/firmware/chassis_lift/velocity.h
++++ b/firmware/chassis_lift/velocity.h
+@@ -5,13 +5,13 @@
+ struct BodyCommand { int x_mm_s, y_mm_s, yaw_mrad_s; };
+ constexpr float TURN_ARM_M = 0.165f;
+ constexpr uint32_t COMMAND_TIMEOUT_MS = 300;
+-constexpr int MAX_TRANSLATION_MM_S = 300;
+-constexpr float MAX_WHEEL_MM_S = 366.0f;
++constexpr int MAX_TRANSLATION_MM_S = 350;
++constexpr float MAX_WHEEL_MM_S = 450.0f;
+ 
+ inline bool validCommand(BodyCommand v) {
+   constexpr int limit = MAX_TRANSLATION_MM_S;
+   return v.x_mm_s >= -limit && v.x_mm_s <= limit && v.y_mm_s >= -limit && v.y_mm_s <= limit &&
+-         v.yaw_mrad_s >= -700 && v.yaw_mrad_s <= 700 &&
++         v.yaw_mrad_s >= -1200 && v.yaw_mrad_s <= 1200 &&
+          v.x_mm_s*v.x_mm_s + v.y_mm_s*v.y_mm_s <= limit*limit;
+ }
+ inline bool isZero(BodyCommand v) { return !v.x_mm_s && !v.y_mm_s && !v.yaw_mrad_s; }
+diff --git a/firmware/test/lift_scenarios.cpp b/firmware/test/lift_scenarios.cpp
+index 13e74d4..0dd791b 100644
+--- a/firmware/test/lift_scenarios.cpp
++++ b/firmware/test/lift_scenarios.cpp
+@@ -36,10 +36,10 @@ static void init_up() {
+ static void contains(const char* text) { assert(Serial.text.find(text)!=std::string::npos); }
+ static void finish_motion(uint32_t started, uint32_t id) {
+   const std::string keep = "LIFT KEEP " + std::to_string(id);
+-  for (uint32_t elapsed=200; elapsed<5000; elapsed+=200) {
++  for (uint32_t elapsed=200; elapsed<2000; elapsed+=200) {
+     tick(started+elapsed); handle(keep.c_str()); assert(lift_active());
+   }
+-  tick(started+5000, true);
++  tick(started+2000, true);
+   assert(!lift_active() && !lift_faulted());
+ }
+ 
+diff --git a/navigation/dase7503_nav/config/nav2_params.yaml b/navigation/dase7503_nav/config/nav2_params.yaml
+index 535fa6f..dd0cfa2 100644
+--- a/navigation/dase7503_nav/config/nav2_params.yaml
++++ b/navigation/dase7503_nav/config/nav2_params.yaml
+@@ -24,7 +24,7 @@ amcl:
+     max_particles: 2500
+     update_min_d: 0.025
+     update_min_a: 0.04
+-    transform_tolerance: 0.3
++    transform_tolerance: 0.8
+     set_initial_pose: false
+     tf_broadcast: true
+ 
+@@ -69,32 +69,33 @@ controller_server:
+     goal_checker:
+       plugin: nav2_controller::SimpleGoalChecker
+       stateful: true
+-      xy_goal_tolerance: 0.04
++      xy_goal_tolerance: 0.06
+       yaw_goal_tolerance: 0.08
+     FollowPath:
+       plugin: dwb_core::DWBLocalPlanner
+-      min_vel_x: -0.30
+-      max_vel_x: 0.30
+-      min_vel_y: -0.30
+-      max_vel_y: 0.30
+-      max_vel_theta: 0.60
++      min_vel_x: -0.35
++      max_vel_x: 0.35
++      min_vel_y: -0.35
++      max_vel_y: 0.35
++      max_vel_theta: 1.20
+       min_speed_xy: 0.0
+-      max_speed_xy: 0.30
+-      min_speed_theta: 0.0
+-      acc_lim_x: 0.20
+-      acc_lim_y: 0.20
+-      acc_lim_theta: 0.50
+-      decel_lim_x: -0.20
+-      decel_lim_y: -0.20
+-      decel_lim_theta: -0.50
++      max_speed_xy: 0.35
++      min_vel_theta: 0.25
++      min_speed_theta: 0.05
++      acc_lim_x: 0.30
++      acc_lim_y: 0.30
++      acc_lim_theta: 0.80
++      decel_lim_x: -0.30
++      decel_lim_y: -0.30
++      decel_lim_theta: -0.80
+       vx_samples: 11
+       vy_samples: 11
+       vtheta_samples: 15
+       sim_time: 1.5
+       linear_granularity: 0.02
+       angular_granularity: 0.025
+-      transform_tolerance: 0.3
+-      xy_goal_tolerance: 0.04
++      transform_tolerance: 0.8
++      xy_goal_tolerance: 0.06
+       trans_stopped_velocity: 0.015
+       short_circuit_trajectory_evaluation: true
+       stateful: true
+@@ -137,7 +138,7 @@ local_costmap:
+           raytrace_min_range: 0.05
+       inflation_layer:
+         plugin: nav2_costmap_2d::InflationLayer
+-        inflation_radius: 0.22
++        inflation_radius: 0.12
+         cost_scaling_factor: 12.0
+       always_send_full_costmap: true
+ 
+@@ -174,7 +175,7 @@ global_costmap:
+           raytrace_min_range: 0.05
+       inflation_layer:
+         plugin: nav2_costmap_2d::InflationLayer
+-        inflation_radius: 0.45
++        inflation_radius: 0.35
+         cost_scaling_factor: 5.0
+       always_send_full_costmap: true
+ 
+@@ -216,21 +217,21 @@ behavior_server:
+     local_frame: odom
+     global_frame: map
+     robot_base_frame: base_link
+-    transform_tolerance: 0.3
++    transform_tolerance: 0.8
+     simulate_ahead_time: 2.0
+-    max_rotational_vel: 0.60
++    max_rotational_vel: 1.20
+     min_rotational_vel: 0.05
+-    rotational_acc_lim: 0.50
++    rotational_acc_lim: 0.80
+ 
+ velocity_smoother:
+   ros__parameters:
+     smoothing_frequency: 20.0
+     scale_velocities: true
+     feedback: OPEN_LOOP
+-    max_velocity: [0.30, 0.30, 0.60]
+-    min_velocity: [-0.30, -0.30, -0.60]
+-    max_accel: [0.20, 0.20, 0.50]
+-    max_decel: [-0.20, -0.20, -0.50]
++    max_velocity: [0.35, 0.35, 1.20]
++    min_velocity: [-0.35, -0.35, -1.20]
++    max_accel: [0.30, 0.30, 0.80]
++    max_decel: [-0.30, -0.30, -0.80]
+     odom_topic: /odom
+     odom_duration: 0.1
+     deadband_velocity: [0.0, 0.0, 0.0]
+@@ -243,7 +244,7 @@ collision_monitor:
+     cmd_vel_in_topic: /navigation/cmd_vel_limited
+     cmd_vel_out_topic: /navigation/cmd_vel_candidate
+     state_topic: /navigation/collision_monitor_state
+-    transform_tolerance: 0.3
++    transform_tolerance: 0.8
+     # Physical MS200 scans reached 0.385 s age during the 2026-11-24 run.
+     # Match the mission's 0.5 s scan freshness limit to avoid repeated stops.
+     source_timeout: 0.5
+diff --git a/navigation/dase7503_nav/config/speed_profiles.yaml b/navigation/dase7503_nav/config/speed_profiles.yaml
+index da1297e..f282fb4 100644
+--- a/navigation/dase7503_nav/config/speed_profiles.yaml
++++ b/navigation/dase7503_nav/config/speed_profiles.yaml
+@@ -1,10 +1,18 @@
+ # Physical field profile requested on 2026-11-24; requires updated v5 firmware.
+ commissioning:
+-  linear: 0.30
+-  angular: 0.60
+-  linear_accel: 0.20
+-  angular_accel: 0.50
+-  wheel_limit: 11.26  # rad/s; existing board wheel limit 0.366 m/s / 0.0325 m
++  linear: 0.35
++  angular: 1.20
++  linear_accel: 0.30
++  angular_accel: 0.80
++  wheel_limit: 13.85  # 0.450 m/s / 0.0325 m, matches the 2026-11-25 v5 firmware
++
++# First field runs: same geometry, deliberately below the tested manual limit.
++validation:
++  linear: 0.20
++  angular: 0.40
++  linear_accel: 0.15
++  angular_accel: 0.40
++  wheel_limit: 13.85
+ # Same LIMITS as the latest simulation, NOT a validated hardware setting.
+ # DWB differs from the simulated mission's custom path follower; no 90s guarantee.
+ simulation_reference:
+diff --git a/navigation/dase7503_nav/launch/navigation.launch.py b/navigation/dase7503_nav/launch/navigation.launch.py
+index 4752cf8..d053f98 100644
+--- a/navigation/dase7503_nav/launch/navigation.launch.py
++++ b/navigation/dase7503_nav/launch/navigation.launch.py
+@@ -131,7 +131,7 @@ def generate_launch_description():
+     return LaunchDescription([
+         DeclareLaunchArgument('map', description='Explicit YAML map in the agreed physical map frame'),
+         DeclareLaunchArgument('speed_profile', default_value='commissioning',
+-                              choices=['commissioning', 'simulation_reference']),
++                              choices=['commissioning', 'validation', 'simulation_reference']),
+         DeclareLaunchArgument('cargo', default_value='empty', choices=['empty', 'loaded']),
+         DeclareLaunchArgument('mission_plan', default_value='',
+                               description='Optional carry plan with measured rack layout for changing map/footprints'),
+diff --git a/navigation/dase7503_nav/scripts/navigation_scan.py b/navigation/dase7503_nav/scripts/navigation_scan.py
+index 02b317b..20af093 100755
+--- a/navigation/dase7503_nav/scripts/navigation_scan.py
++++ b/navigation/dase7503_nav/scripts/navigation_scan.py
+@@ -64,6 +64,11 @@ def main():
+             output.ranges = [float('nan') if (hits_chassis(r, msg.angle_min+i*msg.angle_increment, *self.geometry)
+                              or hits_carried_leg(r, msg.angle_min+i*msg.angle_increment, self.cargo, *self.geometry))
+                              else r for i, r in enumerate(msg.ranges)]
++            # The MS200 driver stamps scans about 0.4-0.9 s behind the Pi clock.
++            # AMCL's tf2_ros::MessageFilter then drops every scan as "earlier
++            # than all the data in the transform cache". Publish the filtered
++            # scan with the current ROS time so it shares the odom/TF timeline.
++            output.header.stamp = self.get_clock().now().to_msg()
+             self.output.publish(output)
+ 
+     rclpy.init()
+diff --git a/ros_ws/src/dase7503_chassis_bridge/README.md b/ros_ws/src/dase7503_chassis_bridge/README.md
+index 4d616b8..bd0288c 100644
+--- a/ros_ws/src/dase7503_chassis_bridge/README.md
++++ b/ros_ws/src/dase7503_chassis_bridge/README.md
+@@ -16,7 +16,7 @@
+ 
+ 11 月 24 日提速源码更新：v5 合成平移输入上限为 0.30 m/s，状态解析同步支持 300 mm/s；v4 仍为 0.25 m/s。v5 板端需同时刷入 `firmware/chassis_lift` 的新源码，不能仅更新串口桥。导航转速上限为 0.60 rad/s，板端协议角速度包络仍为 0.70 rad/s。
+ 
+-新增 `firmware/chassis_lift` 配套接口：S2、抬升 1200 µs、下降 2500 µs、每次 5 秒。
++新增 `firmware/chassis_lift` 配套接口：S2、抬升 1200 µs、下降 2500 µs、每次 2 秒。
+ 先人工将平台放到低位并调用 `/lift/initialize_low`，随后用 `/lift/up`、`/lift/down`，
+ `/lift/stop` 取消。服务返回受理信息，`/lift/state` 才提供按请求编号对应的执行结果；
+ 无实际位置传感器，`position_verified` 始终为 false。
+@@ -69,7 +69,7 @@ ros2 service call /chassis/stop std_srvs/srv/Trigger '{}'
+ 当前 Twist 无原始采样时间戳，因此这里只能检查接收后的新鲜度，订阅队列深度为 1。
+ 上游仍需保证消息新鲜，不能用持续重发旧目标掩盖上游失效。
+ 
+-串口断开会尝试发送 STOP 并禁用；已拔线时无法保证 STOP 到达，轮子实际还依靠固件 300 ms 看门狗；v5 升降另有 750 ms KEEP 超时及 5 秒有限输出。
++串口断开会尝试发送 STOP 并禁用；已拔线时无法保证 STOP 到达，轮子实际还依靠固件 300 ms 看门狗；v5 升降另有 750 ms KEEP 超时及 2 秒有限输出。
+ 自动重连只恢复识别和监测，必须明确复位/使能后才能再次接收运动目标。
+ 启动先读取 STATE 捕获已有 fault，再发送 STOP。因为 v2 的 STOP 会清板上故障标志，
+ 主机单独锁存 FAULT/异常，普通零速和后续正常 STATE 不会清除该锁存。
+diff --git a/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift.py b/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift.py
+index 8e1e4ad..414feb4 100644
+--- a/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift.py
++++ b/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift.py
+@@ -42,7 +42,8 @@ def parse_lift_state(line):
+             or data['target'] not in ('none', 'up', 'down')
+             or data['estimate'] not in ('unknown', 'up', 'down')
+             or data['source'] not in ('unknown', 'manual', 'timed')
+-            or data['pulse_us'] not in (0, 1200, 2500) or data['duration_ms'] != 5000):
++            or data['pulse_us'] not in (0, 1200, 2500)
++            or data['duration_ms'] not in (2000, 5000)):  # 5000 = pre-2026-11-24 board
+         raise ValueError('unexpected_lift_configuration')
+     phase = data['phase']
+     if bool(data['complete']) != (phase == 'complete'):
+diff --git a/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py b/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
+index 6c0c994..487ffa7 100644
+--- a/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
++++ b/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
+@@ -5,6 +5,7 @@ import math
+ IDENTITY='DASE7503-PI-KEYS-2 READY'
+ AXIS_LIMIT=0.120
+ YAW_LIMIT=0.700
++YAW_LIMITS={2:0.700,4:0.700,5:1.200}
+ WHEEL_LIMIT_MM_S=125.0
+ TURN_ARM_M=0.165
+ 
+@@ -22,11 +23,12 @@ def identity_for(version):
+ 
+ def encode_velocity(vx,vy,wz,firmware_version=2):
+     identity_for(firmware_version)
+-    axis_limit={4: .250, 5: .300}.get(firmware_version, AXIS_LIMIT)
+-    wheel_limit=366. if firmware_version in (4,5) else WHEEL_LIMIT_MM_S
++    axis_limit={4: .250, 5: .350}.get(firmware_version, AXIS_LIMIT)
++    yaw_limit=YAW_LIMITS[firmware_version]
++    wheel_limit={4:366.,5:450.}.get(firmware_version, WHEEL_LIMIT_MM_S)
+     if not all(math.isfinite(v) for v in (vx,vy,wz)):
+         raise ValueError('nonfinite_velocity')
+-    if abs(vx)>axis_limit or abs(vy)>axis_limit or abs(wz)>YAW_LIMIT:
++    if abs(vx)>axis_limit or abs(vy)>axis_limit or abs(wz)>yaw_limit:
+         raise ValueError('outside_firmware_input_range')
+     if firmware_version in (4,5) and math.hypot(vx,vy)>axis_limit+1e-12:
+         raise ValueError('outside_firmware_vector_range')
+@@ -77,8 +79,9 @@ def parse_state(line,firmware_version=2):
+     if not 0<=mv<=20000 or any(v not in (0,1) for v in (active,fault,s1)):
+         raise ValueError('invalid_state_flags')
+     command=vector('cmd',3,int)
+-    limit={4: 250, 5: 300}.get(firmware_version, 120)
+-    if (abs(command[0])>limit or abs(command[1])>limit or abs(command[2])>700
++    limit={4: 250, 5: 350}.get(firmware_version, 120)
++    yaw_limit={4: 700, 5: 1200}.get(firmware_version, 700)
++    if (abs(command[0])>limit or abs(command[1])>limit or abs(command[2])>yaw_limit
+             or (firmware_version in (4,5) and math.hypot(*command[:2])>limit+1e-9)):
+         raise ValueError('unexpected_v2_command_feedback')
+     counts = vector('enc',4,int) if 'enc' in fields else None
+diff --git a/ros_ws/src/decision/decision/mission.py b/ros_ws/src/decision/decision/mission.py
+index f02d082..3aa1578 100644
+--- a/ros_ws/src/decision/decision/mission.py
++++ b/ros_ws/src/decision/decision/mission.py
+@@ -89,6 +89,7 @@ class Mission(Node):
+         self.qr_expected = None
+         self.qr_since_ns = 0
+         self.qr = None
++        self.qr_latest = None
+         self.goal = None
+         self.goal_request = None
+         self.moving = False
+@@ -157,6 +158,10 @@ class Mission(Node):
+ 
+     def on_qr(self, msg):
+         parsed = parse_payload(msg.raw_text)
++        if (msg.valid and msg.simulated == self.args.rehearsal
++                and msg.kind == parsed.kind and msg.rack == parsed.rack
++                and msg.team_token == parsed.team_token):
++            self.qr_latest = msg
+         if (msg.valid and qr_matches(self.qr_expected, msg.raw_text)
+                 and msg.simulated == self.args.rehearsal
+                 and msg.kind == parsed.kind and msg.rack == parsed.rack
+@@ -259,6 +264,17 @@ class Mission(Node):
+         self.qr = None
+         self.qr_expected = expected
+         self.qr_since_ns = self.get_clock().now().nanoseconds
++        # A rack card can be visible from an earlier pose (D is visible from
++        # START). Reuse the latest matching observation instead of waiting for
++        # the scanner's dedup to emit a brand-new message at the rack.
++        if self.qr_latest is not None:
++            latest = self.qr_latest
++            parsed = parse_payload(latest.raw_text)
++            if (latest.valid and qr_matches(expected, latest.raw_text)
++                    and latest.simulated == self.args.rehearsal
++                    and latest.kind == parsed.kind and latest.rack == parsed.rack
++                    and latest.team_token == parsed.team_token):
++                self.qr = latest
+         self.event('WAIT_QR', expected=expected)
+         for attempt in range(self.args.feedback_retries+1):
+             try:
+diff --git a/ros_ws/src/robot_bringup/launch/camera.launch.py b/ros_ws/src/robot_bringup/launch/camera.launch.py
+index c0e20f7..ed971be 100644
+--- a/ros_ws/src/robot_bringup/launch/camera.launch.py
++++ b/ros_ws/src/robot_bringup/launch/camera.launch.py
+@@ -11,6 +11,8 @@ def generate_launch_description():
+         Node(package='camera_ros', executable='camera_node', parameters=[{
+             'width': 1280, 'height': 720, 'format': 'RGB888', 'AfMode': 2,
+             'FrameDurationLimits': [50000, 50000],
++            # Preview only: the QR scanner still receives full-resolution RGB.
++            'jpeg_quality': 50,
+             'orientation': ParameterValue(LaunchConfiguration('orientation'), value_type=int),
+         }], output='screen'),
+         Node(package='camera_scan', executable='image_scanner',
+diff --git a/scripts/field_remote.py b/scripts/field_remote.py
+index 437812e..dceb353 100755
+--- a/scripts/field_remote.py
++++ b/scripts/field_remote.py
+@@ -36,6 +36,9 @@ def main():
+     parser.add_argument('--host', default='10.42.0.1', help='Pi AP address; override for USB or phone hotspot')
+     parser.add_argument('--key', type=Path, default=KEY)
+     parser.add_argument('--output', type=Path, default=Path('/tmp/dase7503-field-operator.tar.gz'))
++    parser.add_argument('--speed-profile', default='commissioning',
++                        choices=['commissioning', 'validation', 'simulation_reference'],
++                        help='Navigation profile; commissioning is 0.35/1.2, validation 0.20/0.4')
+     args = parser.parse_args()
+     if args.action == 'package':
+         print(package(args.output), args.output)
+@@ -60,13 +63,15 @@ def main():
+                 'tar -xzf field.tar.gz',
+                 '/bin/bash '+shlex.quote(release+'/source/scripts/install_field_test.sh'),
+                 'ln -sfn '+shlex.quote(release+'/source')+' '+shlex.quote(REMOTE+'/source'),
+-                'echo "ROS 更新已安装，没有启动车轮。0.30 m/s 还需要刷入对应 v5 底盘固件；deploy 不刷固件。"',
++                'echo "ROS 更新已安装，没有启动车轮。v5 固件应已支持 0.35/1.2；deploy 不刷固件。"',
+             ]
+             subprocess.run(['ssh', *options, host, '; '.join(commands)], check=True)
+     else:
+         # A terminal delivers Ctrl-C to the foreground run wrapper and its
+         # cleanup trap. stop is also usable independently in another terminal.
+         command = shlex.join(['/bin/bash', REMOTE+'/source/scripts/field_test.sh', args.action])
++        if args.action in ('prepare', 'prepare-full'):
++            command = f'DASE_SPEED_PROFILE={shlex.quote(args.speed_profile)} ' + command
+         subprocess.run(['ssh', '-t', *options, host, command], check=True)
+ 
+ 
+diff --git a/scripts/field_test.sh b/scripts/field_test.sh
+index a23f13e..1312de1 100755
+--- a/scripts/field_test.sh
++++ b/scripts/field_test.sh
+@@ -32,6 +32,7 @@ case "${1:-help}" in
+     systemctl --user stop dase7503-queue-prep.service dase7503-navigation-standby.service 2>/dev/null || true
+     systemd-run --user --collect --unit=dase7503-field-stack \
+       --property=KillSignal=SIGINT --property=TimeoutStopSec=15 \
++      --setenv=DASE_SPEED_PROFILE="${DASE_SPEED_PROFILE:-commissioning}" \
+       /bin/bash "$self" _stack "$mode"
+     mkdir -p "$(dirname "$mode_file")"
+     printf '%s\n' "$mode" > "$mode_file"
+diff --git a/scripts/install_field_test.sh b/scripts/install_field_test.sh
+index 895f8ca..3b18ff0 100755
+--- a/scripts/install_field_test.sh
++++ b/scripts/install_field_test.sh
+@@ -8,11 +8,15 @@ source "$HOME/camera_ws/install/local_setup.bash"
+ source "$HOME/dase7503_lab_20261124/install/setup.bash"
+ mkdir -p "$field_workspace"
+ cd "$field_workspace"
++# --symlink-install keeps absolute links to the release it was built from. The
++# source symlink moves to a new release on every deploy, so stale install links
++# would otherwise keep the old launch/config alive. Rebuild the three packages.
++rm -rf "$field_workspace/build" "$field_workspace/install"
+ colcon build --base-paths "$repo/ros_ws/src/decision" "$repo/navigation/dase7503_nav" \
+   "$repo/ros_ws/src/dase7503_chassis_bridge" \
+   --packages-select decision dase7503_nav dase7503_chassis_bridge \
+   --allow-overriding decision dase7503_nav dase7503_chassis_bridge \
+   --symlink-install --event-handlers console_direct+
+ source "$field_workspace/install/local_setup.bash"
+-python3 -c 'from decision import mission, cargo_support; from dase7503_chassis_bridge.protocol import encode_velocity; assert encode_velocity(.3, 0, 0, 5)[0] == (300, 0, 0)'
++python3 -c 'from decision import mission, cargo_support; from dase7503_chassis_bridge.protocol import encode_velocity; assert encode_velocity(.35, 0, 0, 5)[0] == (350, 0, 0); assert encode_velocity(0, 0, 1.2, 5)[0] == (0, 0, 1200)'
+ echo "安装完成。准备: $repo/scripts/field_test.sh prepare"
+diff --git a/tools/field_test/plan.json b/tools/field_test/plan.json
+index 29c21f7..141cd82 100644
+--- a/tools/field_test/plan.json
++++ b/tools/field_test/plan.json
+@@ -5,9 +5,9 @@
+     {
+       "rack": "D",
+       "scan": [
+-        -0.43497932556103014,
+-        0.22196789335524458,
+-        1.5967423035066421
++        -0.605132,
++        0.001404,
++        1.362303
+       ]
+     }
+   ],
+diff --git a/tools/field_test/plan_four_racks.json b/tools/field_test/plan_four_racks.json
+index f0c1842..9e8c343 100644
+--- a/tools/field_test/plan_four_racks.json
++++ b/tools/field_test/plan_four_racks.json
+@@ -5,9 +5,9 @@
+     {
+       "rack": "A",
+       "scan": [
+-        -0.3064126305995367,
+-        1.037748267536933,
+-        1.5724358302075367
++        -0.3070684316707969,
++        0.7977477299427654,
++        1.5707963267948966
+       ],
+       "pickup": [
+         -0.3070684316707969,
+@@ -28,9 +28,9 @@
+     {
+       "rack": "B",
+       "scan": [
+-        0.561555656398401,
+-        0.32636565320016897,
+-        1.550867022366102
++        0.5695268504827427,
++        0.0862862203942929,
++        1.5707963267948966
+       ],
+       "pickup": [
+         0.5695268504827427,
+@@ -51,9 +51,9 @@
+     {
+       "rack": "C",
+       "scan": [
+-        0.8624612535223164,
+-        0.8331970150438497,
+-        1.5684354552868915
++        0.8634056012482638,
++        0.593195900301512,
++        1.5707963267948966
+       ],
+       "pickup": [
+         0.8634056012482638,
+@@ -86,9 +86,9 @@
+     {
+       "rack": "D",
+       "scan": [
+-        -0.4603810332397818,
+-        0.24460585976632815,
+-        1.5925227459749245
++        -0.605132,
++        0.001404,
++        1.362303
+       ],
+       "pickup": [
+         -0.46907091721592703,
+diff --git a/tools/field_test/runtime.py b/tools/field_test/runtime.py
+index d209c7b..f157752 100644
+--- a/tools/field_test/runtime.py
++++ b/tools/field_test/runtime.py
+@@ -35,6 +35,7 @@ def stop_children(children):
+ 
+ 
+ def stack(mode='d'):
++    profile = os.environ.get('DASE_SPEED_PROFILE', 'commissioning')
+     serial = Path('/dev/serial/by-id')
+     lidar = serial/'usb-1a86_USB_Single_Serial_5A6C035055-if00'
+     chassis = serial/'usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0'
+@@ -59,8 +60,12 @@ def stack(mode='d'):
+                         'status_period:=0.1', 'enable_motion:=false'],
+             'odometry': ['ros2', 'run', 'dase7503_chassis_bridge', 'wheel_odometry'],
+             'navigation': ['ros2', 'launch', 'dase7503_nav', 'navigation.launch.py',
+-                           f'map:={MAP}', 'speed_profile:=commissioning', 'cargo:=empty',
+-                           'control_mode:=operator', 'cmd_vel_out:=/mission/cmd_vel'],
++                           f'map:={MAP}', f'speed_profile:={profile}', 'cargo:=empty',
++                           'control_mode:=operator', 'cmd_vel_out:=/mission/cmd_vel',
++                           # Operator flow localizes first, then starts Nav2:
++                           # without map->odom the navigation lifecycle bringup
++                           # would abort on global_costmap activation.
++                           'autostart:=false'],
+         }
+         if mode == 'full':
+             commands['navigation'].append(f'mission_plan:={HERE / "plan_four_racks.json"}')
+@@ -69,7 +74,7 @@ def stack(mode='d'):
+                 log = (DATA/(name+'.log')).open('ab', buffering=0)
+                 logs.append(log)
+                 children.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT))
+-            print(f'准备服务运行中：{mode}，上限 0.30 m/s、0.60 rad/s，底盘停用。执行 run/run-full 后定位并发车。', flush=True)
++            print(f'准备服务运行中：{mode}，速度档 {profile}，底盘停用。执行 run/run-full 后定位并发车。', flush=True)
+             while True:
+                 for child in children:
+                     if child.poll() is not None:
+@@ -124,7 +129,7 @@ def localize(output):
+     from diagnostic_msgs.msg import DiagnosticArray
+     from geometry_msgs.msg import PoseWithCovarianceStamped
+     from lifecycle_msgs.srv import GetState
+-    from nav2_msgs.srv import ClearEntireCostmap
++    from nav2_msgs.srv import ClearEntireCostmap, ManageLifecycleNodes
+     from std_srvs.srv import Trigger, Empty
+     node = ros_session('field_operator_localize')
+     data = {}
+@@ -139,9 +144,12 @@ def localize(output):
+                 if status.name == 'chassis_bridge':
+                     data['bridge'] = {v.key: json.loads(v.value) for v in status.values}
+         node.create_subscription(DiagnosticArray, '/chassis/status', bridge_status, 10)
++        # nav2_amcl publishes /amcl_pose as reliable/volatile. A TRANSIENT_LOCAL
++        # subscriber does not match that publisher, which made the localize loop
++        # spin on /request_nomotion_update forever and blocked nav activation.
+         node.create_subscription(PoseWithCovarianceStamped, '/amcl_pose',
+                                  lambda m: data.update(amcl=m),
+-                                 QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL))
++                                 QoSProfile(depth=2))
+         print('定位：等候当前雷达与车轮数据；保持车身不动。Ctrl-C 可结束。', flush=True)
+         while not all(k in data for k in ('scan', 'wheels', 'bridge')):
+             rclpy.spin_once(node, timeout_sec=.1)
+@@ -160,9 +168,28 @@ def localize(output):
+         env = dict(os.environ, DASE_FIELD_RUN=str(output), DASE_FIELD_MAP=str(MAP))
+         subprocess.run([sys.executable, str(HERE/'localize_scan.py')], env=env, check=True)
+         best = json.loads((output/'registration.json').read_text())['candidates'][0]
++
++        def node_state(name):
++            return call(node, GetState, f'/{name}/get_state', GetState.Request()).current_state.id
++
++        def start_manager(manager, names, seconds):
++            if all(node_state(name) == 3 for name in names):
++                return
++            print(f'启动 {manager} ...', flush=True)
++            call(node, ManageLifecycleNodes, manager + '/manage_nodes',
++                 ManageLifecycleNodes.Request(command=0), seconds)
++            deadline = time.monotonic() + seconds
++            while time.monotonic() < deadline:
++                rclpy.spin_once(node, timeout_sec=.1)
++                if all(node_state(name) == 3 for name in names):
++                    return
++            raise RuntimeError(f'{manager} 未能激活: '
++                               + ', '.join(f'{name}={node_state(name)}' for name in names))
++
++        # prepare 时还没有 map->odom，navigation 生命周期不能提前激活；
++        # 先启动定位，设置起点后再启动导航。
++        start_manager('/lifecycle_manager_localization', ('map_server', 'amcl'), 60)
+         publisher = node.create_publisher(PoseWithCovarianceStamped, '/initialpose', 10)
+-        while call(node, GetState, '/amcl/get_state', GetState.Request()).current_state.id != 3:
+-            rclpy.spin_once(node, timeout_sec=.2)
+         while publisher.get_subscription_count() == 0:
+             rclpy.spin_once(node, timeout_sec=.1)
+         x, y, yaw = best['base_pose']
+@@ -185,11 +212,12 @@ def localize(output):
+             if client.service_is_ready() and (pending is None or pending.done()):
+                 pending = client.call_async(Empty.Request())
+         node.destroy_client(client)
++        # 定位完成后再激活导航；global_costmap 需要 map->base_link。
++        start_manager('/lifecycle_manager_navigation',
++                      ('planner_server', 'smoother_server', 'controller_server',
++                       'behavior_server', 'bt_navigator', 'velocity_smoother'), 90)
+         # Refresh dynamic observations at the corrected pose. Static geometry
+         # remains, and the live laser immediately fills the obstacle layers.
+-        for name in ('amcl', 'planner_server', 'controller_server', 'bt_navigator', 'velocity_smoother'):
+-            while call(node, GetState, f'/{name}/get_state', GetState.Request()).current_state.id != 3:
+-                rclpy.spin_once(node, timeout_sec=.1)
+         for label in ('global', 'local'):
+             call(node, ClearEntireCostmap, f'/{label}_costmap/clear_entirely_{label}_costmap', ClearEntireCostmap.Request())
+         print('定位完成；使用已准备的货架坐标，开始本次任务。', flush=True)
+diff --git a/tools/keyboard_teleop/README.md b/tools/keyboard_teleop/README.md
+index 90ac36b..34f0f37 100644
+--- a/tools/keyboard_teleop/README.md
++++ b/tools/keyboard_teleop/README.md
+@@ -1,26 +1,99 @@
+-# 键盘遥控 v4
++# 键盘遥控 v4/v5（含手动升降）
+ 
+ 电脑使用 Python 3.10+、Tk 和 OpenSSH，树莓派使用 Python 3 和已接好的 ESP32 USB 数据线。本机应能通过已有 SSH 凭据非交互连接树莓派，并在首次登录时由操作者核对主机指纹。
+ 
+-从仓库根目录执行，将示例变量换成你们的地址或 SSH 别名。Windows 可以把 `python3` 换成 `py -3`。
++当前遥控目标（2026-11-26）：**平移 0.55 m/s、旋转 1.7 rad/s、斜向约 0.549 m/s**。Pi 遥控桥上限 550/1700；现车导航固件上限 700/1700、单轮 1000、占空比 0.70。已通过软件与静态指令验证，实际地速待现场测试。完整参数、Pi 开机自启和 Demo 流程见 [手动遥控说明](../../docs/manual_teleop.md)。
++
++同一条 SSH → 串口链路既控制底盘，也控制 v5 的升降。**不需要 ROS、Nav2、雷达或定位**；相机扫码和落盘仍由树莓派上的扫码服务独立完成。老师已允许把遥控作为完成任务的备选方案，本入口就是按这个用途维护的。
++
++从仓库根目录执行。现场默认是树莓派自开 AP，地址 `10.42.0.1`；Windows 可以把 `python3` 换成 `py -3`。
+ 
+ ```bash
+-ssh YOUR_PI 'mkdir -p ~/dase7503-keys-speed250'
+-scp tools/keyboard_teleop/pi/bridge.py tools/keyboard_teleop/pi/pi_diagnostic_bridge.py tools/keyboard_teleop/pi/wheel_map.py tools/keyboard_teleop/pi/update_firmware.py YOUR_PI:dase7503-keys-speed250/
+-python3 tools/keyboard_teleop/keyboard.py --host YOUR_PI
++ssh ray@10.42.0.1 'mkdir -p ~/dase7503-keys-speed250'
++scp tools/keyboard_teleop/pi/bridge.py tools/keyboard_teleop/pi/pi_diagnostic_bridge.py \
++    tools/keyboard_teleop/pi/wheel_map.py tools/keyboard_teleop/pi/update_firmware.py \
++    ray@10.42.0.1:dase7503-keys-speed250/
++python3 tools/keyboard_teleop/keyboard.py --host 10.42.0.1
+ ```
+ 
+ 若平常用 `ssh 用户名@地址`，给键盘程序加 `--user 用户名`。按需提供 `--identity-file`、`--host-key-alias` 或 `--port`，也可以直接使用 OpenSSH 配置中的主机别名。现场按键日志默认保存在用户目录 `.dase7503/teleop`。每次只开一个遥控或 ROS 串口客户端。
+ 
+-1. 先架空四轮，等待无故障的静止反馈，再点「启用键盘」。
+-2. W/S 或上下键前后移动，A/D 横移，Q/E 或左右键原地转向。短按 W+A、W+D、S+A、S+D，确认每组全松开后四轮都停。
+-3. 空格立即停车并禁用键盘，Esc 退出。回到窗口或重连后需重新启用。放回地面前检查单方向、组合键和停车是否符合预期。
++## 按键
++
++| 键 | 动作 |
++|---|---|
++| W/S 或 ↑/↓ | 前进、后退 |
++| A/D | 向左、向右平移 |
++| Q/E 或 ←/→ | 原地左转、右转 |
++| 空格 | 立即停车并禁用键盘，**保持**已抬升的平台 |
++| 1 | 低位初始化（人工把平台放到最低位后按） |
++| 2 | 抬升（约 2 秒，之后保持脉冲） |
++| 3 | 下降（约 2 秒，完成后拉低信号） |
++| 4 | 停止升降输出（会取消保持并置升降故障） |
++| 5 | 复位可恢复的升降故障 |
++
++数字键只对 `DASE7503-PI-KEYS-5 READY` 有效；v4 板子会提示没有升降接口，只能开车。
++
++## 手动搬运顺序
++
++1. 架空四轮，等待无故障的静止反馈，再点「启用键盘」。
++2. 短按 W/S、A/D、Q/E 和 W+A、W+D、S+A、S+D，确认单方向、组合键和松键停车都正常。
++3. 把平台人工放到最低位，停稳后按 1；界面显示「低位已初始化」。
++4. 按 2 抬升。抬升完成后可以重新点「启用键盘」，抬着平台行驶；板端在升降保持期间允许底盘运动。
++5. 到落架点停稳后按 3 下降。下降完成后可继续搬运下一架。
++6. 4 或断联会停止升降输出并留下升降故障。停稳后按 5 复位，再重新启用、按 1 初始化。
++7. 空格停车、Esc 退出。放回地面前检查单方向、组合键和停车是否符合预期。
+ 
+-键盘模式用 `DASE7503-PI-KEYS-4 READY` 确认底盘版本。身份不同、串口忙或反馈异常时查明原因后复测。使用 `--keyboard-check` 可以只看本机输入，完全不用连接小车；`--diagnostics` 增加状态反馈频率；`--mapping` 另将状态发给同一树莓派上的轮速里程计。
++## 安全规则
+ 
+-验证命令：
++- 任何升降键都会先停车并禁用键盘；升降动作结束后要重新点「启用键盘」才能继续开。
++- 升降动作进行中，窗口和树莓派桥都会丢弃底盘速度指令；不要在这一段按方向键。
++- 桥在停车后等 0.9 秒再发升降请求；若板端仍回 `chassis_not_settled`，会自动重试一次。仍失败时界面显示原因，重新启用后再按。
++- 桥在升降进行中每 250 ms 自动发 `LIFT KEEP`，不依赖窗口是否卡顿；串口断开超过约 0.75 秒，板端会自己停止升降输出。
++- 空格是「停车保位」；4 是「停止升降输出」，两者不同。抬着货时优先用空格停车。
++- 电压只显示，不再作为启用门限（2026-11-24 与 ROS 桥一致）；电量低时仍应先充电再落地跑。
++- 手动模式不会自动读码或判断货架；扫码服务和落盘仍在 Pi 上独立运行，操作者需另开终端确认 `/perception/qr`。这一条尚未做成一键界面。
++
++## 版本与反馈
++
++键盘模式接受 `DASE7503-PI-KEYS-4 READY` 和 `DASE7503-PI-KEYS-5 READY`。身份不同、串口忙或反馈异常时查明原因后复测。使用 `--keyboard-check` 可以只看本机输入，完全不用连接小车；`--diagnostics` 增加状态反馈频率；`--mapping` 另将状态发给同一树莓派上的轮速里程计。
++
++在树莓派上只做静止自检（只发 PLAN 和 STATUS，不驱动电机）：
+ 
+ ```bash
+-python3 -m unittest discover -s tools/keyboard_teleop/tests
+-python3 tools/keyboard_teleop/tests/check_diagnostic_relay.py   # macOS / Linux 上运行伪串口检查
++python3 ~/dase7503-keys-speed250/bridge.py --check
+ ```
++
++验证命令（在 `Software/dase7503-robot` 下执行）：
++
++```bash
++python3 tools/keyboard_teleop/tests/test_keyboard.py
++python3 tools/keyboard_teleop/tests/test_lift_relay.py
++python3 tools/keyboard_teleop/tests/check_diagnostic_relay.py   # 伪串口，不接实车
++python3 tools/keyboard_teleop/tests/check_lift_relay.py         # 伪串口，覆盖 v5 升降
++python3 tools/keyboard_teleop/tests/check_gui_flow.py           # 隐藏窗口，走完整 GUI→桥→假板链路
++```
++
++## Foxglove 手动台（相机、扫码保存、按键显示）
++
++实车 Foxglove 在 ROS domain 75，连接 `ws://10.42.0.1:8765`。键盘窗口会把当前按住的键通过同一条 SSH 链路发给树莓派桥；桥再用 UDP 转给下面这个节点：
++
++```bash
++# 在 Pi 的终端里运行（脚本已设好 ROS_DOMAIN_ID=75）
++bash ~/dase7503-keys-speed250/run_teleop_display.sh
++```
++
++节点发布：
++
++| 话题 | 内容 |
++|---|---|
++| `/teleop/key/{w,a,s,d,q,e,k1..k5}` | `std_msgs/Bool`，按下为 true |
++| `/teleop/keys` | `std_msgs/String`，当前按键 JSON |
++| `/dashboard/qr_last` | `std_msgs/String`，最近一条**已写入 SD 卡**的扫码记录（latched） |
++| `/dashboard/qr_saved` | `std_msgs/Bool`，新记录保存后亮 3 秒 |
++
++Foxglove 导入 [DASE7503 实车手动台.json](foxglove/DASE7503%20实车手动台.json)：相机 `/camera/image_raw`、实时扫码 `/perception/qr`、已保存记录 `/dashboard/qr_last.data`，以及按键 Indicator。布局里没有原来的 Teleop/Publish 按钮。
++
++扫码落盘文件：`~/.local/share/dase7503/qr_log/observations.jsonl`。节点只在该文件真正追加新行后才更新“已保存”，不是根据解码消息猜测。
++
++**注意**：按键 Indicator 的配置是按 Foxglove 3.6.1 的字段猜的；若某个键的格子不显示，先在 Foxglove 里手动把该 Indicator 的 topic 指到 `/teleop/key/w` 等，确认数据后再调布局。节点启动前 Pi 的相机/扫码/Foxglove 服务需已在运行。
+diff --git a/tools/keyboard_teleop/handoff_keyboard.py b/tools/keyboard_teleop/handoff_keyboard.py
+index c730566..c3f7a26 100644
+--- a/tools/keyboard_teleop/handoff_keyboard.py
++++ b/tools/keyboard_teleop/handoff_keyboard.py
+@@ -1,4 +1,5 @@
+ """Keyboard window. Only keys delivered to this foreground window control the car."""
++import json
+ import math
+ import queue
+ import subprocess
+@@ -14,7 +15,16 @@ RIGHT = {"d"}
+ CCW = {"q","left"}
+ CW = {"e","right"}
+ DRIVE_KEYS = FORWARD|BACK|LEFT|RIGHT|CCW|CW
+-BOARD_READY = "READY DASE7503-PI-KEYS-2 READY"
++BOARD_READY = ("READY DASE7503-PI-KEYS-4 READY", "READY DASE7503-PI-KEYS-5 READY")
++LIFT_KEYS = {"1":"INIT", "2":"UP", "3":"DOWN", "4":"STOP", "5":"RESET",
++             "kp_1":"INIT", "kp_2":"UP", "kp_3":"DOWN", "kp_4":"STOP", "kp_5":"RESET"}
++LIFT_NAMES = {"INIT":"低位初始化", "UP":"抬升", "DOWN":"下降",
++              "STOP":"停止升降输出", "RESET":"复位升降故障"}
++LIFT_PHASES = {"idle":"升降空闲", "assumed":"低位已初始化", "moving":"升降动作中",
++               "complete":"升降完成", "stopped":"升降已停止", "fault":"升降故障",
++               "unknown":"升降状态未知"}
++KEY_ALIASES = {"up":"w", "down":"s", "left":"q", "right":"e",
++               "kp_1":"1", "kp_2":"2", "kp_3":"3", "kp_4":"4", "kp_5":"5"}
+ 
+ 
+ def command(keys):
+@@ -44,6 +54,14 @@ class KeyboardWindow:
+         self.ready = self.closed = False
+         self.identified = False
+         self.last_state = 0.
++        self.board_version = 0
++        self.lift_phase = "unknown"
++        self.lift_estimate = "unknown"
++        self.lift_fault = False
++        self.lift_down = set()
++        self.display_keys = True
++        self.last_keys_tx = 0.
++        self.lift_state = tk.StringVar(value="升降：等待 v5 反馈")
+         self.argv, self.target = argv, target
+         self.ending=threading.Event()
+         self.proc=None
+@@ -59,8 +77,11 @@ class KeyboardWindow:
+         ttk.Label(panel,textvariable=self.state).pack(anchor="w",pady=(3,15))
+         for label in ("W / S 或 ↑ / ↓     前进、后退", "A / D                    向左、向右平移",
+                       "Q / E 或 ← / →     原地左转、右转", "W + Q / W + E       行驶中左转、右转",
+-                      "空格停车  ·  松键停车  ·  Esc 退出"):
++                      "1 低位初始化（人工把平台放最低）  ·  2 抬升  ·  3 下降",
++                      "4 停止升降输出  ·  5 复位升降故障（v5 固件）",
++                      "空格停车保位  ·  松键停车  ·  Esc 退出"):
+             ttk.Label(panel,text=label,font=("Microsoft YaHei UI",11)).pack(anchor="w",pady=1)
++        ttk.Label(panel,textvariable=self.lift_state,font=("Microsoft YaHei UI",11,"bold")).pack(anchor="w",pady=(8,0))
+         ttk.Button(panel,text="停车",command=self.stop).pack(anchor="w",pady=(12,0))
+         root.bind("<KeyPress>",self.press)
+         root.bind("<KeyRelease>",self.release)
+@@ -91,7 +112,7 @@ class KeyboardWindow:
+                 for line in proc.stdout:
+                     line=line.strip()
+                     self.inbox.put((session,"line",line))
+-                    if line and not line.startswith(("READY ","P ","STATE ","FAULT ")): error=line
++                    if line and not line.startswith(("READY ","P ","STATE ","FAULT ","LIFT ")): error=line
+                 proc.wait()
+             except (OSError,subprocess.SubprocessError) as exc:
+                 error=str(exc)
+@@ -123,23 +144,97 @@ class KeyboardWindow:
+         self.blocked.update(self.keys)
+         self.keys.clear()
+         self.send("STOP")
++        self.publish_keys()
++
++    def halt(self):
++        """Stop wheels without disarming, so INIT/UP/DOWN do not need a re-enable."""
++        self.blocked.update(self.keys)
++        self.keys.clear()
++        self.send("STOP")
++
++    def lift(self,action):
++        """One-shot lift request. The Pi bridge adds the request id and keepalive."""
++        if not self.identified or self.board_version<5:
++            self.lift_state.set("升降：本车固件没有升降接口（需要 v5）")
++            return False
++        if not self.ready or time.monotonic()-self.last_state>1.0:
++            self.lift_state.set("升降：没有新鲜的车况反馈，未发送")
++            return False
++        if self.lift_phase=="moving":
++            self.lift_state.set("升降：动作进行中，等它结束")
++            return False
++        if action in ("INIT","UP","DOWN") and not getattr(self,"armed",False):
++            self.lift_state.set("升降：先点“启用键盘”，再操作升降")
++            return False
++        if action=="UP" and self.lift_estimate=="unknown":
++            self.lift_state.set("升降：先按 1 做低位初始化")
++            return False
++        if action=="UP" and self.lift_estimate=="up":
++            self.lift_state.set("升降：已在抬升位")
++            return False
++        if action=="DOWN" and self.lift_estimate=="down":
++            self.lift_state.set("升降：已在低位")
++            return False
++        self.halt()
++        self.send("LIFT "+action)
++        self.lift_state.set(f"已请求{LIFT_NAMES[action]}：先停车，约 1 秒后执行")
++        return True
++
++    def on_lift_state(self,row):
++        try:
++            fields=dict(p.split("=",1) for p in row.split()[1:] if "=" in p)
++        except ValueError:
++            return
++        self.lift_phase=fields.get("phase","unknown")
++        self.lift_estimate=fields.get("estimate","unknown")
++        self.lift_fault=fields.get("fault")=="1"
++        label=LIFT_PHASES.get(self.lift_phase,self.lift_phase)
++        if self.lift_phase=="complete":
++            label+=" · "+("抬升位保持中" if self.lift_estimate=="up" else "低位")
++        error=fields.get("error","none")
++        if error not in ("","none"):
++            label+=" · "+error
++        self.lift_state.set(label)
++        self.publish_keys()
++
++    def keyboard_state(self):
++        keys = sorted({KEY_ALIASES.get(k, k) for k in set(self.keys) | set(self.lift_down)})
++        return {"keys":keys, "armed":bool(getattr(self,"armed",False)),
++                "lift":self.lift_phase, "fault":bool(self.lift_fault),
++                "version":self.board_version}
++
++    def publish_keys(self):
++        if not getattr(self,"display_keys",False):
++            return
++        self.send("K "+json.dumps(self.keyboard_state(),separators=(",",":"),ensure_ascii=False))
+ 
+     def press(self,event):
+         key=event.keysym.lower()
+         if key=="escape": self.close(); return "break"
+         if key=="space": self.stop(); return "break"
++        if key in LIFT_KEYS:
++            if key not in self.lift_down:
++                self.lift_down.add(key)
++                self.lift(LIFT_KEYS[key])
++            self.publish_keys()
++            return "break"
+         if key in DRIVE_KEYS:
+             if not self.ready: self.blocked.add(key)
+             elif key not in self.blocked: self.keys.add(key)
++            self.publish_keys()
+             return "break"
+ 
+     def release(self,event):
+         key=event.keysym.lower()
++        if key in LIFT_KEYS:
++            self.lift_down.discard(key)
++            return "break"
+         self.blocked.discard(key)
+         old=command(self.keys)
+         self.keys.discard(key)
+         if old!=(0,0,0) and command(self.keys)==(0,0,0):
+             self.send("STOP")
++        self.publish_keys()
+ 
+     def poll(self):
+         ticket=None
+@@ -149,6 +244,7 @@ class KeyboardWindow:
+             if event in ("trying","lost"):
+                 self.ui_session=session
+                 self.ready=self.identified=False
++                self.lift_down.clear()
+                 self.blocked.update(self.keys)
+                 self.keys.clear()
+                 ticket=None
+@@ -164,13 +260,18 @@ class KeyboardWindow:
+                 self.trace_left -= 1
+             if row.startswith("READY "):
+                 self.keys.clear()
++                self.lift_down.clear()
++                self.lift_fault=False
+                 self.ready=False
+-                self.identified=row == BOARD_READY
++                self.identified=row in BOARD_READY
++                self.board_version=((5 if "KEYS-5" in row else 4) if self.identified else 0)
+                 if self.identified:
+                     self.state.set("已连树莓派，正在接收小车状态")
++                    self.lift_state.set("升降：等待状态" if self.board_version>=5
++                                        else "升降：本车为 v4，没有升降接口")
+                 else:
+                     self.stop()
+-                    self.status.set("等待修正轮向的 v2 固件")
++                    self.status.set("车板固件版本不匹配")
+                     self.state.set("车板回报了其他版本")
+             elif row.startswith("P ") and row[2:].isdigit():
+                 ticket=row[2:]
+@@ -178,19 +279,29 @@ class KeyboardWindow:
+                 if not self.identified: continue
+                 self.last_state=time.monotonic()
+                 self.ready=True
+-                self.status.set("已连接 · 轮向 v2 · 在本窗口按键")
++                self.status.set("已连接 · v5 底盘 · 可升降" if self.board_version>=5
++                                else "已连接 · v4 底盘 · 无升降")
+                 state=dict(p.split("=",1) for p in row.split()[1:] if "=" in p)
+                 mv=int(state.get("mv","0"))
+                 mode="驱动中" if state.get("active")=="1" else "静止"
+-                if state.get("fault")=="1": mode="车轮保护，请松键停车"
++                if state.get("fault")=="1": mode="车轮/升降保护，请松键停车"
+                 elif mv<6100: mode="等待电机电池"
+                 self.state.set(f"{mode}     板载电压 {mv/1000:.2f} V")
++            elif row.startswith("LIFT STATE "):
++                self.on_lift_state(row)
++            elif row.startswith("LIFT REFUSED "):
++                fields=dict(p.split("=",1) for p in row.split()[1:] if "=" in p)
++                self.lift_state.set("升降被拒绝："+fields.get("reason","unknown"))
+             elif row:
+                 self.state.set(failure_text(row))
+         if self.ready and time.monotonic()-self.last_state>1.0:
+             self.stop()
+             self.ready=False
+             self.status.set("等待小车实时状态 · 已停车")
++        now=time.monotonic()
++        if (getattr(self,"display_keys",False) and now-getattr(self,"last_keys_tx",0.)>=.15):
++            self.last_keys_tx=now
++            self.publish_keys()
+         if ticket is not None and self.identified:
+             x,y,r=command(self.keys) if self.ready else (0,0,0)
+             self.send(f"V {ticket} {x} {y} {r}")
+diff --git a/tools/keyboard_teleop/keyboard.py b/tools/keyboard_teleop/keyboard.py
+index 627c9c1..4d48c9b 100644
+--- a/tools/keyboard_teleop/keyboard.py
++++ b/tools/keyboard_teleop/keyboard.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Foreground keyboard control for the v4 chassis over SSH."""
++"""Foreground keyboard control for the v4/v5 chassis and v5 lift over SSH."""
+ import argparse
+ from datetime import datetime
+ import json
+@@ -12,8 +12,8 @@ from hardware_keys import hardware_keys
+ 
+ TRACE_DIR = Path.home() / '.dase7503' / 'teleop'
+ RELEASE_DELAY_MS = 25
+-TRANSLATION_MM_S = 250
+-YAW_MRAD_S = 700
++TRANSLATION_MM_S = 550
++YAW_MRAD_S = 1700
+ 
+ 
+ def command(keys):
+@@ -25,7 +25,6 @@ def command(keys):
+ 
+ 
+ handoff.command = command
+-handoff.BOARD_READY = 'READY DASE7503-PI-KEYS-4 READY'
+ 
+ 
+ def state_health(row):
+@@ -38,7 +37,8 @@ def state_health(row):
+             values[key] = tuple(float(v) for v in fields[key].split(','))
+             if len(values[key]) != count or not all(map(math.isfinite, values[key])):
+                 return False, False
+-        healthy = mv >= 6500 and active in (0, 1) and fault == 0
++        # Voltage is telemetry only (gate removed 2026-11-24, same as the ROS bridge).
++        healthy = active in (0, 1) and fault == 0
+         idle = active == 0 and not any(values['cmd']) and not any(values['t'])
+         idle = idle and all(abs(v) <= 2 for v in values['speed'])
+         return healthy, healthy and idle
+@@ -76,7 +76,11 @@ class Keyboard(handoff.KeyboardWindow):
+     def check_focus(self):
+         if not self.closed and self.root.focus_displayof() is None:
+             self.record('focus_lost')
+-            self.stop()
++            self.lift_down.clear()
++            # Clicking another window must not abort a running lift: the Pi
++            # bridge keeps it alive and the wheels are already stopped.
++            if self.lift_phase != 'moving':
++                self.stop()
+ 
+     def record(self, kind, **data):
+         if self.event_log:
+@@ -89,9 +93,12 @@ class Keyboard(handoff.KeyboardWindow):
+     def enable(self):
+         if not self.reconcile_hardware():
+             return False
++        if self.lift_phase == 'moving':
++            self.guard.set('升降动作进行中，暂不能启用')
++            return False
+         if not (self.ready and self.identified and self.healthy and self.idle
+                 and time.monotonic() - self.last_state <= .6):
+-            self.guard.set('暂不能启用：等待无故障、供电正常的静止反馈')
++            self.guard.set('暂不能启用：等待无故障的静止反馈')
+             return False
+         self.blocked.update(self.keys)
+         self.blocked.update(self.hardware_down)
+@@ -197,7 +204,10 @@ class Keyboard(handoff.KeyboardWindow):
+                 self.healthy, self.idle = state_health(row)
+                 if not self.healthy:
+                     self.stop()
+-                    self.guard.set('反馈异常、电压偏低或车轮保护 · 键盘已禁用')
++                    if self.lift_fault:
++                        self.guard.set('升降故障 · 停稳后按 5 复位，再按 1 初始化')
++                    else:
++                        self.guard.set('反馈异常或车轮保护 · 键盘已禁用')
+                     # Keep malformed data away from upstream's unchecked int().
+                     try:
+                         values = dict(p.split('=', 1) for p in row.split()[1:] if '=' in p)
+@@ -207,7 +217,7 @@ class Keyboard(handoff.KeyboardWindow):
+             elif row.startswith('FAULT '):
+                 self.healthy = self.idle = False
+                 self.stop()
+-                self.guard.set('ESP32 触发车轮保护 · 请检查轮子和接线后再启用')
++                self.guard.set('ESP32 触发保护（车轮或升降）· 检查后再启用')
+         return event
+ 
+     def poll(self):
+@@ -270,7 +280,8 @@ def keyboard_check():
+ 
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument('--host', help='Pi IP address, hostname or OpenSSH Host alias')
++    parser.add_argument('--host', default='10.42.0.1',
++                        help='Pi address (default 10.42.0.1, the Pi AP) or OpenSSH Host alias')
+     parser.add_argument('--user', help='Pi SSH user (defaults to SSH config or the local username)')
+     parser.add_argument('--identity-file', type=Path, help='Optional SSH private key; keep it outside this repository')
+     parser.add_argument('--host-key-alias', help='Existing known_hosts name for this Pi, if needed')
+diff --git a/tools/keyboard_teleop/pi/bridge.py b/tools/keyboard_teleop/pi/bridge.py
+index 86fd868..d13b2ca 100644
+--- a/tools/keyboard_teleop/pi/bridge.py
++++ b/tools/keyboard_teleop/pi/bridge.py
+@@ -8,18 +8,27 @@ import math
+ import os
+ import select
+ import signal
++import socket
+ import sys
+ import termios
+ import time
+ import tty
+ 
+-IDENTITY = "DASE7503-PI-KEYS-4 READY"
++IDENTITIES = ("DASE7503-PI-KEYS-4 READY", "DASE7503-PI-KEYS-5 READY")
++# Legacy v4 identity: update_firmware.py still uses it for its v4 image check.
++IDENTITY = IDENTITIES[0]
++LIFT_ACTIONS = ("INIT", "UP", "DOWN", "RESET", "STOP")
++LIFT_SETTLE_S = .9
++LIFT_KEEP_S = .25
+ POLL_PERIOD = 0.05
+ INPUT_LEASE = 0.22
++MAX_TRANSLATION_MM_S = 550
++MAX_YAW_MRAD_S = 1700
+ 
+ 
+ def valid_velocity(x, y, r):
+-    return abs(x) <= 250 and abs(y) <= 250 and x*x+y*y <= 250*250 and abs(r) <= 700
++    return (abs(x) <= MAX_TRANSLATION_MM_S and abs(y) <= MAX_TRANSLATION_MM_S
++            and x*x+y*y <= MAX_TRANSLATION_MM_S**2 and abs(r) <= MAX_YAW_MRAD_S)
+ 
+ 
+ def find_port():
+@@ -33,10 +42,14 @@ def find_port():
+ 
+ 
+ class Board:
+-    def __init__(self, path, expected=(IDENTITY,)):
++    def __init__(self, path, expected=IDENTITIES):
++        if isinstance(expected, str):
++            expected = (expected,)
+         self.fd = os.open(path, os.O_RDWR | os.O_NONBLOCK | os.O_NOCTTY)
+         self.buffer = bytearray()
+         self.identified = False
++        self.identity = ""
++        self.version = 0
+         exclusive = False
+         try:
+             fcntl.flock(self.fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+@@ -54,6 +67,7 @@ class Board:
+                 reply = next((row for row in self.lines(0.2) if row in expected), None)
+                 if reply:
+                     self.identity = reply
++                    self.version = 5 if "KEYS-5" in reply else 4
+                     self.identified = True
+                     self.send("STOP")
+                     break
+@@ -96,15 +110,119 @@ class Board:
+                 os.close(self.fd)
+ 
+ 
++class LiftRelay:
++    """Turn id-less lift keys into v5 board requests and keep them alive.
++
++    The board only accepts ``LIFT <ACTION> <id>`` with a strictly increasing id,
++    refuses to start until the chassis has been still for 500 ms, and times a
++    running lift out within 750 ms without ``LIFT KEEP <id>``. This relay keeps
++    all three rules in one place so the GUI stays a dumb key sender.
++    """
++
++    def __init__(self, board):
++        self.board = board
++        self.phase = "unknown"
++        self.estimate = "unknown"
++        self.active_id = 0
++        self.next_id = int(time.time())
++        self.last_keep = 0.
++        self.pending = None
++        self.last_action = None
++        self.last_request_id = 0
++        self.last_sent_at = 0.
++        self.retried = False
++
++    def observe(self, row):
++        if row.startswith("LIFT STATE "):
++            try:
++                fields = dict(p.split("=", 1) for p in row.split()[1:] if "=" in p)
++            except ValueError:
++                return True
++            self.phase = fields.get("phase", "unknown")
++            self.estimate = fields.get("estimate", "unknown")
++            try:
++                request_id = int(fields.get("id", "0"))
++            except ValueError:
++                request_id = 0
++            self.active_id = request_id if self.phase == "moving" else 0
++            return True
++        if row.startswith("LIFT REFUSED "):
++            try:
++                fields = dict(p.split("=", 1) for p in row.split()[1:] if "=" in p)
++                request_id = int(fields.get("id", "0"))
++            except ValueError:
++                request_id = 0
++            # A lift requested right after stopping can arrive before the board's
++            # 500 ms settle window has elapsed. Retry that one refusal once.
++            if (self.last_action is not None and request_id == self.last_request_id
++                    and fields.get("reason") == "chassis_not_settled" and not self.retried):
++                self.retried = True
++                self.pending = (time.monotonic() + .5, self.last_action)
++                return False
++            return True
++        return False
++
++    def busy(self, now=None):
++        """True from the lift request until the board is known to be idle again."""
++        now = time.monotonic() if now is None else now
++        return (self.pending is not None or self.phase == "moving"
++                or now - self.last_sent_at < .5)
++
++    def request(self, action):
++        if action not in LIFT_ACTIONS:
++            return False
++        if action == "STOP":
++            self.pending = None
++            self.board.send("LIFT STOP")
++            return True
++        # Stop the wheels first, then let the board's 500 ms settle check pass.
++        self.board.send("STOP")
++        self.last_action = action
++        self.retried = False
++        self.pending = (time.monotonic() + LIFT_SETTLE_S, action)
++        return True
++
++    def tick(self, now):
++        if self.pending is not None and now >= self.pending[0]:
++            action = self.pending[1]
++            self.pending = None
++            self.next_id = max(self.next_id + 1, int(time.time()))
++            self.last_request_id = self.next_id
++            self.last_sent_at = now
++            self.board.send(f"LIFT {action} {self.next_id}")
++        if self.active_id and now - self.last_keep >= LIFT_KEEP_S:
++            self.board.send(f"LIFT KEEP {self.active_id}")
++            self.last_keep = now
++
++
++def is_idle_state(row):
++    """True for an accepted, standing-still STATE row from either v4 or v5."""
++    if not row.startswith("STATE "):
++        return False
++    try:
++        fields = dict(item.split("=", 1) for item in row.split()[1:] if "=" in item)
++        return (fields["active"] == "0" and fields["fault"] == "0"
++                and not any(int(v) for v in fields["t"].split(","))
++                and all(abs(float(v)) <= 2 for v in fields["speed"].split(",")))
++    except (KeyError, ValueError):
++        return False
++
++
+ def check(board):
+-    print(IDENTITY, flush=True)
++    print(board.identity, flush=True)
+     # Expected forward wheel speeds in the slide's order: FL, FR, RL, RR.
+     probes = {(250,0,0):(250,250,250,250), (-250,0,0):(-250,-250,-250,-250),
+               (0,250,0):(-250,250,250,-250), (0,-250,0):(250,-250,-250,250),
+               (0,0,700):(-115.5,115.5,-115.5,115.5), (0,0,-700):(115.5,-115.5,115.5,-115.5),
+               (250,0,700):(134.5,365.5,134.5,365.5), (250,0,-700):(365.5,134.5,365.5,134.5),
+               (176,176,0):(0,352,352,0), (176,-176,0):(352,0,0,352),
+-              (176,176,700):(-90.424,366,185.149,90.424)}
++              (120,120,700):(-115.5,355.5,124.5,115.5)}
++    if board.version >= 5:
++        # Current v5 keeps the navigation wheel limit at 1000 mm/s.
++        probes.update({(550,0,0):(550,550,550,550),
++                       (388,388,0):(0,776,776,0),
++                       (0,0,1700):(-280.5,280.5,-280.5,280.5),
++                       (550,0,1700):(269.5,830.5,269.5,830.5)})
+     for values, expected in probes.items():
+         command = "PLAN %d %d %d" % values
+         board.send(command)
+@@ -124,16 +242,26 @@ def check(board):
+             raise RuntimeError("No reply to " + command)
+     board.send("STATUS")
+     end = time.monotonic() + 1
++    idle = lift_idle = False
+     while time.monotonic() < end:
+         for line in board.lines(.12):
+-            if line.startswith("STATE ") and "active=0 fault=0 " in line and line.endswith(" s1=0"):
+-                print("CHECK PASS cardinal, diagonal, yaw and combined commands in physical wheel order. " + line, flush=True)
+-                return
++            if is_idle_state(line):
++                idle = True
++            elif line.startswith("LIFT STATE "):
++                fields = dict(p.split("=", 1) for p in line.split()[1:] if "=" in p)
++                lift_idle = fields.get("phase") in ("idle", "complete") and fields.get("fault") == "0"
++        if idle and (board.version < 5 or lift_idle):
++            print("CHECK PASS cardinal, diagonal, yaw and combined commands in physical wheel order; "
++                  "lift idle.", flush=True)
++            return
+     raise RuntimeError("Idle state was not confirmed")
+ 
+ 
+ def serve(board):
+-    print("READY " + IDENTITY, flush=True)
++    print("READY " + board.identity, flush=True)
++    lift = LiftRelay(board) if board.version >= 5 else None
++    display = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
++    display.setblocking(False)
+     fd = sys.stdin.fileno()
+     os.set_blocking(fd, False)
+     pending = deque(maxlen=8)
+@@ -143,8 +271,10 @@ def serve(board):
+     buffer = bytearray()
+     while True:
+         now = time.monotonic()
++        if lift is not None:
++            lift.tick(now)
+         if moving and now-last_input > INPUT_LEASE:
+-            board.send("STOP")
++            board.send("V 0 0 0" if lift is not None and lift.busy(now) else "STOP")
+             moving = False
+         if now >= next_poll:
+             sequence += 1
+@@ -154,7 +284,9 @@ def serve(board):
+         readable = select.select([fd, board.fd], [], [], max(0, next_poll-time.monotonic()))[0]
+         if board.fd in readable:
+             for row in board.lines():
+-                if row.startswith(("STATE ", "FAULT ")):
++                if lift is not None and lift.observe(row):
++                    print(row, flush=True)
++                elif row.startswith(("STATE ", "FAULT ")):
+                     print(row, flush=True)
+         if fd not in readable:
+             continue
+@@ -168,11 +300,23 @@ def serve(board):
+         buffer=bytearray(rows.pop())
+         for row in rows:
+             words=row.split()
++            if words[:1] == [b"K"] and len(row) > 2:
++                try:
++                    display.sendto(row[2:].strip(), ("127.0.0.1", 17504))
++                except OSError:
++                    pass
++                continue
+             if words == [b"STOP"]:
+                 board.send("STOP")
+                 pending.clear()
+                 moving=False
+                 continue
++            if (lift is not None and len(words)==2 and words[0]==b"LIFT"
++                    and words[1].decode("ascii", "replace") in LIFT_ACTIONS):
++                if lift.request(words[1].decode("ascii", "replace")):
++                    pending.clear()
++                    moving=False
++                continue
+             if len(words)!=5 or words[0]!=b"V":
+                 continue
+             try:
+@@ -186,6 +330,13 @@ def serve(board):
+             last_accepted=ticket
+             last_input=now
+             moving=bool(x or y or r)
++            if lift is not None and lift.busy(now):
++                # A global STOP aborts an active lift (error=global_stop). While a
++                # lift is requested/running, stop wheels with V 0 0 0 and drop
++                # nonzero drive commands; only LIFT STOP may cancel the lift.
++                if not moving:
++                    board.send("V 0 0 0")
++                continue
+             board.send(f"V {x} {y} {r}" if moving else "STOP")
+ 
+ 
+diff --git a/tools/keyboard_teleop/pi/pi_diagnostic_bridge.py b/tools/keyboard_teleop/pi/pi_diagnostic_bridge.py
+index ef2e6ff..df3753c 100644
+--- a/tools/keyboard_teleop/pi/pi_diagnostic_bridge.py
++++ b/tools/keyboard_teleop/pi/pi_diagnostic_bridge.py
+@@ -1,8 +1,9 @@
+ #!/usr/bin/env python3
+-"""v4 keyboard relay with 50 Hz STATUS queries and timestamped UART evidence.
++"""Keyboard relay with 50 Hz STATUS queries and timestamped UART evidence.
+ 
+ No firmware change: STATUS never changes targets or refreshes the motor watchdog.
+ The normal keyboard ticket period (50 ms) and input lease (220 ms) stay intact.
++v5 lift requests go through the same relay as bridge.py.
+ """
+ import argparse
+ from collections import deque
+@@ -16,7 +17,8 @@ import socket
+ import sys
+ import time
+ 
+-from bridge import Board, IDENTITY, INPUT_LEASE, POLL_PERIOD, find_port, valid_velocity
++from bridge import (Board, INPUT_LEASE, LIFT_ACTIONS, LiftRelay, POLL_PERIOD,
++                    find_port, valid_velocity)
+ 
+ 
+ def serve(board, log, status_period=.02, wheel_telemetry=None):
+@@ -27,7 +29,10 @@ def serve(board, log, status_period=.02, wheel_telemetry=None):
+         board.send(line)
+         record('uart_tx', line)
+ 
+-    print('READY ' + IDENTITY, flush=True)
++    print('READY ' + board.identity, flush=True)
++    lift = LiftRelay(board) if board.version >= 5 else None
++    display = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
++    display.setblocking(False)
+     fd = sys.stdin.fileno()
+     os.set_blocking(fd, False)
+     pending = deque(maxlen=8)
+@@ -37,8 +42,10 @@ def serve(board, log, status_period=.02, wheel_telemetry=None):
+     buffer = bytearray()
+     while True:
+         now = time.monotonic()
++        if lift is not None:
++            lift.tick(now)
+         if moving and now - last_input > INPUT_LEASE:
+-            send('STOP')
++            send('V 0 0 0' if lift is not None and lift.busy(now) else 'STOP')
+             moving = False
+         if now >= next_status:
+             send('STATUS')
+@@ -60,7 +67,9 @@ def serve(board, log, status_period=.02, wheel_telemetry=None):
+                         # A display/odometry fault must not interrupt the drive watchdog.
+                         pass
+                 record('uart_rx', row)
+-                if row.startswith(('STATE ', 'FAULT ')):
++                if lift is not None and lift.observe(row):
++                    print(row, flush=True)
++                elif row.startswith(('STATE ', 'FAULT ')):
+                     print(row, flush=True)
+         if fd not in readable:
+             continue
+@@ -74,11 +83,24 @@ def serve(board, log, status_period=.02, wheel_telemetry=None):
+         buffer = bytearray(rows.pop())
+         for row in rows:
+             words = row.split()
++            if words[:1] == [b'K'] and len(row) > 2:
++                try:
++                    display.sendto(row[2:].strip(), ('127.0.0.1', 17504))
++                except OSError:
++                    pass
++                continue
+             if words == [b'STOP']:
+                 send('STOP')
+                 pending.clear()
+                 moving = False
+                 continue
++            if (lift is not None and len(words) == 2 and words[0] == b'LIFT'
++                    and words[1].decode('ascii', 'replace') in LIFT_ACTIONS):
++                if lift.request(words[1].decode('ascii', 'replace')):
++                    pending.clear()
++                    moving = False
++                record('accepted_input', row.decode('ascii', 'replace'))
++                continue
+             if len(words) != 5 or words[0] != b'V':
+                 continue
+             try:
+@@ -93,6 +115,13 @@ def serve(board, log, status_period=.02, wheel_telemetry=None):
+             last_accepted = ticket
+             last_input = now
+             moving = bool(x or y or yaw)
++            if lift is not None and lift.busy(now):
++                # A global STOP aborts an active lift; use V 0 0 0 instead.
++                if not moving:
++                    send('V 0 0 0')
++                else:
++                    record('rejected_input', row.decode('ascii', 'replace'))
++                continue
+             send(f'V {x} {y} {yaw}' if moving else 'STOP')
+ 
+ 
+diff --git a/tools/keyboard_teleop/tests/check_diagnostic_relay.py b/tools/keyboard_teleop/tests/check_diagnostic_relay.py
+index 1cd6306..fe197c2 100644
+--- a/tools/keyboard_teleop/tests/check_diagnostic_relay.py
++++ b/tools/keyboard_teleop/tests/check_diagnostic_relay.py
+@@ -90,7 +90,7 @@ def main():
+             # Obtain a ticket after draining old stdout messages.
+             while not output.empty(): output.get_nowait()
+             token = until(lambda row: row.startswith('P ')).split()[1]
+-            send(f'V {token} 251 0 0')
++            send(f'V {token} 551 0 0')
+             until(lambda row: row.startswith('STATE '))
+             assert sum(row.startswith('V ') for _, row in wire) == accepted
+             while not output.empty(): output.get_nowait()
+diff --git a/tools/keyboard_teleop/tests/test_keyboard.py b/tools/keyboard_teleop/tests/test_keyboard.py
+index 6824556..ac60d95 100644
+--- a/tools/keyboard_teleop/tests/test_keyboard.py
++++ b/tools/keyboard_teleop/tests/test_keyboard.py
+@@ -15,6 +15,8 @@ from hardware_keys import (MacHardwareKeys, WindowsHardwareKeys, KEY_CODES,
+                            HID_SYSTEM_STATE, WINDOWS_KEY_CODES)
+ 
+ IDLE = 'STATE mv=7301 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=0,0,0,0 s1=0'
++V5_IDLE = ('STATE mv=7301 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=0,0,0,0 s1=0 '
++           'enc=0,0,0,0 boot=1 drive_fault=0')
+ 
+ 
+ class KeyboardTest(unittest.TestCase):
+@@ -40,6 +42,12 @@ class KeyboardTest(unittest.TestCase):
+         w.root.after.side_effect = after
+         w.root.after_cancel.side_effect = lambda token: self.timers.pop(token, None)
+         w.last_state = time.monotonic()
++        w.board_version = 5
++        w.lift_phase = 'idle'
++        w.lift_estimate = 'down'
++        w.lift_fault = False
++        w.lift_down = set()
++        w.lift_state = Mock()
+         w.ui_session = w.proc_session = 1
+         w.inbox = queue.Queue()
+         w.install_inbox_guard()
+@@ -75,7 +83,7 @@ class KeyboardTest(unittest.TestCase):
+         self.confirm_release('w')
+         w.press(key)
+         self.receive('P 3')
+-        self.assertEqual(self.wire()[-1], 'V 3 250 0 0')
++        self.assertEqual(self.wire()[-1], 'V 3 550 0 0')
+ 
+     def test_fault_clearing_does_not_reenable_or_replay(self):
+         w = self.window
+@@ -102,7 +110,7 @@ class KeyboardTest(unittest.TestCase):
+         w.press(SimpleNamespace(keysym='w'))
+         w.inbox.put((1, 'lost', 'network lost'))
+         w.inbox.put((2, 'trying', ''))
+-        w.inbox.put((2, 'line', handoff.BOARD_READY))
++        w.inbox.put((2, 'line', handoff.BOARD_READY[-1]))
+         w.inbox.put((2, 'line', IDLE))
+         w.inbox.put((2, 'line', 'P 1'))
+         w.proc_session = 2
+@@ -114,7 +122,7 @@ class KeyboardTest(unittest.TestCase):
+         w = self.window
+         w.last_state -= 1
+         self.assertFalse(w.enable())
+-        for row in (IDLE.replace('7301', '6400'), IDLE.replace('active=0', 'active=1'),
++        for row in (IDLE.replace('active=0', 'active=1'),
+                     IDLE.replace('speed=0,0,0,0', 'speed=3,0,0,0'),
+                     IDLE.replace('speed=0,0,0,0', 'speed=nan,0,0,0')):
+             self.receive(row)
+@@ -140,8 +148,8 @@ class KeyboardTest(unittest.TestCase):
+         self.assertEqual(self.wire(), ['V 7 0 0 0'])
+ 
+     def test_single_held_key_repeat_never_inserts_stop(self):
+-        for name, velocity in (('w', '250 0 0'), ('up', '250 0 0'),
+-                               ('q', '0 0 700'), ('left', '0 0 700')):
++        for name, velocity in (('w', '550 0 0'), ('up', '550 0 0'),
++                               ('q', '0 0 1700'), ('left', '0 0 1700')):
+             self.setUp()
+             w = self.window
+             w.enable()
+@@ -166,9 +174,9 @@ class KeyboardTest(unittest.TestCase):
+         forward, left = SimpleNamespace(keysym='w'), SimpleNamespace(keysym='q')
+         w.press(forward); w.press(left)
+         w.release(left); self.receive(IDLE, 'P 1'); w.press(left)
+-        self.assertEqual(self.wire()[-1], 'V 1 250 0 700')
++        self.assertEqual(self.wire()[-1], 'V 1 550 0 1700')
+         w.release(left); self.confirm_release('q'); self.receive('P 2')
+-        self.assertEqual(self.wire()[-1], 'V 2 250 0 0')
++        self.assertEqual(self.wire()[-1], 'V 2 550 0 0')
+         w.release(forward); self.confirm_release('w')
+         self.assertEqual(self.wire()[-1], 'STOP')
+ 
+@@ -193,7 +201,7 @@ class KeyboardTest(unittest.TestCase):
+         self.assertEqual(self.wire()[-1], 'V 1 0 0 0')
+         w.release(key); self.confirm_release('w'); w.press(key)
+         self.receive('P 2')
+-        self.assertEqual(self.wire()[-1], 'V 2 250 0 0')
++        self.assertEqual(self.wire()[-1], 'V 2 550 0 0')
+ 
+     def test_original_handler_reproduces_stop_on_each_repeat(self):
+         # Document the prior defect using the unchanged handoff handler.
+@@ -245,7 +253,7 @@ class KeyboardTest(unittest.TestCase):
+         for key in 'wa':w.press(SimpleNamespace(keysym=key))
+         physical.remove('a')
+         self.receive(IDLE, 'P 1')
+-        self.assertEqual(self.wire()[-1], 'V 1 250 0 0')
++        self.assertEqual(self.wire()[-1], 'V 1 550 0 0')
+         physical.remove('w')
+         self.receive('P 2')
+         self.assertEqual(self.wire()[-2:], ['STOP', 'V 2 0 0 0'])
+@@ -264,7 +272,7 @@ class KeyboardTest(unittest.TestCase):
+         w = self.window
+         w.enable(); w.press(SimpleNamespace(keysym='w'))
+         w.key_reader = None
+-        w.send('V 10 250 0 0')
++        w.send('V 10 550 0 0')
+         self.assertFalse(w.armed)
+         self.assertEqual(self.wire()[-1], 'V 10 0 0 0')
+         self.assertFalse(w.enable())
+@@ -279,19 +287,19 @@ class KeyboardTest(unittest.TestCase):
+         self.assertEqual(self.wire()[-1],'V 1 0 0 0')
+         physical.clear(); w.poll()  # Lost release event is repaired by HID.
+         physical.add('w'); w.press(SimpleNamespace(keysym='w'))
+-        self.receive('P 2');self.assertEqual(self.wire()[-1],'V 2 250 0 0')
++        self.receive('P 2');self.assertEqual(self.wire()[-1],'V 2 550 0 0')
+ 
+-    def test_translation_is_250_with_normalized_diagonals_and_yaw_700(self):
++    def test_translation_is_550_with_normalized_diagonals_and_yaw_1700(self):
+         import math
+-        for key, want in [('w',(250,0,0)), ('s',(-250,0,0)),
+-                          ('a',(0,250,0)), ('d',(0,-250,0))]:
++        for key, want in [('w',(550,0,0)), ('s',(-550,0,0)),
++                          ('a',(0,550,0)), ('d',(0,-550,0))]:
+             self.assertEqual(handoff.command(set(key)), want)
+         for pair in ('wa','wd','sa','sd'):
+             x,y,yaw = handoff.command(set(pair))
+-            self.assertEqual((abs(x),abs(y),yaw),(176,176,0))
+-            self.assertLessEqual(math.hypot(x,y),250)
+-        self.assertEqual(handoff.command(set('wq')), (250,0,700))
+-        self.assertEqual(handoff.command(set('we')), (250,0,-700))
++            self.assertEqual((abs(x),abs(y),yaw),(388,388,0))
++            self.assertLessEqual(math.hypot(x,y),550)
++        self.assertEqual(handoff.command(set('wq')), (550,0,1700))
++        self.assertEqual(handoff.command(set('we')), (550,0,-1700))
+ 
+     def test_native_reader_uses_hardware_not_synthetic_session_state(self):
+         reader = MacHardwareKeys.__new__(MacHardwareKeys)
+@@ -308,5 +316,90 @@ class KeyboardTest(unittest.TestCase):
+         self.assertEqual(reader.down_keys(), {'w', 'd'})
+ 
+ 
++class LiftTest(unittest.TestCase):
++    setUp = KeyboardTest.setUp
++    wire = KeyboardTest.wire
++    receive = KeyboardTest.receive
++
++    def test_v5_lift_key_stops_wheels_but_keeps_keyboard_armed(self):
++        w = self.window
++        w.enable()
++        w.press(SimpleNamespace(keysym='2'))
++        self.assertEqual(self.wire()[-2:], ['STOP', 'LIFT UP'])
++        self.assertTrue(w.armed)
++        w.lift_state.set.assert_called()
++
++    def test_v4_board_refuses_lift_without_sending(self):
++        w = self.window
++        w.board_version = 4
++        w.enable()
++        w.press(SimpleNamespace(keysym='2'))
++        self.assertNotIn('LIFT UP', self.wire())
++
++    def test_lift_requires_enable_except_stop_and_reset(self):
++        w = self.window
++        w.press(SimpleNamespace(keysym='1'))
++        self.assertNotIn('LIFT INIT', self.wire())
++        w.press(SimpleNamespace(keysym='5'))
++        self.assertIn('LIFT RESET', self.wire())
++
++    def test_lift_up_waits_for_low_initialization(self):
++        w = self.window
++        w.lift_estimate = 'unknown'
++        w.enable()
++        w.press(SimpleNamespace(keysym='2'))
++        self.assertNotIn('LIFT UP', self.wire())
++
++    def test_lift_key_autorepeat_sends_once(self):
++        w = self.window
++        w.lift_estimate = 'up'
++        w.enable()
++        key = SimpleNamespace(keysym='3')
++        w.press(key)
++        w.armed = True  # Re-enable while the key is still physically down.
++        w.press(key)
++        self.assertEqual(self.wire().count('LIFT DOWN'), 1)
++        w.release(key)
++        w.press(key)
++        self.assertEqual(self.wire().count('LIFT DOWN'), 2)
++
++    def test_lift_busy_blocks_enable_and_further_lift(self):
++        w = self.window
++        w.lift_phase = 'moving'
++        self.assertFalse(w.enable())
++        w.enable = lambda: True  # bypass for the lift-path check below
++        w.armed = True
++        w.press(SimpleNamespace(keysym='4'))
++        self.assertNotIn('LIFT STOP', self.wire())
++
++    def test_lift_state_and_refusal_are_displayed(self):
++        w = self.window
++        row = ('LIFT STATE boot=1 id=7 phase=moving target=up estimate=unknown '
++               'source=unknown complete=0 verified=0 fault=0 pulse_us=1200 '
++               'duration_ms=5000 error=none')
++        w.on_lift_state(row)
++        self.assertEqual((w.lift_phase, w.lift_estimate), ('moving', 'unknown'))
++        w.inbox.put((1, 'line', row))
++        w.inbox.put((1, 'line', 'LIFT REFUSED id=8 reason=chassis_not_settled'))
++        w.poll()
++        self.assertEqual(w.lift_phase, 'moving')
++
++    def test_lift_fault_shows_reset_hint_not_voltage(self):
++        w = self.window
++        self.receive('LIFT STATE boot=1 id=9 phase=stopped target=up estimate=unknown '
++                  'source=unknown complete=0 verified=0 fault=1 pulse_us=1200 '
++                  'duration_ms=5000 error=global_stop')
++        self.assertTrue(w.lift_fault)
++        self.receive(IDLE.replace('fault=0', 'fault=1'))
++        w.guard.set.assert_called_with('升降故障 · 停稳后按 5 复位，再按 1 初始化')
++
++    def test_v5_state_is_parsed_as_healthy(self):
++        self.assertEqual(state_health(V5_IDLE), (True, True))
++
++    def test_low_voltage_is_telemetry_only(self):
++        self.assertEqual(state_health(IDLE.replace('7301', '5900')), (True, True))
++        self.assertEqual(state_health(IDLE.replace('7301', '0')), (True, True))
++
++
+ if __name__ == '__main__':
+     unittest.main()

@@ -1,0 +1,13 @@
+active
+active
+enabled
+#!/bin/bash
+# DASE7503: launch the real camera + QR scanner with the required environment.
+source /opt/ros/jazzy/setup.bash
+source /home/ray/camera_ws/install/setup.bash
+source /home/ray/.local/share/dase7503/current/source/ros_ws/install/setup.bash
+export ROS_DOMAIN_ID=75
+export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+exec ros2 launch robot_bringup camera.launch.py orientation:=0
+   1198 /usr/bin/python3 /home/ray/.local/share/dase7503/qr_logger/qr_logger.py
+   4858 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch robot_bringup camera.launch.py orientation:=0

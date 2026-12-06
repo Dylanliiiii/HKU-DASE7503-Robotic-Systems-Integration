@@ -1,0 +1,22 @@
+第五轮完整流程测试（树莓派终端）
+
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round5-t3c0p2kx
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+systemctl --user stop dase7503-full-run.service dase7503-full-stack.service 2>/dev/null || true
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare &&
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+
+Ctrl-C 中止。需要另一终端停车时：
+DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round5-t3c0p2kx bash /home/ray/dase7503_offline_timing/round5-t3c0p2kx/source/scripts/full_mission.sh stop
+
+上一轮171.42秒只是开始扫END，不是全程完成时间。以本轮START实际识别到MISSION_COMPLETE计时，必须有六次实际扫码、四次UP和四次DOWN，才算完整成绩。
+
+最新完整成功回退：第三轮 e011e13，188.51秒。将上面第一行改为：
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round3-Z3j5S5qa
+然后重跑同一组prepare/run。不能只改motion_profile=baseline充当完整回退。
+
+第四轮完整备份（含未识别END的完整日志）：
+../Backups/时间优化第四轮_END未识别_20261126_8a7c754
+备份归档SHA256：f6dff01b1c075341e2ba579dbca095a3645afa4d7c96883a6b0068e576281b77

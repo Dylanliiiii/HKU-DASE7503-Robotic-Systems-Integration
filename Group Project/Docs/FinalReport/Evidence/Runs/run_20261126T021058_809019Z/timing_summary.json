@@ -1,0 +1,37 @@
+{
+  "start_to_complete_s": 179.2968668937683,
+  "log_checks_passed": true,
+  "recorded_time_under_180s": true,
+  "target_s": 180.0,
+  "seconds_over_target": 0.0,
+  "groups_s": {
+    "heading": 4.14637303352356,
+    "navigation": 36.386842489242554,
+    "short_moves": 107.93431091308594,
+    "qr": 12.309509992599487,
+    "lift": 16.481040000915527
+  },
+  "by_leg_s": {
+    "heading:start_departure": 4.14637303352356,
+    "navigation:scan_approach": 11.982429265975952,
+    "short_moves:scan": 24.592376708984375,
+    "qr:RACKA": 0.177138090133667,
+    "short_moves:pickup": 29.538652896881104,
+    "lift:UP": 8.294248104095459,
+    "navigation:transit": 11.213493347167969,
+    "navigation:drop_approach": 13.190919876098633,
+    "short_moves:drop": 18.99614119529724,
+    "lift:DOWN": 8.186791896820068,
+    "short_moves:exit": 14.771414995193481,
+    "short_moves:exit_clear": 12.27740216255188,
+    "short_moves:scan_stage": 2.5323240756988525,
+    "qr:RACKB": 11.403738975524902,
+    "qr:RACKC": 0.24445581436157227,
+    "qr:RACKD": 0.27097010612487793,
+    "short_moves:end_scan": 5.225998878479004,
+    "qr:END": 0.21320700645446777
+  },
+  "other_intervals_s": 2.038790464401245,
+  "problems": [],
+  "limitation": "Log checks cannot confirm physical clearance, no contact, placement accuracy or repeatability."
+}

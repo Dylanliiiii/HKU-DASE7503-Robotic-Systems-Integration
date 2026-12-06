@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>car_lift_description</name>
+  <version>0.1.0</version>
+  <description>DASE 7503 car geometry and lift description.</description>
+  <maintainer email="maintainers@invalid.example">DASE 7503 project team</maintainer>
+  <license>Unspecified</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

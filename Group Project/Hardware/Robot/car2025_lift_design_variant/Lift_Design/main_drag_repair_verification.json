@@ -1,0 +1,73 @@
+{
+  "configuration": "05_Drag_Lift",
+  "flexible": 1,
+  "child_fixed": false,
+  "before": {
+    "platform_origin_y_mm": 183.84913581639574,
+    "rack_x_mm": 29.970348542270184,
+    "q_mm": 55.924567908197844,
+    "errors": [
+      4.263256414560601e-14,
+      2.1413493436089023e-14,
+      3.197442310920451e-14,
+      1.4210854715202004e-14,
+      6.661338147750939e-16
+    ]
+  },
+  "verification_method": "SolidWorks native drag operator, translation with relaxation solver",
+  "ordinary_mouse_drag": "Not confirmed; awaiting user test",
+  "drags": [
+    {
+      "direction": -0.25,
+      "before": [
+        29.97035,
+        29.97035,
+        183.84914
+      ],
+      "after": [
+        25.99667,
+        25.99667,
+        191.80606
+      ],
+      "geometry": {
+        "platform_origin_y_mm": 191.8060621124102,
+        "rack_x_mm": 25.99666838553288,
+        "q_mm": 59.90303105620503,
+        "errors": [
+          1.4210854715202004e-13,
+          1.3470628083061487e-13,
+          2.4868995751603507e-14,
+          7.815970093361102e-14,
+          2.220446049250313e-16
+        ]
+      }
+    },
+    {
+      "direction": 0.25,
+      "before": [
+        25.99667,
+        25.99667,
+        191.80606
+      ],
+      "after": [
+        30.03131,
+        30.03131,
+        183.71825
+      ],
+      "geometry": {
+        "platform_origin_y_mm": 183.71824793768766,
+        "rack_x_mm": 30.0313107422563,
+        "q_mm": 55.85912396884385,
+        "errors": [
+          5.684341886080802e-14,
+          3.457536005415018e-14,
+          1.7763568394002505e-14,
+          7.105427357601002e-15,
+          1.1102230246251565e-16
+        ]
+      }
+    }
+  ],
+  "save_reopen_verification": "Passed: all five configurations, 96 attachment relationships, no feature errors",
+  "packages_updated": true
+}

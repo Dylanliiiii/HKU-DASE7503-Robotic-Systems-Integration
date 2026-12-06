@@ -1,0 +1,26 @@
+{
+  "translation_m_s": 0.55,
+  "yaw_rad_s": 1.7,
+  "deployed": true,
+  "application_sha256": "b18976293d46fd784a914de96d8752b842b4a3a14a5bf25c17d9b3c6a0223fb9",
+  "old_application_sha256": "a41ca51630c18407c06ed6052bae05cd533ea323334cb0c7aad3832f3f1b3836",
+  "firmware_change": "MAX_YAW_MRAD_S: 1600 -> 1700; all other production firmware sources unchanged",
+  "source_firmware_worktree": "/Users/dylanli/.codex/worktrees/full-mission-sim-map/dase7503-robot",
+  "pi_backup": "/home/ray/dase7503_data/teleop_speed550_yaw1700_20261126",
+  "host": "10.12.194.1",
+  "readback_match": true,
+  "partitions_unchanged": true,
+  "tests": {
+    "keyboard_and_lift_and_velocity_tests": 42,
+    "mac_keyboard_tests": 22,
+    "firmware_state_machine_suite": "passed",
+    "diagnostic_pty_check": {
+      "passed": true,
+      "lease_stop_s": 0.2444,
+      "stale_and_overspeed_rejected": true,
+      "EOF_STOP": true
+    },
+    "physical_drive_or_lift_test": false
+  },
+  "movement_or_lift_requests_sent": false
+}

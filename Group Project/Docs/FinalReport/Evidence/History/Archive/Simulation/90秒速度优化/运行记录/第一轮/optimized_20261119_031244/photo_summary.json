@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "checks": {
+    "delivery_and_collision": true,
+    "six_stationary_scans": true,
+    "end_after_delivery": true,
+    "scan_before_dock": true,
+    "choice_matches_cost": true,
+    "wheel_limits": true,
+    "mode_limits": true,
+    "start_rotation_in_place": true
+  },
+  "scans": {
+    "START": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5
+    },
+    "RACKD_SIMULATION": {
+      "passed": true,
+      "samples": 4,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5119999999999969
+    },
+    "RACKB_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5080000000000027
+    },
+    "RACKA_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5080000000000098
+    },
+    "RACKC_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5079999999999956
+    },
+    "END": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5240000000000009
+    }
+  },
+  "chosen_faces": {
+    "D": "east",
+    "B": "east",
+    "A": "east",
+    "C": "east"
+  },
+  "start_max_displacement_m": 0.002463216084358251,
+  "command_peak_wheel_rad_s": 17.000000000000007,
+  "mode_limit_violations": 0,
+  "delivery_sim_s": 82.428,
+  "start_to_end_sim_s": 85.896,
+  "under_180_sim_s": true,
+  "timing_note": "Simulation only; END stop-clock rule unconfirmed; 100s is not an acceptance condition.",
+  "under_90_sim_s": true,
+  "under_90_including_prestart": false,
+  "wheel_limit_rad_s": 17.0
+}

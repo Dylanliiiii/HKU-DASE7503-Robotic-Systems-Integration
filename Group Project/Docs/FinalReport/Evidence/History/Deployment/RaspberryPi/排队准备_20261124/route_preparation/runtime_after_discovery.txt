@@ -1,0 +1,5 @@
+active
+active
+active
+inactive
+   1155 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch robot_bringup camera.launch.py orientation:=0

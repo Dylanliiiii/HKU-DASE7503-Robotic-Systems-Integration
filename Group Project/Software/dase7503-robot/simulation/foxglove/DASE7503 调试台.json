@@ -1,0 +1,268 @@
+{
+  "configById": {
+    "RawMessages!phase": {
+      "topicPath": "/dashboard/phase.data",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!lift": {
+      "topicPath": "/dashboard/lift_mm.data",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!qr": {
+      "topicPath": "/dashboard/simulated_qr.data",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "Teleop!translate": {
+      "topic": "/dashboard/manual_translate",
+      "publishRate": 15,
+      "stopOnRelease": true,
+      "upButton": {
+        "field": "linear-x",
+        "value": 0.08
+      },
+      "downButton": {
+        "field": "linear-x",
+        "value": -0.08
+      },
+      "leftButton": {
+        "field": "linear-y",
+        "value": 0.08
+      },
+      "rightButton": {
+        "field": "linear-y",
+        "value": -0.08
+      }
+    },
+    "Teleop!turn": {
+      "topic": "/dashboard/manual_turn",
+      "publishRate": 15,
+      "stopOnRelease": true,
+      "upButton": {
+        "field": "angular-z",
+        "value": 0
+      },
+      "downButton": {
+        "field": "angular-z",
+        "value": 0
+      },
+      "leftButton": {
+        "field": "angular-z",
+        "value": 0.25
+      },
+      "rightButton": {
+        "field": "angular-z",
+        "value": -0.25
+      }
+    },
+    "RawMessages!movement": {
+      "topicPath": "/odom.twist.twist",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false
+    },
+    "RawMessages!cameraqr": {
+      "topicPath": "/perception/qr",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false
+    },
+    "3D!field": {
+      "followTf": "map",
+      "cameraState": {
+        "distance": 3.7,
+        "perspective": false,
+        "phi": 0,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          1.16,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 0,
+        "fovy": 45,
+        "near": 0.01,
+        "far": 100
+      },
+      "scene": {
+        "transforms": {
+          "showLabel": false,
+          "visible": false
+        }
+      },
+      "transforms": {},
+      "layers": {},
+      "topics": {
+        "/map": {
+          "visible": true
+        },
+        "/scan": {
+          "visible": true,
+          "pointSize": 2,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo"
+        },
+        "/plan": {
+          "visible": true,
+          "lineWidth": 0.025
+        },
+        "/robot_description": {
+          "visible": true
+        },
+        "/navigation_map": {
+          "visible": false
+        }
+      },
+      "followMode": "follow-pose",
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {}
+    },
+    "Image!2frdyv7": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 60,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {},
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {
+        "imageTopic": "/camera/image_raw",
+        "rotation": 0,
+        "annotations": {}
+      }
+    },
+    "RawMessages!camera": {
+      "topicPath": "/dashboard/camera_status.data",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "Tab!operation": {
+      "activeTabIdx": 0,
+      "tabs": [
+        {
+          "title": "任务与扫码",
+          "layout": {
+            "direction": "column",
+            "first": {
+              "direction": "row",
+              "first": "RawMessages!phase",
+              "second": "RawMessages!lift",
+              "splitPercentage": 50
+            },
+            "second": "RawMessages!qr",
+            "splitPercentage": 45
+          }
+        },
+        {
+          "title": "前后左右 / 转向",
+          "layout": {
+            "direction": "row",
+            "first": "Teleop!translate",
+            "second": "Teleop!turn",
+            "splitPercentage": 50
+          }
+        },
+        {
+          "title": "实测速度 / 相机识码",
+          "layout": {
+            "direction": "row",
+            "first": "RawMessages!movement",
+            "second": "RawMessages!cameraqr",
+            "splitPercentage": 50
+          }
+        }
+      ]
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "linkedGlobalVariables": [],
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "direction": "row",
+    "first": "3D!field",
+    "second": {
+      "direction": "column",
+      "first": {
+        "direction": "column",
+        "first": "Image!2frdyv7",
+        "second": "RawMessages!camera",
+        "splitPercentage": 71.00995393211109
+      },
+      "second": "Tab!operation",
+      "splitPercentage": 59
+    },
+    "splitPercentage": 60
+  }
+}

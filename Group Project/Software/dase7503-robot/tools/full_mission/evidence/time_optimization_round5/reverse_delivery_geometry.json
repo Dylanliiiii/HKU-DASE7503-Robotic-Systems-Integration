@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "counts": {
+    "carry": 30,
+    "placement_exit": 135,
+    "end_motion": 405,
+    "d_scan_motion": 90,
+    "end_qr_envelope": 1620
+  },
+  "models": [
+    {
+      "acceleration": 0.6
+    },
+    {
+      "acceleration": 0.3,
+      "response_time": 0.16
+    },
+    {
+      "acceleration": 0.6,
+      "tracking_gain": 0.65,
+      "deadband": 0.01
+    }
+  ],
+  "scene_sources": [
+    "nominal",
+    "recorded",
+    "run_20261126T002012_008216Z"
+  ],
+  "local_empty_linear_mps": 0.3,
+  "d_scan_angular_radps": 1.6,
+  "end_scan_angular_radps": 1.4,
+  "end_search_offsets_m": [
+    0.02,
+    0.03,
+    0.0,
+    -0.02,
+    -0.03,
+    0.0
+  ],
+  "end_search_guard_envelope_m": 0.04,
+  "map_offsets_m": [
+    -0.03,
+    0.0,
+    0.03
+  ],
+  "nav_longitudinal_offsets_m": [
+    -0.06,
+    0.0,
+    0.06
+  ],
+  "end_model_seconds_range": [
+    3.8000000000000003,
+    5.4
+  ],
+  "loaded_turn_removed": true,
+  "exit_model_coasted_distances_m": [
+    0.3656574062200852,
+    0.37933456704094065,
+    0.3552058695360396
+  ],
+  "limitation": "Model scenarios only; not physical clearance/error guarantees or a sub-180-second result."
+}

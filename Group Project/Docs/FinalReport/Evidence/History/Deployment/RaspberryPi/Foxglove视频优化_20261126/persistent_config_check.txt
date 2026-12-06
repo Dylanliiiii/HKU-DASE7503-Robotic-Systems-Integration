@@ -1,0 +1,15 @@
+/home/ray/.local/share/dase7503/current/source/ros_ws/src/robot_bringup/launch/camera.launch.py 702816b4507130a129aca9b8f7cb00eb178dd0e3db2f87646f583535c6b8ce1c
+/home/ray/.local/share/dase7503/current/source/ros_ws/install/robot_bringup/share/robot_bringup/launch/camera.launch.py 702816b4507130a129aca9b8f7cb00eb178dd0e3db2f87646f583535c6b8ce1c
+foxglove_bridge:
+  ros__parameters:
+    # Bridge 3.x uses a message-count queue; send_buffer_limit is a legacy knob.
+    # Keep a small backlog so a slow display does not accumulate seconds of video.
+    message_backlog_size: 8
+    # Do not let a preview subscriber request reliable delivery of old frames.
+    # Other topics retain their normal QoS (including latched maps and TF).
+    best_effort_qos_topic_whitelist:
+      - '^/camera/image_raw(/compressed)?$'
+
+enabled
+active
+NRestarts=0

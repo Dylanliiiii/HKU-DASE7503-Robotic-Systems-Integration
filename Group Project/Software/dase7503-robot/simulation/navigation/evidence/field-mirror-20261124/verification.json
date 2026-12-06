@@ -1,0 +1,10 @@
+{
+  "initial_rack_error_m": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.0
+  },
+  "last_event": "MISSION_COMPLETE",
+  "source_manifest_matches": true
+}

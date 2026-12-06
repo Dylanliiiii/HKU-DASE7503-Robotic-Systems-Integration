@@ -1,0 +1,11 @@
+{
+  "source": "Operator-supplied screenshot of the completed round2 END search. This is a rendered partial camera view, not a raw recorded frame.",
+  "screenshot_sha256": "b3a73c5dc20cfd57b8e9a1e6169317c21c0816296b9acbde40a59a08c2141ed3",
+  "crop_xyxy": [
+    935,
+    323,
+    2062,
+    1086
+  ],
+  "fixture_sha256": "92ad6328b8342478bfc8541cceda3c90d77ac4d57fa1a16adceeabc549bf7dc0"
+}

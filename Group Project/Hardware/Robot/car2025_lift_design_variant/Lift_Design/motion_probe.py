@@ -1,0 +1,21 @@
+from sw_enable_drag import *
+src=load_assembly();src.d.ShowConfiguration2('01_Folded');refresh(src)
+a=Assembly('Motion_Probe')
+for k in ['fixed_right','R1a','R1b','R2a','R2b','drive_shaft','platform']:
+ c=src.comp[k];m=list(cast('IMathTransform',c.Transform2).ArrayData)
+ a.add(k,Path(c.GetPathName()).stem,[v*1000 for v in m[9:12]],m[:9],k=='fixed_right')
+for k,z in [('R1a',31.25),('R1b',37.75),('R2a',31.25),('R2b',37.75),('drive_shaft',-50),('platform',-54)]:a.zplane(k,z)
+a.hinge('R_lower_fixed','fixed_right',(0,14),'R1a',(0,0))
+a.hinge('R_lower_slider','drive_shaft',(0,0,2),'R1b',(0,0,2.1))
+a.hinge('R_lower_center','R1a',(41,0),'R1b',(41,0))
+a.hinge('R_middle_left','R1b',(82,0),'R2a',(0,0))
+a.hinge('R_middle_right','R1a',(82,0),'R2b',(0,0))
+a.hinge('R_upper_center','R2a',(41,0),'R2b',(41,0))
+a.mate('Platform_level',C.swMatePARALLEL,a.plane('platform','上视基准面'),a.plane(None,'上视基准面'))
+a.hinge('Platform_fixed','platform',(-30,0,1.65,100),'R2b',(82,0))
+a.mate('Shaft_bottom',C.swMateDISTANCE,a.plane('drive_shaft','上视基准面'),a.plane(None,'上视基准面'),14,flip=True)
+p=a.comp['platform'];print('STATUS',p.GetConstrainedStatus(),flush=True)
+m=list(cast('IMathTransform',p.Transform2).ArrayData);m[10]=.074
+print('SOLVE',p.SetTransformAndSolve3(MU.CreateTransform(array(m)),True),flush=True)
+a.d.EditRebuild3();print('Y',cast('IMathTransform',p.Transform2).ArrayData[10],flush=True);show(a.d,'Motion probe',.5)
+a.save()

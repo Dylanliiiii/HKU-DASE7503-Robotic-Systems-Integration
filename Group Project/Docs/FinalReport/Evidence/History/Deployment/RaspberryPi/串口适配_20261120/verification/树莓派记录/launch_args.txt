@@ -1,0 +1,13 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'port':
+        no description given
+        (default: 'auto')
+
+    'cmd_vel_topic':
+        no description given
+        (default: '/navigation/cmd_vel_candidate')
+
+    'enable_motion':
+        One of: ['true', 'false']
+        (default: 'false')

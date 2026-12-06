@@ -1,0 +1,107 @@
+{
+  "trial": "optimized_20261118_235130",
+  "passed": true,
+  "all_four_delivered": true,
+  "contact_detection_received_all_models": true,
+  "no_unexpected_contact_observed": true,
+  "transport_clearance_passed": true,
+  "elapsed_sim_s": 133.564,
+  "elapsed_wall_s": 450.81,
+  "drops_elapsed_sim_s": {
+    "D": 34.948,
+    "B": 76.212,
+    "A": 102.08,
+    "C": 129.74
+  },
+  "path_m": 13.7035,
+  "rotation_deg": 58.5,
+  "distance_by_phase_m": {
+    "D_approach": 1.0614636275605998,
+    "D_loaded": 2.903403287003786,
+    "D_exit": 0.2710097241125198,
+    "B_approach": 2.0465388779781106,
+    "B_loaded": 2.6576666738233126,
+    "B_exit": 0.2693111346626811,
+    "A_approach": 1.2065918819104597,
+    "A_loaded": 0.5239654914228096,
+    "A_exit": 0.2699348663915003,
+    "C_approach": 1.4136005422385942,
+    "C_loaded": 0.8094180787903571,
+    "C_exit": 0.27060943892514516
+  },
+  "rotation_by_phase_deg": {
+    "D_approach": 3.04,
+    "D_loaded": 15.92,
+    "D_exit": 1.26,
+    "B_approach": 18.89,
+    "B_loaded": 4.1,
+    "B_exit": 0.27,
+    "A_approach": 6.45,
+    "A_loaded": 2.05,
+    "A_exit": 0.17,
+    "C_approach": 3.6,
+    "C_loaded": 2.62,
+    "C_exit": 0.12
+  },
+  "minimum_transport_clearance_m": {
+    "D": 0.04301109990962342,
+    "B": 0.04301673250615729,
+    "A": 0.043070973917680555,
+    "C": 0.043009064323761115
+  },
+  "unexpected_contact_pairs": {},
+  "final_racks": {
+    "rack_A": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.6100275696439779,
+        1.402023987007504,
+        -8.351113370471978e-07,
+        0.0027056467831062594,
+        -8.351461447463255e-07
+      ]
+    },
+    "rack_D": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.2487825227314522,
+        1.3970239523353942,
+        -8.351089853735642e-07,
+        0.022510921568735416,
+        -8.351431803073152e-07
+      ]
+    },
+    "rack_C": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.6096047829306169,
+        0.5964612605989144,
+        -8.351076074333939e-07,
+        0.0018910459967802237,
+        -8.35141981964295e-07
+      ]
+    },
+    "rack_B": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.24922947565437384,
+        0.6024281079481199,
+        -8.351068797147909e-07,
+        -0.0023202167902635867,
+        -8.351418083691059e-07
+      ]
+    }
+  },
+  "contact_messages": {
+    "rack_B": 36244,
+    "rack_C": 38875,
+    "rack_D": 35831,
+    "rack_A": 39236,
+    "field": 42088
+  },
+  "limits": "Current simulation collision geometry only. QR/alignment use simulated inputs; lift uses ideal connection. No hardware performance guarantee."
+}

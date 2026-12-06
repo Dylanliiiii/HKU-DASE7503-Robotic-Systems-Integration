@@ -1,0 +1,25 @@
+{
+  "release": "bd7a76caf814cbab",
+  "source": "/home/ray/dase7503_full_mission/releases/bd7a76caf814cbab/source",
+  "install": "/home/ray/dase7503_full_mission/installations/build-eYuWLgit/install",
+  "hashes": {
+    "ros_ws/src/decision/decision/mission.py": "251ce22de73f7c9b779c077bb4a1f791a511fd9d3d4a5a6481f62b6eed83ddcf",
+    "ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py": "39ce3db0bb293743c1897e1668152f2308cdfec53bd660ac96f3400c31207a48",
+    "navigation/dase7503_nav/config/speed_profiles.yaml": "e38f82e62c596e1513e0dd57858f634b787890d5df05422c34b30e8727ade9b9",
+    "navigation/dase7503_nav/launch/navigation.launch.py": "de28114b50e328f3dd89570bbe03c0c7614d76e9ad181f0ec65f4a96d90f5a1d",
+    "tools/full_mission/plan.json": "991ddecab010b994c2a0376c673fa511ae31784b9902e5f4349b3cff02499862",
+    "tools/full_mission/generate_plan.py": "eaab65211591767f863633a46b9906c6b6463af0e333fbdb893f3051585eb006"
+  },
+  "previous_release": "16238d9df5ff3e2a",
+  "source_hashes_match": true,
+  "firmware_sha256": "a41ca51630c18407c06ed6052bae05cd533ea323334cb0c7aad3832f3f1b3836",
+  "interface": "Type-C 10.12.194.1",
+  "ros_packages_built": 6,
+  "new_physical_run_started": false,
+  "full_stack": "active",
+  "full_run": "inactive",
+  "motion_enabled": false,
+  "live_parameters_verified": true,
+  "controller_final_state": "unconfigured",
+  "plan_pose_changes": false
+}

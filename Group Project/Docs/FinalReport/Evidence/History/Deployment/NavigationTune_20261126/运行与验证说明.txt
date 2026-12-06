@@ -1,0 +1,40 @@
+第六轮导航微调 · 2026-11-26
+
+在树莓派终端运行。先关闭遥控窗口，按既有流程把车和四架复位、平台放最低位。
+
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round6-ALLWZTTV
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+systemctl --user stop dase7503-full-run.service dase7503-full-stack.service 2>/dev/null || true
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare &&
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+
+Ctrl-C 中止。另一终端停车：
+DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round6-ALLWZTTV bash /home/ray/dase7503_offline_timing/round6-ALLWZTTV/source/scripts/full_mission.sh stop
+
+调整内容（在第五轮基础上）：
+D 前转向上限 1.6 → 1.8 rad/s。
+D 放置向终点区内部再移 3 cm，map X 2.13 → 2.16 m，接近/退出参考同步。
+A 举起前的横移/扫码线向货架再靠近 2 cm，map X 1.103 → 1.123 m。
+空载侧移上限 .55 → .65 m/s；其他空载局部短移上限 .30 → .40 m/s。
+普通导航 .70 m/s / 1.60 rad/s、END 朝向和位置、进架/载货对位/退架/扫码搜索沿用第五轮。
+
+验证：Mac 与 Pi 各通过 206 项决策、79 项桥接测试；6 个 ROS 包完成构建。
+254 个部署文件 SHA256 一致，安装导入定位到新候选，旧第五轮执行文件未改。
+40 段名义路径、A/B/C 405 组接近几何、1215 组延迟控制和4860组搜索范围检查通过。
+D/END 在 ±2 cm 地图偏差场景下，216组放置退出、648组END对位、120组D转向及2592组END搜索检查通过。
+扩展到向内 +3 cm 偏差叠加较大载荷偏置时，27/216 个放置场景碰到已交付 C 架的外扩栅格轮廓。
+保留本次请求的3cm内移及原轮廓余量；该敏感性检查未通过的情况如实留档，现场重点确认 D 与 C 的间距。
+本轮没有启动导航、车轮或升降动作；新参数的实测效果仍待下一轮。
+
+底盘：yaw 输入上限 1700 → 1800 mrad/s，应用分区读回逐字节一致，分区表不变。
+静态 PLAN 接受 ±1800、650 侧移/直行、400 短移；遥控设置仍为 .55 m/s / 1.7 rad/s。
+固件应用 SHA256：9091f8f3dfe50a0663b84e8591502ca6267616fed7988f7966a5136777ea10c0
+旧固件应用分区本地备份：pi_firmware/app0_before.bin
+树莓派备份：/home/ray/dase7503_data/navigation_yaw1800_20261126
+本轮所用完整固件源码：本目录 firmware/；生产源码同样同步到 full-mission-sim-map 工作副本。
+
+回退：刚才第五轮 run_20261126T010039_245259Z 完成六次实际扫码、4次UP/4次DOWN，START到完成172.115秒。
+把上面的 DASE_FULL_WORKSPACE 改为 /home/ray/dase7503_offline_timing/round5-t3c0p2kx，执行同一组 prepare/run。
+新固件兼容旧导航指令，导航回退无需回刷固件。主部署链接保持原位。

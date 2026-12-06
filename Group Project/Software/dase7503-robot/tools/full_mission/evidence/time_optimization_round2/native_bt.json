@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "hardware_opened": false,
+  "ros_domain": 93,
+  "native_navigator": true,
+  "fixture_planner_and_controller": true,
+  "via_pruned_seconds_after_first_plan": 0.03423764800004392,
+  "planner_goal_counts": [
+    2,
+    1
+  ],
+  "success_requires_final_result": true,
+  "cancellation_reaches_controller": true,
+  "no_valid_path_code": 308
+}

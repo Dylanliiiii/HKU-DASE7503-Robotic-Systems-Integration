@@ -1,0 +1,33 @@
+{
+  "captured_hong_kong": "2026-11-26T06:12:37.857315+08:00",
+  "primary_baseline": "3c245b2f7775e427",
+  "primary_installation": "build-jYddSqzg",
+  "primary_run": "run_20261125T215512_859114Z",
+  "selection_reason": "User explicitly selected latest just-completed physical run. Matched registration map release to current deployed source and install.",
+  "versions": {
+    "f586934ba906642e": "build-lNnYNMXZ",
+    "43b71fa417280c2d": "build-nQs0zfhv",
+    "b150a374df72c107": "build-qbLm10B4",
+    "e7bd7c0e6285cd1f": "build-nPzJHdfX",
+    "3c245b2f7775e427": "build-jYddSqzg"
+  },
+  "runs": [
+    "run_20261125T152717_721904Z",
+    "run_20261125T160147_821669Z",
+    "run_20261125T163315_831974Z",
+    "run_20261125T211908_466303Z",
+    "run_20261125T215512_859114Z"
+  ],
+  "archive": "raspberrypi_releases_dependencies_runs.tar.gz",
+  "archive_sha256": "127bd86de40227af189b0c62c766255abffb183013b51085ccaa67373895c19b",
+  "archive_bytes": 126126530,
+  "regular_files_verified": 8668,
+  "entries_verified": 12586,
+  "remote_files_unchanged_during_capture": true,
+  "active_links_unchanged": true,
+  "before_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source",
+  "after_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source",
+  "before_install": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install",
+  "after_install": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install",
+  "no_service_or_serial_actions": true
+}

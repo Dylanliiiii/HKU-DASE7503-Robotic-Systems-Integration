@@ -1,0 +1,97 @@
+{
+  "release": "9c4bd6d67c1217cb",
+  "cause": {
+    "distance_error_m": 0.038191589093079154,
+    "yaw_error_rad": -0.2670661618934616,
+    "front_laser_m": 0.1080000028014183,
+    "waiting_stage": "drop_approach",
+    "down_command_sent": false
+  },
+  "live_intervention": "not_applied_SSH_connection_timed_out_before_execution",
+  "operator_reset": "user_removed_robot_and_restarted_Pi_for_next_START_run",
+  "changes": [
+    "drop_approach_only_ignores_yaw_until_straight_dock",
+    "align_30cm_before_A_B_D_and_15cm_before_C",
+    "final_drop_and_exit_unchanged"
+  ],
+  "validation": {
+    "decision_tests": 36,
+    "static_segments": 23,
+    "ros_packages_built": 6,
+    "esp_application_digest_verified": true,
+    "esp_reflashed_this_update": false,
+    "new_physical_mission_run": false
+  },
+  "prepared_state": {
+    "odom": true,
+    "lift": {
+      "session_id": "dbc72569e6df47f9bb60182163d984a3",
+      "fresh": true,
+      "operator_control": true,
+      "state_age_s": 0.0018946300000379779,
+      "initialized": false,
+      "busy": false,
+      "estimated_position": "unknown",
+      "position_verified": false,
+      "reason": "waiting_lift_state",
+      "board": {
+        "boot": 1430008162,
+        "id": 0,
+        "phase": "idle",
+        "target": "none",
+        "estimate": "unknown",
+        "source": "unknown",
+        "complete": false,
+        "verified": false,
+        "fault": false,
+        "pulse_us": 0,
+        "duration_ms": 2000,
+        "error": "none"
+      },
+      "pending": null,
+      "last_result": null,
+      "results": []
+    },
+    "bridge": {
+      "operator_control": true,
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "ready_disabled",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.001,
+      "command_age_s": null,
+      "last_wheel_scaling": 1.0,
+      "rejected_commands": 0,
+      "fault_events": 0,
+      "odometry_published": false,
+      "lift_supported": true
+    },
+    "scan_points": 451,
+    "source": "/home/ray/dase7503_full_mission/releases/9c4bd6d67c1217cb/source",
+    "mission_source": "/home/ray/dase7503_full_mission/installations/build-uNlLyzYy/build/decision/decision/mission.py",
+    "drop_approach": {
+      "A": [
+        2.15,
+        -0.4,
+        0.0
+      ],
+      "B": [
+        1.8,
+        -0.4,
+        0.0
+      ],
+      "C": [
+        2.3,
+        0.4,
+        0.0
+      ],
+      "D": [
+        1.8,
+        0.25,
+        0.0
+      ]
+    }
+  }
+}

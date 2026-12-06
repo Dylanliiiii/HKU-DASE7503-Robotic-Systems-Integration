@@ -1,0 +1,30 @@
+{
+  "opening": {
+    "rack_mm": 38.46703,
+    "scissor_vertical_projection_mm": 45.125,
+    "pinion_overlap_mm3": 0,
+    "platform_Y_mm": 162.25
+  },
+  "drag": [
+    {
+      "rack_mm": 36.80307,
+      "scissor_vertical_projection_mm": 47.55365,
+      "pinion_overlap_mm3": 4.014461567435929,
+      "platform_Y_mm": 167.1073,
+      "platform_travel_mm": 4.8573
+    },
+    {
+      "rack_mm": 38.48878,
+      "scissor_vertical_projection_mm": 45.09199,
+      "pinion_overlap_mm3": 0,
+      "platform_Y_mm": 162.18397,
+      "platform_travel_mm": -4.9233
+    }
+  ],
+  "saved_opening": {
+    "rack_mm": 38.46703,
+    "scissor_vertical_projection_mm": 45.125,
+    "pinion_overlap_mm3": 0,
+    "platform_Y_mm": 162.25
+  }
+}

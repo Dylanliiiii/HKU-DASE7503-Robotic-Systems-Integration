@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "reverse_docking_passed": true,
+  "reverse_docking": {
+    "A": {
+      "min_body_vx": -0.09999254936659258,
+      "world_x_increase_m": 0.35059494279849046,
+      "dock_rotation_deg": 1.6596416736297557,
+      "approach_rotation_deg": 4.82
+    },
+    "C": {
+      "min_body_vx": -0.09999999798164172,
+      "world_x_increase_m": 0.34499120240628045,
+      "dock_rotation_deg": 3.4715217540610404,
+      "approach_rotation_deg": 7.2
+    }
+  },
+  "command_peak_m_s_by_mode": {
+    "empty": 0.3,
+    "loaded": 0.24,
+    "dock": 0.10000000000000002
+  },
+  "command_peak_wheel_rad_s": 9.500000000000002,
+  "steady_mode_limit_violations": 0,
+  "observed_pose_peak_m_s": 0.3000000467602298,
+  "observed_command_messages": 4043,
+  "overall_audit_passed": true
+}

@@ -1,0 +1,393 @@
+[
+  {
+    "file": "case_00.txt",
+    "loaded": false,
+    "leg": "transit",
+    "rack": null,
+    "distance": 0.8060233684652772,
+    "measured": 0.39378579202403935,
+    "old": [
+      0.4,
+      0.0,
+      -0.0545455
+    ],
+    "ceiling_accel": [
+      0.48935,
+      0.0,
+      -0.0545455
+    ],
+    "shorter_horizon": [
+      0.6,
+      0.0,
+      -0.0545455
+    ]
+  },
+  {
+    "file": "case_05.txt",
+    "loaded": true,
+    "leg": "transit",
+    "rack": "A",
+    "distance": 0.261390490175486,
+    "measured": 0.1835064712755384,
+    "old": [
+      -0.1263,
+      -0.168625,
+      -0.0
+    ],
+    "ceiling_accel": [
+      -0.12,
+      -0.12,
+      -0.0
+    ],
+    "shorter_horizon": [
+      -0.1863,
+      -0.263625,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_06.txt",
+    "loaded": true,
+    "leg": "drop_approach",
+    "rack": "A",
+    "distance": 0.5996073383106756,
+    "measured": 0.28885312011470465,
+    "old": [
+      0.27085,
+      -0.27085,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.24,
+      -0.24,
+      -0.0
+    ],
+    "shorter_horizon": [
+      0.40085,
+      -0.40085,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_10.txt",
+    "loaded": false,
+    "leg": "transit",
+    "rack": "A",
+    "distance": 0.6916677430016032,
+    "measured": 0.3250061537878937,
+    "old": [
+      -0.4,
+      0.0,
+      -0.00909091
+    ],
+    "ceiling_accel": [
+      -0.4825,
+      0.0,
+      -0.00909091
+    ],
+    "shorter_horizon": [
+      -0.6,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "file": "case_11.txt",
+    "loaded": false,
+    "leg": "scan_approach",
+    "rack": "A",
+    "distance": 0.6453303017551236,
+    "measured": 0.26730156191088744,
+    "old": [
+      -0.4,
+      0.0,
+      0.374675
+    ],
+    "ceiling_accel": [
+      -0.48,
+      0.0,
+      0.203247
+    ],
+    "shorter_horizon": [
+      -0.6,
+      0.0,
+      0.374675
+    ]
+  },
+  {
+    "file": "case_15.txt",
+    "loaded": true,
+    "leg": "transit",
+    "rack": "B",
+    "distance": 0.3005746109181852,
+    "measured": 0.28920667350529794,
+    "old": [
+      0.1418,
+      0.1418,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.12,
+      0.12,
+      -0.0
+    ],
+    "shorter_horizon": [
+      0.2018,
+      0.2018,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_16.txt",
+    "loaded": true,
+    "leg": "drop_approach",
+    "rack": "B",
+    "distance": 0.439904617679,
+    "measured": 0.2975583976297762,
+    "old": [
+      0.202,
+      -0.2137,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.12,
+      -0.24,
+      -0.0
+    ],
+    "shorter_horizon": [
+      0.297,
+      -0.4058,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_20.txt",
+    "loaded": false,
+    "leg": "transit",
+    "rack": "B",
+    "distance": 0.44216896321031535,
+    "measured": 0.22626118756870345,
+    "old": [
+      -0.27525,
+      0.0,
+      0.0227273
+    ],
+    "ceiling_accel": [
+      -0.24,
+      0.0,
+      0.0
+    ],
+    "shorter_horizon": [
+      -0.502625,
+      -0.001125,
+      0.0
+    ]
+  },
+  {
+    "file": "case_21.txt",
+    "loaded": false,
+    "leg": "scan_approach",
+    "rack": "B",
+    "distance": 0.2752281071972246,
+    "measured": 0.21416874188359047,
+    "old": [
+      -0.1456,
+      0.0,
+      0.150216
+    ],
+    "ceiling_accel": [
+      -0.12,
+      0.0,
+      0.493074
+    ],
+    "shorter_horizon": [
+      -0.3042,
+      0.0,
+      -0.0212121
+    ]
+  },
+  {
+    "file": "case_25.txt",
+    "loaded": true,
+    "leg": "transit",
+    "rack": "C",
+    "distance": 0.49980824439091215,
+    "measured": 0.3625003448274221,
+    "old": [
+      -0.08,
+      0.3025,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.0,
+      0.3725,
+      -0.0
+    ],
+    "shorter_horizon": [
+      -0.1202,
+      0.51625,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_26.txt",
+    "loaded": true,
+    "leg": "drop_approach",
+    "rack": "C",
+    "distance": 0.7052359820965634,
+    "measured": 0.3716572681920804,
+    "old": [
+      0.351775,
+      0.161125,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.37355,
+      0.24,
+      -0.0
+    ],
+    "shorter_horizon": [
+      0.516775,
+      0.256125,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_30.txt",
+    "loaded": false,
+    "leg": "transit",
+    "rack": "C",
+    "distance": 0.634804828580254,
+    "measured": 0.3443749773139738,
+    "old": [
+      -0.29705,
+      0.24575,
+      0.372078
+    ],
+    "ceiling_accel": [
+      -0.36705,
+      0.24,
+      0.372944
+    ],
+    "shorter_horizon": [
+      -0.513525,
+      0.263625,
+      0.0872294
+    ]
+  },
+  {
+    "file": "case_31.txt",
+    "loaded": false,
+    "leg": "scan_approach",
+    "rack": "C",
+    "distance": 0.585965986554936,
+    "measured": 0.3160478602996704,
+    "old": [
+      -0.2872,
+      0.2569,
+      -0.358009
+    ],
+    "ceiling_accel": [
+      -0.12,
+      0.36,
+      0.670563
+    ],
+    "shorter_horizon": [
+      -0.3258,
+      0.49345,
+      0.0991342
+    ]
+  },
+  {
+    "file": "case_35.txt",
+    "loaded": true,
+    "leg": "transit",
+    "rack": "D",
+    "distance": 0.315367581566979,
+    "measured": 0.270675081970986,
+    "old": [
+      0.0795,
+      -0.1288,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.12,
+      -0.12,
+      -0.0
+    ],
+    "shorter_horizon": [
+      0.2036,
+      -0.2916,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_36.txt",
+    "loaded": true,
+    "leg": "drop_approach",
+    "rack": "D",
+    "distance": 0.4131509114832769,
+    "measured": 0.33317206515552883,
+    "old": [
+      0.244525,
+      0.08,
+      -0.0
+    ],
+    "ceiling_accel": [
+      0.249525,
+      0.0,
+      -0.0
+    ],
+    "shorter_horizon": [
+      0.42635,
+      0.1323,
+      -0.0
+    ]
+  },
+  {
+    "file": "case_40.txt",
+    "loaded": false,
+    "leg": "transit",
+    "rack": "D",
+    "distance": 0.41347474511654814,
+    "measured": 0.2575077668731567,
+    "old": [
+      -0.2815,
+      0.0,
+      0.0
+    ],
+    "ceiling_accel": [
+      -0.24,
+      0.0,
+      0.0
+    ],
+    "shorter_horizon": [
+      -0.4115,
+      -0.001,
+      0.0
+    ]
+  },
+  {
+    "file": "case_41.txt",
+    "loaded": false,
+    "leg": "end",
+    "rack": "D",
+    "distance": 0.29881074691239295,
+    "measured": 0.18476370043923668,
+    "old": [
+      0.200425,
+      0.0,
+      0.0
+    ],
+    "ceiling_accel": [
+      0.12,
+      0.0,
+      0.0
+    ],
+    "shorter_horizon": [
+      0.295425,
+      0.0,
+      0.127922
+    ]
+  }
+]

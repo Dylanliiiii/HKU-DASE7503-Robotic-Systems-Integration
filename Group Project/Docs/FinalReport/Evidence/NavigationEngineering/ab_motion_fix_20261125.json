@@ -1,0 +1,103 @@
+{
+  "source_run": "run_20261125T122920_459505Z",
+  "rack_replay": [
+    {
+      "rack": "A",
+      "frames": 128,
+      "old_fits": 128,
+      "new_fits": 128,
+      "new_observed_arrival_seconds": [
+        12.688642048
+      ]
+    },
+    {
+      "rack": "B",
+      "frames": 239,
+      "old_fits": 34,
+      "new_fits": 239,
+      "new_observed_arrival_seconds": [
+        3.849952256,
+        14.089490176
+      ]
+    }
+  ],
+  "delayed_motion_model": [
+    {
+      "target": [
+        0.0,
+        0.365,
+        0.0
+      ],
+      "completed": true,
+      "seconds": 2.8000000000000003,
+      "final_pose": [
+        0.0,
+        0.3732691882134766,
+        0.0
+      ],
+      "maximum_overshoot": [
+        0.0,
+        0.008269188213476608,
+        0.0
+      ]
+    },
+    {
+      "target": [
+        0.39,
+        0.0,
+        0.0
+      ],
+      "completed": true,
+      "seconds": 2.9,
+      "final_pose": [
+        0.3989207651546119,
+        0.0,
+        0.0
+      ],
+      "maximum_overshoot": [
+        0.008920765154611876,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "target": [
+        0.0,
+        0.0,
+        1.24
+      ],
+      "completed": true,
+      "seconds": 3.4,
+      "final_pose": [
+        0.0,
+        0.0,
+        1.2710424561738392
+      ],
+      "maximum_overshoot": [
+        0.0,
+        0.0,
+        0.03104245617383916
+      ]
+    }
+  ],
+  "limitations": [
+    "Replay holds recorded robot motion fixed; changed commands have not driven the physical robot.",
+    "Delay/smoother model is an offline regression, not a calibrated hardware simulation."
+  ],
+  "speed_limits": {
+    "translation_mps": 0.4,
+    "yaw_radps": 1.4,
+    "wheel_mps": 0.45,
+    "pickup_mps": 0.2,
+    "docking_mps": 0.22,
+    "reverse_exit_mps": 0.2,
+    "recovery_mps": 0.04
+  },
+  "local_tests": {
+    "decision": 111,
+    "chassis_bridge": 76,
+    "navigation": 16,
+    "firmware_scenarios": 1
+  },
+  "new_firmware_sha256": "f61ed133e121a9a8e5dd7a207c16c3b6126ed187a18bf4ab4ab29953be21d17a"
+}

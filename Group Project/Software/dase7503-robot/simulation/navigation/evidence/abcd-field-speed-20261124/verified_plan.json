@@ -1,0 +1,315 @@
+{
+  "mode": "carry",
+  "status": "prepared_on_mac_not_field_validated",
+  "racks": [
+    {
+      "rack": "A",
+      "scan": [
+        -0.3064126305995367,
+        1.037748267536933,
+        1.5724358302075367
+      ],
+      "pickup": [
+        -0.3070684316707969,
+        1.4377477299427655,
+        1.5724358302075367
+      ],
+      "drop": [
+        0.5730586583318471,
+        2.1912521784770993,
+        1.5654148884941796
+      ],
+      "exit": [
+        0.5715518628804397,
+        1.9112562328502605,
+        1.5654148884941796
+      ]
+    },
+    {
+      "rack": "B",
+      "scan": [
+        0.561555656398401,
+        0.32636565320016897,
+        1.550867022366102
+      ],
+      "pickup": [
+        0.5695268504827427,
+        0.7262862203942929,
+        1.550867022366102
+      ],
+      "drop": [
+        0.5716056770037043,
+        1.921256088051219,
+        1.5654148884941796
+      ],
+      "exit": [
+        0.5700988815522969,
+        1.6412601424243805,
+        1.5654148884941796
+      ]
+    },
+    {
+      "rack": "C",
+      "scan": [
+        0.8624612535223164,
+        0.8331970150438497,
+        1.5684354552868915
+      ],
+      "pickup": [
+        0.8634056012482638,
+        1.233195900301512,
+        1.5684354552868915
+      ],
+      "drop": [
+        -0.22660687300524707,
+        2.2555564395440144,
+        1.5654148884941796
+      ],
+      "exit": [
+        -0.22811366845665448,
+        1.9755604939171758,
+        1.5654148884941796
+      ],
+      "approach": [
+        [
+          0.45,
+          0.55,
+          1.5684354552868915
+        ],
+        [
+          0.8624612535223164,
+          0.55,
+          1.5684354552868915
+        ]
+      ]
+    },
+    {
+      "rack": "D",
+      "scan": [
+        -0.4603810332397818,
+        0.24460585976632815,
+        1.5925227459749245
+      ],
+      "pickup": [
+        -0.46907091721592703,
+        0.6445114560218459,
+        1.5925227459749245
+      ],
+      "drop": [
+        -0.07816965456554126,
+        1.964753426867249,
+        1.5654148884941796
+      ],
+      "exit": [
+        -0.07967645001694856,
+        1.6847574812404105,
+        1.5654148884941796
+      ]
+    }
+  ],
+  "end": [
+    0.01924581952734561,
+    1.4842222359885946,
+    2.529606106694549
+  ],
+  "scene": {
+    "racks": {
+      "D": [
+        -0.46907091721592703,
+        0.6445114560218459,
+        -1.5490699076148686
+      ],
+      "A": [
+        -0.3070684316707969,
+        1.4377477299427655,
+        -1.5691568233822564
+      ],
+      "B": [
+        0.5695268504827427,
+        0.7262862203942929,
+        -1.590725631223691
+      ],
+      "C": [
+        0.8634056012482638,
+        1.233195900301512,
+        -1.5731571983029016
+      ]
+    },
+    "leg_half_spacing": [
+      0.07,
+      0.174
+    ],
+    "leg_width": 0.025,
+    "map_leg_radius": 0.08,
+    "carried_leg_radius": 0.0275,
+    "rack_half_size": [
+      0.09,
+      0.2
+    ],
+    "empty_footprint": [
+      [
+        0.14,
+        0.095
+      ],
+      [
+        0.14,
+        -0.095
+      ],
+      [
+        -0.115,
+        -0.095
+      ],
+      [
+        -0.115,
+        0.095
+      ]
+    ]
+  },
+  "provenance": {
+    "scan_stamp": 1795518838.1036906,
+    "shelf_fits": {
+      "D": {
+        "centre_map": [
+          -0.46907091721592703,
+          0.6445114560218459
+        ],
+        "yaw_map": -1.5490699076148686,
+        "legs_observed": 3,
+        "leg_return_centroids": [
+          [
+            -0.6437556476304676,
+            0.7105482146342113
+          ],
+          [
+            -0.29700992254307373,
+            0.7202542206685482
+          ],
+          [
+            -0.2940089767989151,
+            0.576495511637117
+          ]
+        ],
+        "max_fit_residual_m": 0.002014811084814252,
+        "geometry_assumed_m": {
+          "leg_half_spacing": [
+            0.07,
+            0.174
+          ],
+          "leg_width": 0.025
+        },
+        "physical_pickup_verified": false
+      },
+      "A": {
+        "centre_map": [
+          -0.3070684316707969,
+          1.4377477299427655
+        ],
+        "yaw_map": -1.5691568233822564,
+        "legs_observed": 2,
+        "leg_return_centroids": [
+          [
+            -0.48118367161928705,
+            1.5078945748848662
+          ],
+          [
+            -0.48095272401538103,
+            1.3670303380686684
+          ]
+        ],
+        "max_fit_residual_m": 0.0004322130679664263,
+        "geometry_assumed_m": {
+          "leg_half_spacing": [
+            0.07,
+            0.174
+          ],
+          "leg_width": 0.025
+        },
+        "physical_pickup_verified": false
+      },
+      "B": {
+        "centre_map": [
+          0.5695268504827427,
+          0.7262862203942929
+        ],
+        "yaw_map": -1.590725631223691,
+        "legs_observed": 4,
+        "leg_return_centroids": [
+          [
+            0.3937493535537172,
+            0.7928175389750753
+          ],
+          [
+            0.7467949359771531,
+            0.7925519370313497
+          ],
+          [
+            0.39316260930511976,
+            0.6672389549441875
+          ],
+          [
+            0.7444005030949807,
+            0.6525364506265592
+          ]
+        ],
+        "max_fit_residual_m": 0.007629053302648473,
+        "geometry_assumed_m": {
+          "leg_half_spacing": [
+            0.07,
+            0.174
+          ],
+          "leg_width": 0.025
+        },
+        "physical_pickup_verified": false
+      },
+      "C": {
+        "centre_map": [
+          0.8634056012482638,
+          1.233195900301512
+        ],
+        "yaw_map": -1.5731571983029016,
+        "legs_observed": 2,
+        "leg_return_centroids": [
+          [
+            1.0333074956235748,
+            1.3010816434701407
+          ],
+          [
+            0.6935037068729528,
+            1.1653101571328834
+          ]
+        ],
+        "max_fit_residual_m": 0.004590565280169777,
+        "geometry_assumed_m": {
+          "leg_half_spacing": [
+            0.07,
+            0.174
+          ],
+          "leg_width": 0.025
+        },
+        "physical_pickup_verified": false
+      }
+    },
+    "world_to_measured_map": {
+      "rotation_rad": -1.5761777650956135,
+      "translation_m": [
+        -0.8249299472415572,
+        2.568780798169602
+      ],
+      "rack_centre_residuals_m": [
+        0.029344528529736964,
+        0.012693390202264723,
+        0.029367647028598735,
+        0.010607909530286517
+      ]
+    },
+    "drop_and_end": "Four drop slots retained and reassigned in A/B/C/D delivery order, inner before outer. A slot shifted back 0.12 m and C slot back 0.06 m along approach to clear measured boundary. Floor zones and END pose not field-validated. B drop/exit shifted outward another 0.04 m after whole-cell footprint path audit."
+  },
+  "field_notes": [
+    "Shelf centres fitted from real lidar on 2026-11-24.",
+    "Drop slots and END transformed from nominal layout; actual zone boundaries still require field confirmation.",
+    "Teacher-confirmed A -> B -> C -> D. Navigation uses a changing rack map and footprint.",
+    "The 0.08 m original-leg patches include scan-map scatter (up to 0.062 m from fitted leg centres); all other map cells remain unchanged.",
+    "Drop/exit slots are assigned by delivery sequence: A inner-right, B outer-right, C inner-left, D outer-left. Original rack positions and START/END are unchanged.",
+    "Whole-cell footprint audit: B drop/exit moved outward 0.04 m from A; C approaches via [0.45, 0.55] and [0.86246, 0.55] to pass south of the retained map obstacle and avoid grazing the standing C leg corner."
+  ]
+}

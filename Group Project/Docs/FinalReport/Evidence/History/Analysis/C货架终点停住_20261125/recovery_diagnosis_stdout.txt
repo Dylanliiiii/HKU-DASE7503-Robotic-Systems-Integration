@@ -1,0 +1,1102 @@
+{
+  "recovery_frames": [
+    {
+      "stamp_ns": 1.795607437318288e+18,
+      "end_s": 1795607437.4167697,
+      "end_from_recovery_begin_s": 0.06949996948242188,
+      "padded_start_blockers": [
+        {
+          "index": 125,
+          "base": [
+            0.0861841075900863,
+            0.18578429736369592
+          ],
+          "physical_clearance_m": 0.0044847197452697616,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 126,
+          "base": [
+            0.082991008050188,
+            0.18822037341961215
+          ],
+          "physical_clearance_m": 0.005490397761087133,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 127,
+          "base": [
+            0.07993407440527014,
+            0.1896254074756885
+          ],
+          "physical_clearance_m": 0.006870282536031691,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 128,
+          "base": [
+            0.0770552343158038,
+            0.19000693074885613
+          ],
+          "physical_clearance_m": 0.007228340457764529,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 129,
+          "base": [
+            0.07439617122796044,
+            0.18937368117044012
+          ],
+          "physical_clearance_m": 0.006573449632194845,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 130,
+          "base": [
+            0.07174624578729505,
+            0.18870322111002683
+          ],
+          "physical_clearance_m": 0.005881423999958682,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 131,
+          "base": [
+            0.06884036777017691,
+            0.18895976471911635
+          ],
+          "physical_clearance_m": 0.006114286138380854,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 132,
+          "base": [
+            0.06591769154522881,
+            0.1891717329195999
+          ],
+          "physical_clearance_m": 0.006302437499498122,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 133,
+          "base": [
+            0.06356396124814195,
+            0.18742618987445078
+          ],
+          "physical_clearance_m": 0.004537777534371936,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 322,
+          "base": [
+            0.08498472628329591,
+            -0.1814802854196647
+          ],
+          "physical_clearance_m": 0.0011187837544445465,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 323,
+          "base": [
+            0.08717137082939588,
+            -0.18393309104623543
+          ],
+          "physical_clearance_m": 0.004289882832741469,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 324,
+          "base": [
+            0.08858698336847393,
+            -0.19129001849632554
+          ],
+          "physical_clearance_m": 0.009492298841186924,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        }
+      ],
+      "candidates": [
+        {
+          "delta": [
+            -0.08,
+            0.0
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0011187837544445465,
+          "endpoint_clearance_m": 0.053405054611554176,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            -0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0011187837544445465,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0011187837544445465,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        }
+      ]
+    },
+    {
+      "stamp_ns": 1.7956074374200292e+18,
+      "end_s": 1795607437.5158536,
+      "end_from_recovery_begin_s": 0.16858386993408203,
+      "padded_start_blockers": [
+        {
+          "index": 124,
+          "base": [
+            0.0889246912542084,
+            0.1852608356080311
+          ],
+          "physical_clearance_m": 0.006429932306307668,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 125,
+          "base": [
+            0.08577429699098996,
+            0.18774233633229606
+          ],
+          "physical_clearance_m": 0.005777580424770357,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 126,
+          "base": [
+            0.08274569435528953,
+            0.18919104203748227
+          ],
+          "physical_clearance_m": 0.006458836588761672,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 127,
+          "base": [
+            0.08009242674784484,
+            0.18863653779617662
+          ],
+          "physical_clearance_m": 0.005882735700548959,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 128,
+          "base": [
+            0.07722206391670394,
+            0.1890191527852597
+          ],
+          "physical_clearance_m": 0.006241954362603254,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 129,
+          "base": [
+            0.07433295280962635,
+            0.18935814565651035
+          ],
+          "physical_clearance_m": 0.006557399620113304,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 131,
+          "base": [
+            0.0690330922568875,
+            0.18797558642459433
+          ],
+          "physical_clearance_m": 0.005131710547510987,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 132,
+          "base": [
+            0.0663982471048093,
+            0.18722861998597928
+          ],
+          "physical_clearance_m": 0.004363303928577976,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 133,
+          "base": [
+            0.0626023376558306,
+            0.19026923804117046
+          ],
+          "physical_clearance_m": 0.007372897417498524,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 134,
+          "base": [
+            0.05748509640049203,
+            0.1970470779767246
+          ],
+          "physical_clearance_m": 0.014108824440532228,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 163,
+          "base": [
+            -0.04632630416075344,
+            0.1911841188872678
+          ],
+          "physical_clearance_m": 0.007400352391332448,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 321,
+          "base": [
+            0.08303645510127866,
+            -0.18312660750216875
+          ],
+          "physical_clearance_m": 0.00038524097201801747,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 322,
+          "base": [
+            0.08523464080634387,
+            -0.18560436548294434
+          ],
+          "physical_clearance_m": 0.0035796318404857194,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 323,
+          "base": [
+            0.08836950084846712,
+            -0.18313319815300774
+          ],
+          "physical_clearance_m": 0.004857026340825275,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 324,
+          "base": [
+            0.09126676336693708,
+            -0.18159810411525765
+          ],
+          "physical_clearance_m": 0.006446385631419981,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        }
+      ],
+      "candidates": [
+        {
+          "delta": [
+            -0.08,
+            0.0
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.00038524097201801747,
+          "endpoint_clearance_m": 0.008052078510851067,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            -0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.00038524097201801747,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.00038524097201801747,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        }
+      ]
+    },
+    {
+      "stamp_ns": 1.7956074375167268e+18,
+      "end_s": 1795607437.6137588,
+      "end_from_recovery_begin_s": 0.26648902893066406,
+      "padded_start_blockers": [
+        {
+          "index": 123,
+          "base": [
+            0.09011755080398881,
+            0.18748983949938297
+          ],
+          "physical_clearance_m": 0.00864574757139416,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 124,
+          "base": [
+            0.08766737222237882,
+            0.18605534333561338
+          ],
+          "physical_clearance_m": 0.005812518624257542,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 125,
+          "base": [
+            0.08468247321886863,
+            0.18753477175511796
+          ],
+          "physical_clearance_m": 0.005124221636712833,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 126,
+          "base": [
+            0.08164962411301016,
+            0.18896668864958285
+          ],
+          "physical_clearance_m": 0.00622556142571223,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 127,
+          "base": [
+            0.07878665534907561,
+            0.18937388527055757
+          ],
+          "physical_clearance_m": 0.006609421140277734,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 128,
+          "base": [
+            0.0761353377597088,
+            0.18876474044340613
+          ],
+          "physical_clearance_m": 0.005978697365378676,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 129,
+          "base": [
+            0.07349282245433868,
+            0.18811847792630043
+          ],
+          "physical_clearance_m": 0.005310928840715148,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 130,
+          "base": [
+            0.07060169231506007,
+            0.1884013732819742
+          ],
+          "physical_clearance_m": 0.005570261995982657,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 131,
+          "base": [
+            0.06823627530294174,
+            0.18671511540629565
+          ],
+          "physical_clearance_m": 0.00386479002629565,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 321,
+          "base": [
+            0.08331724868912745,
+            -0.18318444041854637
+          ],
+          "physical_clearance_m": 0.0006520711160366028,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 322,
+          "base": [
+            0.0853279491970881,
+            -0.18664037155900773
+          ],
+          "physical_clearance_m": 0.004223396012730424,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 323,
+          "base": [
+            0.0882954322669343,
+            -0.18515112676544682
+          ],
+          "physical_clearance_m": 0.00589661872141111,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 324,
+          "base": [
+            0.09121408477182245,
+            -0.18361576206268931
+          ],
+          "physical_clearance_m": 0.00750375142643922,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        },
+        {
+          "index": 325,
+          "base": [
+            0.09350023402134165,
+            -0.18599260846573817
+          ],
+          "physical_clearance_m": 0.01071675008453471,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        }
+      ],
+      "candidates": [
+        {
+          "delta": [
+            -0.08,
+            0.0
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0006520711160366028,
+          "endpoint_clearance_m": 0.05693309822044467,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            -0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0006520711160366028,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0006520711160366028,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        }
+      ]
+    },
+    {
+      "stamp_ns": 1.7956074376143688e+18,
+      "end_s": 1795607437.715978,
+      "end_from_recovery_begin_s": 0.36870813369750977,
+      "padded_start_blockers": [
+        {
+          "index": 124,
+          "base": [
+            0.08941567280138586,
+            0.18635915720347498
+          ],
+          "physical_clearance_m": 0.007440559999015593,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 125,
+          "base": [
+            0.0862773718628361,
+            0.18885251987131338
+          ],
+          "physical_clearance_m": 0.006991857202163083,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 126,
+          "base": [
+            0.08364556465795892,
+            0.18835102253031394
+          ],
+          "physical_clearance_m": 0.0056695833502885375,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 127,
+          "base": [
+            0.08081330789980945,
+            0.18879104465763966
+          ],
+          "physical_clearance_m": 0.006043110148318555,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 128,
+          "base": [
+            0.07796155784193295,
+            0.1891885102356699
+          ],
+          "physical_clearance_m": 0.006417330536900662,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 129,
+          "base": [
+            0.07532587195177161,
+            0.1885709444023589
+          ],
+          "physical_clearance_m": 0.0057783133801171975,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 130,
+          "base": [
+            0.07269905994742441,
+            0.18791666131081047
+          ],
+          "physical_clearance_m": 0.005102652475307928,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 131,
+          "base": [
+            0.06981968634038807,
+            0.1881908572883878
+          ],
+          "physical_clearance_m": 0.0053533823166475435,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 132,
+          "base": [
+            0.06637253865866244,
+            0.19034378249579637
+          ],
+          "physical_clearance_m": 0.007478153629315594,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 133,
+          "base": [
+            0.061700411625797806,
+            0.19626616622125143
+          ],
+          "physical_clearance_m": 0.013362278986689659,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 323,
+          "base": [
+            0.08383944847401047,
+            -0.1853308227287851
+          ],
+          "physical_clearance_m": 0.002261362025924647,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 324,
+          "base": [
+            0.0864290940562976,
+            -0.18582990872343266
+          ],
+          "physical_clearance_m": 0.00470351195845883,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 325,
+          "base": [
+            0.08953139531721746,
+            -0.18333579105306197
+          ],
+          "physical_clearance_m": 0.005941098428718122,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        },
+        {
+          "index": 326,
+          "base": [
+            0.09209264881951311,
+            -0.18375564796424837
+          ],
+          "physical_clearance_m": 0.008316207023267505,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        },
+        {
+          "index": 327,
+          "base": [
+            0.09395412270777101,
+            -0.18908971299448918
+          ],
+          "physical_clearance_m": 0.012787836380804725,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        }
+      ],
+      "candidates": [
+        {
+          "delta": [
+            -0.08,
+            0.0
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.002261362025924647,
+          "endpoint_clearance_m": 0.056665353024508966,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            -0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.002261362025924647,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.002261362025924647,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        }
+      ]
+    },
+    {
+      "stamp_ns": 1.7956074377227392e+18,
+      "end_s": 1795607437.8138711,
+      "end_from_recovery_begin_s": 0.4666013717651367,
+      "padded_start_blockers": [
+        {
+          "index": 124,
+          "base": [
+            0.09046424283412699,
+            0.18754643099709847
+          ],
+          "physical_clearance_m": 0.008967033356428972,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 125,
+          "base": [
+            0.08768031491240283,
+            0.18808894806996776
+          ],
+          "physical_clearance_m": 0.007180972971634038,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 126,
+          "base": [
+            0.08506302408221997,
+            0.18760786502824076
+          ],
+          "physical_clearance_m": 0.005335456811848031,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 127,
+          "base": [
+            0.08205009943567285,
+            0.18904942912529588
+          ],
+          "physical_clearance_m": 0.0063115616586232005,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 128,
+          "base": [
+            0.07920505049391295,
+            0.1894664440101167
+          ],
+          "physical_clearance_m": 0.0067053852964285825,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 129,
+          "base": [
+            0.07656939055625164,
+            0.18886714718685113
+          ],
+          "physical_clearance_m": 0.006084636754877507,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 130,
+          "base": [
+            0.07394233602848338,
+            0.1882311876775259
+          ],
+          "physical_clearance_m": 0.005427296848507798,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 131,
+          "base": [
+            0.07132439687158784,
+            0.18755868893391212
+          ],
+          "physical_clearance_m": 0.004733493179430115,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 132,
+          "base": [
+            0.0687160812770788,
+            0.18684978150073764
+          ],
+          "physical_clearance_m": 0.004003360428061348,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 134,
+          "base": [
+            0.06412178503507479,
+            0.18341274477599936
+          ],
+          "physical_clearance_m": 0.0005290099718512857,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 324,
+          "base": [
+            0.08443435218547284,
+            -0.18544879309988987
+          ],
+          "physical_clearance_m": 0.0028241940355404707,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 325,
+          "base": [
+            0.08720087419519724,
+            -0.18495503912996453
+          ],
+          "physical_clearance_m": 0.004872514531347346,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 326,
+          "base": [
+            0.09027757589544536,
+            -0.18244798717472754
+          ],
+          "physical_clearance_m": 0.006081591690104359,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        },
+        {
+          "index": 327,
+          "base": [
+            0.09449194730805402,
+            -0.17198433943431146
+          ],
+          "physical_clearance_m": 0.003900092696199936,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        }
+      ],
+      "candidates": [
+        {
+          "delta": [
+            -0.08,
+            0.0
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0005290099718512857,
+          "endpoint_clearance_m": 0.051683259176127136,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            -0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0005290099718512857,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0005290099718512857,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        }
+      ]
+    },
+    {
+      "stamp_ns": 1.7956074378174904e+18,
+      "end_s": 1795607437.913826,
+      "end_from_recovery_begin_s": 0.5665562152862549,
+      "padded_start_blockers": [
+        {
+          "index": 124,
+          "base": [
+            0.09053747693666822,
+            0.1875583010352729
+          ],
+          "physical_clearance_m": 0.009034886925547143,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 125,
+          "base": [
+            0.08792868073165416,
+            0.187117319347286
+          ],
+          "physical_clearance_m": 0.006673418071408355,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 126,
+          "base": [
+            0.08495181712148434,
+            0.18860468920098974
+          ],
+          "physical_clearance_m": 0.006222154680297912,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 127,
+          "base": [
+            0.08192720943244675,
+            0.19004505732991708
+          ],
+          "physical_clearance_m": 0.00730615569160115,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 129,
+          "base": [
+            0.07665010054424717,
+            0.1888860731189825
+          ],
+          "physical_clearance_m": 0.006104219569063584,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 130,
+          "base": [
+            0.0740241616545881,
+            0.18825158166551656
+          ],
+          "physical_clearance_m": 0.005448356758468539,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 131,
+          "base": [
+            0.0714073126297084,
+            0.18758058566125765
+          ],
+          "physical_clearance_m": 0.0047560646597228215,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 132,
+          "base": [
+            0.06826295106740113,
+            0.18879973270710804
+          ],
+          "physical_clearance_m": 0.005949555467521535,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 133,
+          "base": [
+            0.06479319470946826,
+            0.19092675763143505
+          ],
+          "physical_clearance_m": 0.008048243173270412,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 134,
+          "base": [
+            0.06184471196272227,
+            0.19108237529120017
+          ],
+          "physical_clearance_m": 0.008179835628796367,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 324,
+          "base": [
+            0.08467300714646298,
+            -0.18243795282118921
+          ],
+          "physical_clearance_m": 0.0013804360994578825,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 325,
+          "base": [
+            0.08667368582054721,
+            -0.18587511331651768
+          ],
+          "physical_clearance_m": 0.0049331169276546445,
+          "carried_leg_filter_match": true,
+          "passed_navigation_filter": false
+        },
+        {
+          "index": 326,
+          "base": [
+            0.08960006290661382,
+            -0.18436191674394395
+          ],
+          "physical_clearance_m": 0.006558823784822693,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        },
+        {
+          "index": 327,
+          "base": [
+            0.0920166955896435,
+            -0.18576800668014207
+          ],
+          "physical_clearance_m": 0.009351179610564442,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        },
+        {
+          "index": 328,
+          "base": [
+            0.09334756515686554,
+            -0.19506373859083825
+          ],
+          "physical_clearance_m": 0.015541048364302016,
+          "carried_leg_filter_match": false,
+          "passed_navigation_filter": true
+        }
+      ],
+      "candidates": [
+        {
+          "delta": [
+            -0.08,
+            0.0
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0013804360994578825,
+          "endpoint_clearance_m": 0.05395855972452131,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            -0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0013804360994578825,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        },
+        {
+          "delta": [
+            0.0,
+            0.08
+          ],
+          "static_sweep_free": true,
+          "initial_clearance_m": 0.0013804360994578825,
+          "endpoint_clearance_m": 0.0,
+          "recorded_scan_sweep_free": false
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "recorded_static_map_matches_scene_reconstruction": true,
+    "static_geometric_route_exists": true,
+    "every_recovery_frame_has_initial_padding_blockers": true,
+    "every_recovery_frame_includes_carried_leg_filter_matches": true,
+    "all_candidate_static_sweeps_free": true,
+    "all_candidate_recorded_scan_sweeps_rejected": true
+  },
+  "limitations": [
+    "Mission did not log the exact scan timestamp used for the rejected recovery; nearby recorded scans are evaluated, not asserted to be that exact input.",
+    "Leg-filter match identifies the existing classifier result, not independent proof of physical object identity.",
+    "Live Nav2 layered costmaps and paths were not recorded; the NavFn internal failure cannot be reconstructed exactly.",
+    "Static geometric A* is not a replay of NavFn or of live obstacle layers."
+  ]
+}

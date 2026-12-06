@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "runtime.tools.esptool_py.path=/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/esp32-build/unpacked/esptool/esptool-macos-arm64,runtime.tools.esp-x32.path=/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/esp32-build/unpacked/compiler/xtensa-esp-elf,runtime.tools.esp32s3-libs.path=/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/esp32-build/unpacked/libs/esp32s3-libs",
+  "fqbn": "esp32:esp32:esp32s3:CDCOnBoot=default,PartitionScheme=default,FlashSize=4M",
+  "hardwareFolders": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/esp32-build/sketchbook/hardware/esp32/esp32,/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/esp32-build/sketchbook/hardware/esp32/esp32",
+  "otherLibrariesFolders": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/esp32-build/sketchbook/libraries",
+  "sketchLocation": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/NavigationTune_20261126/firmware/chassis_lift"
+}

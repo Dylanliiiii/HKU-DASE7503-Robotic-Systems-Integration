@@ -1,0 +1,362 @@
+{
+  "updated_seats_before_mm": {
+    "R_center_1_screw": [
+      22.25000000000003,
+      45.25000000000003
+    ],
+    "R_center_1_head_washer": [
+      41.75000000000002,
+      42.25000000000002
+    ],
+    "R_center_2_screw": [
+      22.25,
+      45.25
+    ],
+    "R_center_2_head_washer": [
+      41.74999999999999,
+      42.24999999999999
+    ],
+    "R_middle_A_screw": [
+      22.25,
+      45.25
+    ],
+    "R_middle_A_head_washer": [
+      41.74999999999999,
+      42.24999999999999
+    ],
+    "R_middle_B_screw": [
+      22.25000000000003,
+      45.25000000000003
+    ],
+    "R_middle_B_head_washer": [
+      41.75000000000002,
+      42.25000000000002
+    ],
+    "R_base_A_screw": [
+      15.750000000000039,
+      38.750000000000036
+    ],
+    "R_base_A_head_washer": [
+      35.250000000000014,
+      35.75000000000002
+    ],
+    "L_center_1_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_center_1_nut_washer": [
+      -33.25000000000002,
+      -32.75000000000002
+    ],
+    "L_center_2_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_center_2_nut_washer": [
+      -33.25,
+      -32.75
+    ],
+    "L_middle_A_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_middle_A_nut_washer": [
+      -33.25,
+      -32.75
+    ],
+    "L_middle_B_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_middle_B_nut_washer": [
+      -33.25000000000002,
+      -32.75000000000002
+    ],
+    "L_top_A_nut": [
+      -39.25000000000009,
+      -35.250000000000085
+    ],
+    "L_top_A_nut_washer": [
+      -39.75000000000009,
+      -39.25000000000009
+    ],
+    "L_top_B_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_top_B_nut_washer": [
+      -33.25,
+      -32.75
+    ],
+    "R_center_1_gap": [
+      35.25000000000002,
+      37.450000000000024
+    ],
+    "R_center_2_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "R_middle_A_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "R_middle_B_gap": [
+      35.25000000000002,
+      37.450000000000024
+    ],
+    "R_top_A_gap": [
+      41.74999999999995,
+      43.949999999999946
+    ],
+    "R_top_B_gap": [
+      35.25,
+      37.449999999999996
+    ]
+  },
+  "updated_seats_after_mm": {
+    "R_center_1_screw": [
+      22.25000000000003,
+      45.25000000000003
+    ],
+    "R_center_1_head_washer": [
+      41.75000000000002,
+      42.25000000000002
+    ],
+    "R_center_2_screw": [
+      22.25,
+      45.25
+    ],
+    "R_center_2_head_washer": [
+      41.74999999999999,
+      42.24999999999999
+    ],
+    "R_middle_A_screw": [
+      22.25,
+      45.25
+    ],
+    "R_middle_A_head_washer": [
+      41.74999999999999,
+      42.24999999999999
+    ],
+    "R_middle_B_screw": [
+      22.25000000000003,
+      45.25000000000003
+    ],
+    "R_middle_B_head_washer": [
+      41.75000000000002,
+      42.25000000000002
+    ],
+    "R_base_A_screw": [
+      15.750000000000039,
+      38.750000000000036
+    ],
+    "R_base_A_head_washer": [
+      35.250000000000014,
+      35.75000000000002
+    ],
+    "L_center_1_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_center_1_nut_washer": [
+      -33.25000000000002,
+      -32.75000000000002
+    ],
+    "L_center_2_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_center_2_nut_washer": [
+      -33.25,
+      -32.75
+    ],
+    "L_middle_A_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_middle_A_nut_washer": [
+      -33.25,
+      -32.75
+    ],
+    "L_middle_B_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_middle_B_nut_washer": [
+      -33.25000000000002,
+      -32.75000000000002
+    ],
+    "L_top_A_nut": [
+      -39.25000000000009,
+      -35.250000000000085
+    ],
+    "L_top_A_nut_washer": [
+      -39.75000000000009,
+      -39.25000000000009
+    ],
+    "L_top_B_nut": [
+      -32.75,
+      -28.75
+    ],
+    "L_top_B_nut_washer": [
+      -33.25,
+      -32.75
+    ],
+    "R_center_1_gap": [
+      35.25000000000002,
+      37.450000000000024
+    ],
+    "R_center_2_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "R_middle_A_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "R_middle_B_gap": [
+      35.25000000000002,
+      37.450000000000024
+    ],
+    "R_top_A_gap": [
+      41.74999999999995,
+      43.949999999999946
+    ],
+    "R_top_B_gap": [
+      35.25,
+      37.449999999999996
+    ]
+  },
+  "shim_boxes_mm": {
+    "R_center_1_gap": [
+      35.25000000000002,
+      37.450000000000024
+    ],
+    "R_center_2_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "R_middle_A_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "R_middle_B_gap": [
+      35.25000000000002,
+      37.450000000000024
+    ],
+    "R_top_A_gap": [
+      41.74999999999995,
+      43.949999999999946
+    ],
+    "R_top_B_gap": [
+      35.25,
+      37.449999999999996
+    ],
+    "L_center_1_gap": [
+      -39.45000000000002,
+      -37.25000000000002
+    ],
+    "L_center_2_gap": [
+      -39.449999999999996,
+      -37.25
+    ],
+    "L_middle_A_gap": [
+      -39.449999999999996,
+      -37.25
+    ],
+    "L_middle_B_gap": [
+      -39.45000000000002,
+      -37.25000000000002
+    ],
+    "L_base_A_gap": [
+      -32.949999999999996,
+      -30.749999999999996
+    ]
+  },
+  "configs": {
+    "01_Folded": {
+      "link_pair_free_play_mm": {
+        "R_center_1_gap": 0.3,
+        "R_center_2_gap": 0.3,
+        "R_middle_A_gap": 0.3,
+        "R_middle_B_gap": 0.3,
+        "L_center_1_gap": 0.3,
+        "L_center_2_gap": 0.3,
+        "L_middle_A_gap": 0.3,
+        "L_middle_B_gap": 0.3
+      },
+      "seat_alignment_error": 0.0,
+      "errors": []
+    },
+    "02_Shelf_Contact": {
+      "link_pair_free_play_mm": {
+        "R_center_1_gap": 0.3,
+        "R_center_2_gap": 0.3,
+        "R_middle_A_gap": 0.3,
+        "R_middle_B_gap": 0.3,
+        "L_center_1_gap": 0.3,
+        "L_center_2_gap": 0.3,
+        "L_middle_A_gap": 0.3,
+        "L_middle_B_gap": 0.3
+      },
+      "seat_alignment_error": 0.0,
+      "errors": []
+    },
+    "03_Lift_15mm": {
+      "link_pair_free_play_mm": {
+        "R_center_1_gap": 0.3,
+        "R_center_2_gap": 0.3,
+        "R_middle_A_gap": 0.3,
+        "R_middle_B_gap": 0.3,
+        "L_center_1_gap": 0.3,
+        "L_center_2_gap": 0.3,
+        "L_middle_A_gap": 0.3,
+        "L_middle_B_gap": 0.3
+      },
+      "seat_alignment_error": 0.0,
+      "errors": []
+    },
+    "04_Maximum_Travel": {
+      "link_pair_free_play_mm": {
+        "R_center_1_gap": 0.3,
+        "R_center_2_gap": 0.3,
+        "R_middle_A_gap": 0.3,
+        "R_middle_B_gap": 0.3,
+        "L_center_1_gap": 0.3,
+        "L_center_2_gap": 0.3,
+        "L_middle_A_gap": 0.3,
+        "L_middle_B_gap": 0.3
+      },
+      "seat_alignment_error": 0.0,
+      "errors": []
+    },
+    "05_Drag_Lift": {
+      "link_pair_free_play_mm": {
+        "R_center_1_gap": 0.3,
+        "R_center_2_gap": 0.3,
+        "R_middle_A_gap": 0.3,
+        "R_middle_B_gap": 0.3,
+        "L_center_1_gap": 0.3,
+        "L_center_2_gap": 0.3,
+        "L_middle_A_gap": 0.3,
+        "L_middle_B_gap": 0.3
+      },
+      "seat_alignment_error": 0.0,
+      "errors": []
+    },
+    "\u9ed8\u8ba4": {
+      "link_pair_free_play_mm": {
+        "R_center_1_gap": 0.3,
+        "R_center_2_gap": 0.3,
+        "R_middle_A_gap": 0.3,
+        "R_middle_B_gap": 0.3,
+        "L_center_1_gap": 0.3,
+        "L_center_2_gap": 0.3,
+        "L_middle_A_gap": 0.3,
+        "L_middle_B_gap": 0.3
+      },
+      "seat_alignment_error": 0.0,
+      "errors": []
+    }
+  }
+}

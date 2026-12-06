@@ -1,0 +1,93 @@
+{
+  "source": "/tmp/dase_transit_20261125_1040",
+  "bag_sha256": "1b61f12447c0e39c16e75e6e31507d35514a362b041c48a2237d90cd7876cf2b",
+  "abort_reason": "Nav2 failed transit: status=6, error=208",
+  "recorded_pose": [
+    0.7066651358464403,
+    0.1908435977635806,
+    0.7170197930639074
+  ],
+  "stopped_pose_static_planner_free": {
+    "recorded_plan": false,
+    "measured_plan": true
+  },
+  "terminal_scans": [
+    {
+      "stamp_ns": 1795603226607892005,
+      "minimum_raw_clearance_m": 0.00031571756354681346,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603226711424245,
+      "minimum_raw_clearance_m": 5.4194561132717145e-05,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603226806518394,
+      "minimum_raw_clearance_m": 0.03568132571393501,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603226911884005,
+      "minimum_raw_clearance_m": 0.000495782949453169,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227007826264,
+      "minimum_raw_clearance_m": 0.001006189331635085,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227104621708,
+      "minimum_raw_clearance_m": 0.00011587504635486578,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227206020097,
+      "minimum_raw_clearance_m": 0.0002314927508158815,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227303647856,
+      "minimum_raw_clearance_m": 0.04109937457894294,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227403073875,
+      "minimum_raw_clearance_m": 0.0009555829071733329,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227503668689,
+      "minimum_raw_clearance_m": 0.0010989803836868456,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227603080523,
+      "minimum_raw_clearance_m": 0.0012479330059622373,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227702594782,
+      "minimum_raw_clearance_m": 0.0014623708371401811,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227800611263,
+      "minimum_raw_clearance_m": 0.00011919881820569855,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603227899739597,
+      "minimum_raw_clearance_m": 0.0010307275672746807,
+      "candidate_without_static_map": null
+    },
+    {
+      "stamp_ns": 1795603228005646689,
+      "minimum_raw_clearance_m": 0.0018348618269137668,
+      "candidate_without_static_map": null
+    }
+  ],
+  "verified_raw_retreat_candidates": 0,
+  "limitation": "Recorded stationary scans, raw visibility test only. No command was executed. Self/near-body returns and occluded sectors can deny escape. Static map freedom does not prove live navigation success."
+}

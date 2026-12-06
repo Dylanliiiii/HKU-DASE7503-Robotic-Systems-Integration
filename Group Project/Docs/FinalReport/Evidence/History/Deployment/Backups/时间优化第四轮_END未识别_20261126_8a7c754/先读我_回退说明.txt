@@ -1,0 +1,5 @@
+本备份保留第四轮完整程序、独立构建安装与实车日志。第四轮于171.42秒开始扫描END，但没有完成END识别，操作者于224.78秒中止。最新完整成功回退版仍是第三轮 e011e13（188.51秒）。
+
+第四轮原路径：/home/ray/dase7503_offline_timing/round4-DHGFMiSX
+本归档路径以/home/ray为根；恢复到原绝对路径才能保持安装软链接有效。不要覆盖正在运行的目录。
+第三轮完整成功回退：将DASE_FULL_WORKSPACE设为/home/ray/dase7503_offline_timing/round3-Z3j5S5qa，沿用efficient / commissioning / camera orientation 180启动完整流程。

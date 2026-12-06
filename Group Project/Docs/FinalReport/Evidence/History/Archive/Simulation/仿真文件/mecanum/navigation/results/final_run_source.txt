@@ -1,0 +1,2 @@
+mission_20261118_162048.json
+Fresh run via start_simulation.sh + run_demo.sh. No manual driving or parameter changes after simulated START.

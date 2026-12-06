@@ -1,0 +1,703 @@
+{
+  "nominal_route_passed": true,
+  "nominal_samples": 143,
+  "approach_route": [
+    [
+      1.2,
+      0.1,
+      0.0
+    ],
+    [
+      1.21,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.19,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.17,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.15,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.13,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.1099999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.0899999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.0699999999999998,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.05,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.03,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      1.01,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.99,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.97,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.95,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.9299999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.9099999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.8899999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.8699999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.8499999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.8299999999999998,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.81,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.79,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.77,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.75,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.73,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.71,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.69,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.6699999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.6499999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.6299999999999999,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.6100000000000001,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.5900000000000001,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.5700000000000001,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.55,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.53,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.51,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.49000000000000005,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.47000000000000003,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.45,
+      0.1100000000000001,
+      0.0
+    ],
+    [
+      0.446,
+      0.1,
+      0.0
+    ]
+  ],
+  "measurement": {
+    "clear_corridor_m": 0.39,
+    "body_total_length_m": 0.25,
+    "combined_free_length_m": 0.14,
+    "source": "Operator ruler values; no absolute map coordinates measured"
+  },
+  "previous_x": 0.466,
+  "updated_x": 0.446,
+  "extra_rearward_m": 0.02,
+  "model_gap_m": {
+    "pillar_to_tail": 0.031000000000000028,
+    "rack_to_nose": 0.11099999999999993
+  },
+  "delayed_controller_cases": [
+    {
+      "initial_error": [
+        -0.06,
+        -0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 320,
+      "final": [
+        0.44756264960481285,
+        0.6074726492473175,
+        0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.0015642349871698435,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        -0.06,
+        0.0
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 320,
+      "final": [
+        0.4475552190317473,
+        0.6072969995597928,
+        0.0
+      ],
+      "max_crossing_x_error": 0.001555219031747268,
+      "max_crossing_yaw": 0.0
+    },
+    {
+      "initial_error": [
+        -0.06,
+        0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 320,
+      "final": [
+        0.4475203053408643,
+        0.6070861015081519,
+        -0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.0015184164739467376,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        -0.03,
+        -0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 315,
+      "final": [
+        0.44612536454389845,
+        0.6073709709087655,
+        0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.00012708244963571813,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        -0.03,
+        0.0
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 305,
+      "final": [
+        0.4461494491733904,
+        0.6072969995597928,
+        0.0
+      ],
+      "max_crossing_x_error": 0.00014944917339038133,
+      "max_crossing_yaw": 0.0
+    },
+    {
+      "initial_error": [
+        -0.03,
+        0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 315,
+      "final": [
+        0.4461544239243852,
+        0.6072230098361867,
+        -0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.00015259749986462623,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        0.0,
+        -0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 315,
+      "final": [
+        0.44598547030975694,
+        0.6072969903724765,
+        0.003738622356575767
+      ],
+      "max_crossing_x_error": 1.2774709925167382e-05,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 250,
+      "final": [
+        0.446,
+        0.6072969995597928,
+        0.0
+      ],
+      "max_crossing_x_error": 0.0,
+      "max_crossing_yaw": 0.0
+    },
+    {
+      "initial_error": [
+        0.0,
+        0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 315,
+      "final": [
+        0.4460145296902431,
+        0.6072969903724765,
+        -0.003738622356575767
+      ],
+      "max_crossing_x_error": 1.2774709925167382e-05,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        0.03,
+        -0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 315,
+      "final": [
+        0.4458455760756148,
+        0.6072230098361867,
+        0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.00015259749986462623,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        0.03,
+        0.0
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 305,
+      "final": [
+        0.4458505508266096,
+        0.6072969995597928,
+        0.0
+      ],
+      "max_crossing_x_error": 0.00014944917339038133,
+      "max_crossing_yaw": 0.0
+    },
+    {
+      "initial_error": [
+        0.03,
+        0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 315,
+      "final": [
+        0.44587463545610156,
+        0.6073709709087655,
+        -0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.00012708244963571813,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        0.06,
+        -0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 320,
+      "final": [
+        0.4444796946591357,
+        0.6070861015081519,
+        0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.0015184164739467376,
+      "max_crossing_yaw": 0.003738622356575767
+    },
+    {
+      "initial_error": [
+        0.06,
+        0.0
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 320,
+      "final": [
+        0.44444478096825263,
+        0.6072969995597928,
+        0.0
+      ],
+      "max_crossing_x_error": 0.001555219031747379,
+      "max_crossing_yaw": 0.0
+    },
+    {
+      "initial_error": [
+        0.06,
+        0.1
+      ],
+      "passed": true,
+      "first_intersection": [],
+      "samples": 320,
+      "final": [
+        0.44443735039518717,
+        0.6074726492473175,
+        -0.003738622356575767
+      ],
+      "max_crossing_x_error": 0.0015642349871698435,
+      "max_crossing_yaw": 0.003738622356575767
+    }
+  ],
+  "adverse_map_offset_stress": [
+    {
+      "offset": [
+        -0.03,
+        -0.03,
+        -0.04
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.175, -0.04]"
+    },
+    {
+      "offset": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.175, 0.0]"
+    },
+    {
+      "offset": [
+        -0.03,
+        -0.03,
+        0.04
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.18, 0.04]"
+    },
+    {
+      "offset": [
+        -0.03,
+        0.0,
+        -0.04
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.175, -0.04]"
+    },
+    {
+      "offset": [
+        -0.03,
+        0.0,
+        0.0
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.175, 0.0]"
+    },
+    {
+      "offset": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.18, 0.04]"
+    },
+    {
+      "offset": [
+        -0.03,
+        0.03,
+        -0.04
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.175, -0.04]"
+    },
+    {
+      "offset": [
+        -0.03,
+        0.03,
+        0.0
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.175, 0.0]"
+    },
+    {
+      "offset": [
+        -0.03,
+        0.03,
+        0.04
+      ],
+      "passed": false,
+      "reason": "Footprint intersects static occupied cell at [0.41600000000000004, 0.18, 0.04]"
+    },
+    {
+      "offset": [
+        0.0,
+        -0.03,
+        -0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        -0.03,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        0.0,
+        -0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        0.03,
+        -0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        -0.03,
+        -0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        -0.03,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        -0.03,
+        0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        0.0,
+        -0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        0.0,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        0.03,
+        -0.04
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        0.03,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "offset": [
+        0.03,
+        0.03,
+        0.04
+      ],
+      "passed": true
+    }
+  ],
+  "all_adverse_offsets_clear": false,
+  "adverse_offsets_clear": 18,
+  "adverse_offset_cases": 27,
+  "scope_checks_passed": true,
+  "limitations": [
+    "The 39cm/25cm measurement confirms passage width, not absolute localization or the two individual moving clearances.",
+    "The unchanged 3cm XY / .04rad nominal-map stress envelope includes START intersections. It has NOT been reduced or certified as passing.",
+    "An incremental 2cm field adjustment uses the operator-observed 5-6cm rear gap; next test must observe both front and rear.",
+    "Delayed controller rollouts show tracking in the nominal map only, with 120ms feedback +120ms command delay and .1s drive lag. They do not bound slip or AMCL bias."
+  ]
+}

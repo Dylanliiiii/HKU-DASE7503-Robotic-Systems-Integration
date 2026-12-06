@@ -1,0 +1,18 @@
+第三轮已完整实测成功：188.511653 秒，用户确认四架和 END 全部完成。
+提交 e011e132805383a6a11dd97e78ae25ebec6b0ba9
+本归档包含独立源码、安装/构建目录及整轮日志、MCAP。
+1174 个文件/链接已逐项核验；依赖和固件由最初完整备份保存，未改动。
+归档 SHA256：38cd945cf7e0ef34911d55d5abe21fd54dfe6ab83807dae27d63b3ebdda52f39
+树莓派归档目录：/home/ray/dase7503_backups/round3_success_4a3mr23d
+
+恢复已有完整成功版本：
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round3-Z3j5S5qa
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+systemctl --user stop dase7503-full-run.service dase7503-full-stack.service 2>/dev/null || true
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare &&
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+
+中止 Ctrl+C。完整恢复需切换 workspace，baseline 运动参数不等于版本回退。
+若树莓派候选目录遗失，先校验 SHA256，再将归档在 /home/ray 下解包；保留原路径以恢复 symlink-install。不要解包覆盖正在运行的目录。

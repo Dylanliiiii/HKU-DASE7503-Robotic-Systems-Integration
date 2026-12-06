@@ -1,0 +1,1541 @@
+{
+  "events": [
+    {
+      "state": "PRESTART_BEGIN",
+      "wall_time": 1795508261.409532,
+      "simulation_seconds": 31.696,
+      "marker": [
+        2.46,
+        0.66
+      ],
+      "implementation": "final_car_urdf_vmware",
+      "initial_pose": [
+        2.700000933159343,
+        1.0000013219750998,
+        -2.185459278716985
+      ]
+    },
+    {
+      "state": "START_FORWARD_APPROACH",
+      "wall_time": 1795508261.41007,
+      "simulation_seconds": 31.696,
+      "target": [
+        2.6711658401200316,
+        0.9591516068367874
+      ],
+      "target_yaw": -2.185459278717943
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508261.4105687,
+      "simulation_seconds": 31.696,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508262.4143414,
+      "simulation_seconds": 32.604,
+      "error_m": 0.004129525983128173,
+      "error_rad": -6.88338275267597e-14
+    },
+    {
+      "state": "SCAN_BEGIN",
+      "wall_time": 1795508262.5609298,
+      "simulation_seconds": 32.732,
+      "value": "START",
+      "marker": [
+        2.46,
+        0.66
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.7853981633974483,
+      "height": 0.195,
+      "robot_pose": [
+        2.6735472683686354,
+        0.9625252968554586,
+        -2.1854592787178744
+      ]
+    },
+    {
+      "state": "SIMULATED_QR_DECODED",
+      "wall_time": 1795508263.1810014,
+      "simulation_seconds": 33.236,
+      "value": "START",
+      "marker": [
+        2.46,
+        0.66
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.7853981633974483,
+      "height": 0.195,
+      "robot_pose": [
+        2.6735472683686354,
+        0.9625252968554586,
+        -2.1854592787178744
+      ],
+      "source": "Assumed 3D geometry, no image decoder"
+    },
+    {
+      "state": "NAVIGATE_TO_RACK",
+      "wall_time": 1795508263.1812303,
+      "simulation_seconds": 33.236,
+      "rack": "D"
+    },
+    {
+      "state": "APPROACH_CHOICE",
+      "wall_time": 1795508263.6585696,
+      "simulation_seconds": 33.688,
+      "rack": "D",
+      "selected": "east",
+      "estimated_seconds": {
+        "east": 4.111804442302762,
+        "west": 8.185806763151732
+      }
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508263.6591349,
+      "simulation_seconds": 33.688,
+      "mode": "empty"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508263.7700322,
+      "simulation_seconds": 33.792,
+      "world_goal": [
+        2.328,
+        0.395,
+        3.141592653589793
+      ],
+      "points": 94,
+      "path_length_m": 1.018226854591402,
+      "endpoint_map": [
+        0.37200000000000033,
+        0.605
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508266.1622725,
+      "simulation_seconds": 35.804,
+      "world_goal": [
+        2.328,
+        0.395,
+        3.141592653589793
+      ],
+      "points": 25,
+      "path_length_m": 0.308346129907953,
+      "endpoint_map": [
+        0.37200000000000033,
+        0.605
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508267.1033278,
+      "simulation_seconds": 36.696,
+      "world_goal": [
+        2.328,
+        0.395,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "SCAN_BEGIN",
+      "wall_time": 1795508267.2383695,
+      "simulation_seconds": 36.816,
+      "value": "RACKD_SIMULATION",
+      "marker": [
+        2.0061999999999998,
+        0.395
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        2.3349906660957185,
+        0.39529898170110017,
+        3.106249318661386
+      ]
+    },
+    {
+      "state": "SIMULATED_QR_DECODED",
+      "wall_time": 1795508267.7883945,
+      "simulation_seconds": 37.336,
+      "value": "RACKD_SIMULATION",
+      "marker": [
+        2.0061999999999998,
+        0.395
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        2.3349906660957185,
+        0.39529898170110017,
+        3.106249318661386
+      ],
+      "source": "Assumed 3D geometry, no image decoder"
+    },
+    {
+      "state": "DOCK_BEGIN",
+      "wall_time": 1795508267.7890005,
+      "simulation_seconds": 37.336,
+      "rack": "D",
+      "direction": "forward",
+      "sensor": "Gazebo true pose; camera adapter pending"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508267.7891648,
+      "simulation_seconds": 37.336,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508271.027423,
+      "simulation_seconds": 40.328,
+      "error_m": 0.003318246324212822,
+      "error_rad": 3.8203159835603623e-07
+    },
+    {
+      "state": "DOCK_END",
+      "wall_time": 1795508271.0279627,
+      "simulation_seconds": 40.328,
+      "rack": "D"
+    },
+    {
+      "state": "CARGO_ALIGNMENT",
+      "wall_time": 1795508271.0291538,
+      "simulation_seconds": 40.328,
+      "rack": "D",
+      "relative_pose": [
+        0.003318210989963594,
+        -1.5313204652562262e-05,
+        -3.1415922715581948
+      ],
+      "source": "Gazebo measured docking pose; camera adapter pending"
+    },
+    {
+      "state": "LIFTED",
+      "wall_time": 1795508272.3686314,
+      "simulation_seconds": 41.504,
+      "rack": "D",
+      "rack_pose": [
+        123,
+        1.9280000000789728,
+        0.39499999997280394,
+        0.032050905650506806,
+        -4.515637210185899e-15
+      ],
+      "lift": 0.08783514588946253
+    },
+    {
+      "state": "TRANSPORT_BEGIN",
+      "wall_time": 1795508272.369232,
+      "simulation_seconds": 41.504,
+      "rack": "D",
+      "strategy": "optimized"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508272.3697572,
+      "simulation_seconds": 41.504,
+      "mode": "loaded"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508272.4953926,
+      "simulation_seconds": 41.604,
+      "world_goal": [
+        0.28,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 204,
+      "path_length_m": 2.049146489185552,
+      "endpoint_map": [
+        2.42,
+        -0.3999999999999999
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508274.71751,
+      "simulation_seconds": 43.608,
+      "world_goal": [
+        0.28,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 167,
+      "path_length_m": 1.6861971145831316,
+      "endpoint_map": [
+        2.3899999995529653,
+        -0.3900000013411044
+      ],
+      "goal_gap_m": 0.03162277660168366
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508276.9221945,
+      "simulation_seconds": 45.62,
+      "world_goal": [
+        0.28,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 127,
+      "path_length_m": 1.2981447812142104,
+      "endpoint_map": [
+        2.42,
+        -0.3999999999999999
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508279.1444242,
+      "simulation_seconds": 47.64,
+      "world_goal": [
+        0.28,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 58,
+      "path_length_m": 0.5982001033747609,
+      "endpoint_map": [
+        2.42,
+        -0.3999999999999999
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508281.5918615,
+      "simulation_seconds": 49.64,
+      "world_goal": [
+        0.28,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 2,
+      "path_length_m": 0.01414216881447021,
+      "endpoint_map": [
+        2.3899999995529653,
+        -0.3900000013411044
+      ],
+      "goal_gap_m": 0.03162277660168366
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508281.9195075,
+      "simulation_seconds": 49.944,
+      "world_goal": [
+        0.28,
+        1.4,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508281.9206855,
+      "simulation_seconds": 49.944,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508282.7770095,
+      "simulation_seconds": 50.74,
+      "error_m": 0.0014670267820440254,
+      "error_rad": -5.654307303504927e-06
+    },
+    {
+      "state": "LOWERING",
+      "wall_time": 1795508282.7774549,
+      "simulation_seconds": 50.74,
+      "rack": "D"
+    },
+    {
+      "state": "DROPPED",
+      "wall_time": 1795508284.2912126,
+      "simulation_seconds": 52.144,
+      "rack": "D",
+      "rack_pose": [
+        123,
+        0.2479747228276247,
+        1.399366165853747,
+        -3.87309874562015e-06,
+        -0.00026686158573003296
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508284.2915437,
+      "simulation_seconds": 52.144,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508286.7066214,
+      "simulation_seconds": 54.404,
+      "error_m": 0.0001014448290197826,
+      "error_rad": -2.6403042203834766e-09
+    },
+    {
+      "state": "DELIVERED",
+      "wall_time": 1795508286.7069724,
+      "simulation_seconds": 54.404,
+      "rack": "D"
+    },
+    {
+      "state": "NAVIGATE_TO_RACK",
+      "wall_time": 1795508286.7071927,
+      "simulation_seconds": 54.404,
+      "rack": "A"
+    },
+    {
+      "state": "APPROACH_CHOICE",
+      "wall_time": 1795508287.2175639,
+      "simulation_seconds": 54.84,
+      "rack": "A",
+      "selected": "east",
+      "estimated_seconds": {
+        "east": 3.519895723349387,
+        "west": null
+      }
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508287.2181373,
+      "simulation_seconds": 54.84,
+      "mode": "empty"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508287.3268564,
+      "simulation_seconds": 54.94,
+      "world_goal": [
+        1.5220000000000002,
+        0.535,
+        3.141592653589793
+      ],
+      "points": 149,
+      "path_length_m": 1.6028621291494,
+      "endpoint_map": [
+        1.178,
+        0.46499999999999997
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508289.4899597,
+      "simulation_seconds": 56.94,
+      "world_goal": [
+        1.5220000000000002,
+        0.535,
+        3.141592653589793
+      ],
+      "points": 104,
+      "path_length_m": 1.1533469274530572,
+      "endpoint_map": [
+        1.178,
+        0.46499999999999997
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508291.7847774,
+      "simulation_seconds": 58.976,
+      "world_goal": [
+        1.5220000000000002,
+        0.535,
+        3.141592653589793
+      ],
+      "points": 42,
+      "path_length_m": 0.5239802971139356,
+      "endpoint_map": [
+        1.178,
+        0.46499999999999997
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508293.8351996,
+      "simulation_seconds": 60.628,
+      "world_goal": [
+        1.5220000000000002,
+        0.535,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "SCAN_BEGIN",
+      "wall_time": 1795508294.008815,
+      "simulation_seconds": 60.76,
+      "value": "RACKA_SIMULATION",
+      "marker": [
+        1.2002000000000002,
+        0.535
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        1.5204749180476098,
+        0.5583854298402586,
+        -3.1372400279876476
+      ]
+    },
+    {
+      "state": "SIMULATED_QR_DECODED",
+      "wall_time": 1795508294.7871356,
+      "simulation_seconds": 61.264,
+      "value": "RACKA_SIMULATION",
+      "marker": [
+        1.2002000000000002,
+        0.535
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        1.5204749180476098,
+        0.5583854298402586,
+        -3.1372400279876476
+      ],
+      "source": "Assumed 3D geometry, no image decoder"
+    },
+    {
+      "state": "DOCK_BEGIN",
+      "wall_time": 1795508294.7878442,
+      "simulation_seconds": 61.264,
+      "rack": "A",
+      "direction": "forward",
+      "sensor": "Gazebo true pose; camera adapter pending"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508294.7885735,
+      "simulation_seconds": 61.264,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508297.8705025,
+      "simulation_seconds": 63.604,
+      "error_m": 0.0027425695497831602,
+      "error_rad": -2.8816160797670628e-09
+    },
+    {
+      "state": "DOCK_END",
+      "wall_time": 1795508297.8709598,
+      "simulation_seconds": 63.604,
+      "rack": "A"
+    },
+    {
+      "state": "CARGO_ALIGNMENT",
+      "wall_time": 1795508297.8713684,
+      "simulation_seconds": 63.604,
+      "rack": "A",
+      "relative_pose": [
+        0.0027348071410930796,
+        0.00020619805145564052,
+        3.1415926507081773
+      ],
+      "source": "Gazebo measured docking pose; camera adapter pending"
+    },
+    {
+      "state": "LIFTED",
+      "wall_time": 1795508299.387473,
+      "simulation_seconds": 64.78,
+      "rack": "A",
+      "rack_pose": [
+        67,
+        1.1220000003278272,
+        0.5350000003787087,
+        0.032050905660447854,
+        6.916035259255175e-14
+      ],
+      "lift": 0.08782854489491253
+    },
+    {
+      "state": "TRANSPORT_BEGIN",
+      "wall_time": 1795508299.3888192,
+      "simulation_seconds": 64.78,
+      "rack": "A",
+      "strategy": "optimized"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508299.3909812,
+      "simulation_seconds": 64.78,
+      "mode": "loaded"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508299.5238402,
+      "simulation_seconds": 64.872,
+      "world_goal": [
+        0.63,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 120,
+      "path_length_m": 1.2301051328539112,
+      "endpoint_map": [
+        2.0700000000000003,
+        -0.3999999999999999
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508302.3401704,
+      "simulation_seconds": 66.904,
+      "world_goal": [
+        0.63,
+        1.4,
+        3.141592653589793
+      ],
+      "points": 56,
+      "path_length_m": 0.5700166798563933,
+      "endpoint_map": [
+        2.0700000000000003,
+        -0.3999999999999999
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508304.6837811,
+      "simulation_seconds": 68.68,
+      "world_goal": [
+        0.63,
+        1.4,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508304.6865275,
+      "simulation_seconds": 68.68,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508306.993099,
+      "simulation_seconds": 70.46,
+      "error_m": 0.0022995420248730367,
+      "error_rad": -7.460856594778755e-05
+    },
+    {
+      "state": "LOWERING",
+      "wall_time": 1795508306.9937496,
+      "simulation_seconds": 70.46,
+      "rack": "A"
+    },
+    {
+      "state": "DROPPED",
+      "wall_time": 1795508308.813326,
+      "simulation_seconds": 71.84,
+      "rack": "A",
+      "rack_pose": [
+        67,
+        0.599231018611216,
+        1.3985991648253473,
+        -3.873139659639067e-06,
+        7.459949601846568e-05
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508308.8146446,
+      "simulation_seconds": 71.84,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508311.4355032,
+      "simulation_seconds": 73.756,
+      "error_m": 0.00461580511003459,
+      "error_rad": -2.2694824042948927e-08
+    },
+    {
+      "state": "DELIVERED",
+      "wall_time": 1795508311.4381595,
+      "simulation_seconds": 73.756,
+      "rack": "A"
+    },
+    {
+      "state": "NAVIGATE_TO_RACK",
+      "wall_time": 1795508311.4387896,
+      "simulation_seconds": 73.756,
+      "rack": "B"
+    },
+    {
+      "state": "APPROACH_CHOICE",
+      "wall_time": 1795508311.993033,
+      "simulation_seconds": 74.176,
+      "rack": "B",
+      "selected": "east",
+      "estimated_seconds": {
+        "east": 5.005663635207599,
+        "west": 7.683651159677168
+      }
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508311.9941196,
+      "simulation_seconds": 74.176,
+      "mode": "empty"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508312.1367764,
+      "simulation_seconds": 74.268,
+      "world_goal": [
+        2.234,
+        1.375,
+        3.141592653589793
+      ],
+      "points": 209,
+      "path_length_m": 2.1529062044200415,
+      "endpoint_map": [
+        0.4660000000000002,
+        -0.375
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508314.9569416,
+      "simulation_seconds": 76.276,
+      "world_goal": [
+        2.234,
+        1.375,
+        3.141592653589793
+      ],
+      "points": 149,
+      "path_length_m": 1.578764082183379,
+      "endpoint_map": [
+        0.4660000000000002,
+        -0.375
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508317.664832,
+      "simulation_seconds": 78.276,
+      "world_goal": [
+        2.234,
+        1.375,
+        3.141592653589793
+      ],
+      "points": 98,
+      "path_length_m": 1.0619075525739825,
+      "endpoint_map": [
+        0.4660000000000002,
+        -0.375
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508320.500994,
+      "simulation_seconds": 80.304,
+      "world_goal": [
+        2.234,
+        1.375,
+        3.141592653589793
+      ],
+      "points": 25,
+      "path_length_m": 0.28700758114732566,
+      "endpoint_map": [
+        0.4660000000000002,
+        -0.375
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508321.8859408,
+      "simulation_seconds": 81.332,
+      "world_goal": [
+        2.234,
+        1.375,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "SCAN_BEGIN",
+      "wall_time": 1795508322.0461016,
+      "simulation_seconds": 81.456,
+      "value": "RACKB_SIMULATION",
+      "marker": [
+        1.9122000000000001,
+        1.375
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        2.2296169442589173,
+        1.3407217376681904,
+        -3.139242433043657
+      ]
+    },
+    {
+      "state": "SIMULATED_QR_DECODED",
+      "wall_time": 1795508322.7328515,
+      "simulation_seconds": 81.964,
+      "value": "RACKB_SIMULATION",
+      "marker": [
+        1.9122000000000001,
+        1.375
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        2.2296169442589173,
+        1.3407217376681904,
+        -3.139242433043657
+      ],
+      "source": "Assumed 3D geometry, no image decoder"
+    },
+    {
+      "state": "DOCK_BEGIN",
+      "wall_time": 1795508322.7337136,
+      "simulation_seconds": 81.964,
+      "rack": "B",
+      "direction": "forward",
+      "sensor": "Gazebo true pose; camera adapter pending"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508322.7361515,
+      "simulation_seconds": 81.964,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508325.811486,
+      "simulation_seconds": 84.232,
+      "error_m": 0.000735347532320988,
+      "error_rad": -7.224125970903325e-10
+    },
+    {
+      "state": "DOCK_END",
+      "wall_time": 1795508325.812688,
+      "simulation_seconds": 84.232,
+      "rack": "B"
+    },
+    {
+      "state": "CARGO_ALIGNMENT",
+      "wall_time": 1795508325.813753,
+      "simulation_seconds": 84.232,
+      "rack": "B",
+      "relative_pose": [
+        0.0007310405327190945,
+        -7.947158493668719e-05,
+        3.141592652867381
+      ],
+      "source": "Gazebo measured docking pose; camera adapter pending"
+    },
+    {
+      "state": "LIFTED",
+      "wall_time": 1795508327.3848686,
+      "simulation_seconds": 85.388,
+      "rack": "B",
+      "rack_pose": [
+        242,
+        1.8339999999945011,
+        1.3749999998311087,
+        0.03203111385385365,
+        -4.4662607067447917e-14
+      ],
+      "lift": 0.08780218053740209
+    },
+    {
+      "state": "TRANSPORT_BEGIN",
+      "wall_time": 1795508327.3859267,
+      "simulation_seconds": 85.388,
+      "rack": "B",
+      "strategy": "optimized"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508327.3914435,
+      "simulation_seconds": 85.388,
+      "mode": "loaded"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508327.5181644,
+      "simulation_seconds": 85.48,
+      "world_goal": [
+        0.28,
+        0.6,
+        3.141592653589793
+      ],
+      "points": 196,
+      "path_length_m": 1.9753238307259033,
+      "endpoint_map": [
+        2.42,
+        0.4
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508330.2276921,
+      "simulation_seconds": 87.48,
+      "world_goal": [
+        0.28,
+        0.6,
+        3.141592653589793
+      ],
+      "points": 124,
+      "path_length_m": 1.2540710216715756,
+      "endpoint_map": [
+        2.42,
+        0.4
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508332.898114,
+      "simulation_seconds": 89.476,
+      "world_goal": [
+        0.28,
+        0.6,
+        3.141592653589793
+      ],
+      "points": 45,
+      "path_length_m": 0.4518175604257371,
+      "endpoint_map": [
+        2.3899999995529653,
+        0.4099999986588955
+      ],
+      "goal_gap_m": 0.03162277660168366
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508335.627834,
+      "simulation_seconds": 91.48,
+      "world_goal": [
+        0.28,
+        0.6,
+        3.141592653589793
+      ],
+      "points": 4,
+      "path_length_m": 0.042457628601418954,
+      "endpoint_map": [
+        2.3899999995529653,
+        0.4099999986588955
+      ],
+      "goal_gap_m": 0.03162277660168366
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508336.8330524,
+      "simulation_seconds": 92.328,
+      "world_goal": [
+        0.28,
+        0.6,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508336.833663,
+      "simulation_seconds": 92.328,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508338.5005543,
+      "simulation_seconds": 93.5,
+      "error_m": 0.0015031075629100671,
+      "error_rad": -8.862849245996408e-05
+    },
+    {
+      "state": "LOWERING",
+      "wall_time": 1795508338.5012004,
+      "simulation_seconds": 93.5,
+      "rack": "B"
+    },
+    {
+      "state": "DROPPED",
+      "wall_time": 1795508340.493178,
+      "simulation_seconds": 94.884,
+      "rack": "B",
+      "rack_pose": [
+        242,
+        0.25068650703295936,
+        0.5996610848752371,
+        -6.831641362118753e-06,
+        1.3222606413413228e-06
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508340.4990253,
+      "simulation_seconds": 94.884,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508343.1575062,
+      "simulation_seconds": 96.804,
+      "error_m": 0.003936334473820761,
+      "error_rad": -1.9276081420619157e-08
+    },
+    {
+      "state": "DELIVERED",
+      "wall_time": 1795508343.158231,
+      "simulation_seconds": 96.804,
+      "rack": "B"
+    },
+    {
+      "state": "NAVIGATE_TO_RACK",
+      "wall_time": 1795508343.1587508,
+      "simulation_seconds": 96.804,
+      "rack": "C"
+    },
+    {
+      "state": "APPROACH_CHOICE",
+      "wall_time": 1795508343.6906095,
+      "simulation_seconds": 97.204,
+      "rack": "C",
+      "selected": "east",
+      "estimated_seconds": {
+        "east": 4.5168107824139225,
+        "west": 9.521139136117348
+      }
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508343.6913116,
+      "simulation_seconds": 97.204,
+      "mode": "empty"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508343.8358746,
+      "simulation_seconds": 97.304,
+      "world_goal": [
+        1.7280000000000002,
+        1.685,
+        3.141592653589793
+      ],
+      "points": 201,
+      "path_length_m": 2.0293665638712763,
+      "endpoint_map": [
+        0.972,
+        -0.685
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508346.5984218,
+      "simulation_seconds": 99.344,
+      "world_goal": [
+        1.7280000000000002,
+        1.685,
+        3.141592653589793
+      ],
+      "points": 148,
+      "path_length_m": 1.4945548061324814,
+      "endpoint_map": [
+        0.972,
+        -0.685
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508349.3323338,
+      "simulation_seconds": 101.336,
+      "world_goal": [
+        1.7280000000000002,
+        1.685,
+        3.141592653589793
+      ],
+      "points": 68,
+      "path_length_m": 0.694325396942062,
+      "endpoint_map": [
+        0.972,
+        -0.685
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508351.931562,
+      "simulation_seconds": 103.104,
+      "world_goal": [
+        1.7280000000000002,
+        1.685,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "SCAN_BEGIN",
+      "wall_time": 1795508352.1289136,
+      "simulation_seconds": 103.256,
+      "value": "RACKC_SIMULATION",
+      "marker": [
+        1.4062000000000001,
+        1.685
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        1.738224283468924,
+        1.6474815270055692,
+        -3.1394107320815245
+      ]
+    },
+    {
+      "state": "SIMULATED_QR_DECODED",
+      "wall_time": 1795508352.8477514,
+      "simulation_seconds": 103.768,
+      "value": "RACKC_SIMULATION",
+      "marker": [
+        1.4062000000000001,
+        1.685
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.0,
+      "height": 0.2575,
+      "robot_pose": [
+        1.738224283468924,
+        1.6474815270055692,
+        -3.1394107320815245
+      ],
+      "source": "Assumed 3D geometry, no image decoder"
+    },
+    {
+      "state": "DOCK_BEGIN",
+      "wall_time": 1795508352.8490472,
+      "simulation_seconds": 103.768,
+      "rack": "C",
+      "direction": "forward",
+      "sensor": "Gazebo true pose; camera adapter pending"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508352.8497987,
+      "simulation_seconds": 103.768,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508356.2869043,
+      "simulation_seconds": 106.304,
+      "error_m": 0.0029122269427270865,
+      "error_rad": -5.073344656173212e-09
+    },
+    {
+      "state": "DOCK_END",
+      "wall_time": 1795508356.2890143,
+      "simulation_seconds": 106.304,
+      "rack": "C"
+    },
+    {
+      "state": "CARGO_ALIGNMENT",
+      "wall_time": 1795508356.2917016,
+      "simulation_seconds": 106.304,
+      "rack": "C",
+      "relative_pose": [
+        0.0029013908829416723,
+        -0.00025099145469218115,
+        3.1415926485164487
+      ],
+      "source": "Gazebo measured docking pose; camera adapter pending"
+    },
+    {
+      "state": "LIFTED",
+      "wall_time": 1795508357.8253906,
+      "simulation_seconds": 107.46,
+      "rack": "C",
+      "rack_pose": [
+        182,
+        1.3280000003358974,
+        1.6849999995363454,
+        0.03204106744523362,
+        -8.926141112034844e-14
+      ],
+      "lift": 0.08782533560605728
+    },
+    {
+      "state": "TRANSPORT_BEGIN",
+      "wall_time": 1795508357.8262265,
+      "simulation_seconds": 107.46,
+      "rack": "C",
+      "strategy": "optimized"
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508357.8287253,
+      "simulation_seconds": 107.46,
+      "mode": "loaded"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508357.977724,
+      "simulation_seconds": 107.576,
+      "world_goal": [
+        0.63,
+        0.75,
+        3.141592653589793
+      ],
+      "points": 134,
+      "path_length_m": 1.3390958180208488,
+      "endpoint_map": [
+        2.0700000000000003,
+        0.25
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508360.6407454,
+      "simulation_seconds": 109.576,
+      "world_goal": [
+        0.63,
+        0.75,
+        3.141592653589793
+      ],
+      "points": 92,
+      "path_length_m": 0.9215179976263679,
+      "endpoint_map": [
+        2.0700000000000003,
+        0.25
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508363.3980358,
+      "simulation_seconds": 111.604,
+      "world_goal": [
+        0.63,
+        0.75,
+        3.141592653589793
+      ],
+      "points": 27,
+      "path_length_m": 0.26900261268257475,
+      "endpoint_map": [
+        2.0700000000000003,
+        0.25
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508364.7945676,
+      "simulation_seconds": 112.684,
+      "world_goal": [
+        0.63,
+        0.75,
+        3.141592653589793
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508364.7981029,
+      "simulation_seconds": 112.684,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508366.0416505,
+      "simulation_seconds": 113.632,
+      "error_m": 0.0021748621915012156,
+      "error_rad": -0.0002669758576108412
+    },
+    {
+      "state": "LOWERING",
+      "wall_time": 1795508366.042542,
+      "simulation_seconds": 113.632,
+      "rack": "C"
+    },
+    {
+      "state": "DROPPED",
+      "wall_time": 1795508367.940692,
+      "simulation_seconds": 115.044,
+      "rack": "C",
+      "rack_pose": [
+        182,
+        0.5993096890973671,
+        0.7502645590656009,
+        -6.2740406617973074e-06,
+        0.0002620262171599639
+      ]
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508367.9420989,
+      "simulation_seconds": 115.044,
+      "mode": "dock"
+    },
+    {
+      "state": "SIMULATED_MARKER_ALIGNMENT",
+      "wall_time": 1795508370.603198,
+      "simulation_seconds": 117.004,
+      "error_m": 0.004829537405905072,
+      "error_rad": -8.961152022714275e-08
+    },
+    {
+      "state": "DELIVERED",
+      "wall_time": 1795508370.6073017,
+      "simulation_seconds": 117.004,
+      "rack": "C"
+    },
+    {
+      "state": "DELIVERY_COMPLETE",
+      "wall_time": 1795508370.6079512,
+      "simulation_seconds": 117.004,
+      "racks": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "state": "NAVIGATE_TO_END",
+      "wall_time": 1795508370.609332,
+      "simulation_seconds": 117.004
+    },
+    {
+      "state": "DRIVE_MODE",
+      "wall_time": 1795508370.611186,
+      "simulation_seconds": 117.004,
+      "mode": "empty"
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508370.7437875,
+      "simulation_seconds": 117.104,
+      "world_goal": [
+        1.08,
+        0.85,
+        -2.1774014353894238
+      ],
+      "points": 22,
+      "path_length_m": 0.23218200524084712,
+      "endpoint_map": [
+        1.62,
+        0.15000000000000002
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "PATH_PLANNED",
+      "wall_time": 1795508373.667008,
+      "simulation_seconds": 119.136,
+      "world_goal": [
+        1.08,
+        0.85,
+        -2.1774014353894238
+      ],
+      "points": 2,
+      "path_length_m": 0.010000026375151334,
+      "endpoint_map": [
+        1.62,
+        0.15000000000000002
+      ],
+      "goal_gap_m": 0.0
+    },
+    {
+      "state": "ARRIVED",
+      "wall_time": 1795508374.9581647,
+      "simulation_seconds": 120.02,
+      "world_goal": [
+        1.08,
+        0.85,
+        -2.1774014353894238
+      ]
+    },
+    {
+      "state": "SCAN_BEGIN",
+      "wall_time": 1795508375.166351,
+      "simulation_seconds": 120.18,
+      "value": "END",
+      "marker": [
+        0.74,
+        0.36
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.7853981633974483,
+      "height": 0.195,
+      "robot_pose": [
+        1.0755652292873012,
+        0.8388154699418722,
+        -2.1506244832576575
+      ]
+    },
+    {
+      "state": "SIMULATED_QR_DECODED",
+      "wall_time": 1795508375.9588144,
+      "simulation_seconds": 120.7,
+      "value": "END",
+      "marker": [
+        0.74,
+        0.36
+      ],
+      "width": 0.05,
+      "normal_yaw": 0.7853981633974483,
+      "height": 0.195,
+      "robot_pose": [
+        1.0755652292873012,
+        0.8388154699418722,
+        -2.1506244832576575
+      ],
+      "source": "Assumed 3D geometry, no image decoder"
+    },
+    {
+      "state": "MISSION_COMPLETE",
+      "wall_time": 1795508376.1848667,
+      "simulation_seconds": 120.828,
+      "racks": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "contact_messages": {
+    "rack_B": 23310,
+    "rack_C": 23310,
+    "rack_D": 23310,
+    "rack_A": 23310,
+    "field": 23313
+  },
+  "contact_classes": {
+    "normal_floor": 1383730,
+    "lift_support": 41045
+  },
+  "unexpected_contact_pairs": {},
+  "contact_examples": [
+    {
+      "source": "rack_B",
+      "a": "rack_B::body::collision_ws_post",
+      "b": "field::body::collision_floor"
+    },
+    {
+      "source": "rack_C",
+      "a": "rack_C::body::collision_ws_post",
+      "b": "field::body::collision_floor"
+    },
+    {
+      "source": "rack_D",
+      "a": "rack_D::body::collision_ws_post",
+      "b": "field::body::collision_floor"
+    },
+    {
+      "source": "rack_A",
+      "a": "rack_A::body::collision_ws_post",
+      "b": "field::body::collision_floor"
+    },
+    {
+      "source": "field",
+      "a": "field::body::collision_floor",
+      "b": "rack_B::body::collision_en_post"
+    }
+  ],
+  "distance_m": 15.363813595989567,
+  "rotation_rad": 2.141037206102615,
+  "distance_by_phase_m": {
+    "prestart": 0.04587209216535795,
+    "D_approach": 1.2826483045622723,
+    "D_loaded": 2.0308522763368035,
+    "D_exit": 0.27859228056606317,
+    "A_approach": 1.8286148327362592,
+    "A_loaded": 1.0703146015268359,
+    "A_exit": 0.27342136695271124,
+    "B_approach": 2.3571549409732655,
+    "B_loaded": 1.8617209547096414,
+    "B_exit": 0.27463477830760236,
+    "C_approach": 2.2804236857214835,
+    "C_loaded": 1.2843726320834823,
+    "C_exit": 0.27299688183374504,
+    "end_scan": 0.22219396751404089
+  },
+  "rotation_by_phase_rad": {
+    "prestart": 8.895106873296754e-13,
+    "D_approach": 1.026819662697956,
+    "D_loaded": 0.011986021736711172,
+    "D_exit": 5.651666999284544e-06,
+    "A_approach": 0.01245418056354768,
+    "A_loaded": 0.011592592510985877,
+    "A_exit": 7.458587112418869e-05,
+    "B_approach": 0.018036768000725716,
+    "B_loaded": 0.027994767311032214,
+    "B_exit": 8.511481900930207e-05,
+    "C_approach": 0.023305887381543534,
+    "C_loaded": 0.017457953903667,
+    "C_exit": 0.0002559389178080629,
+    "end_scan": 0.9909680807206156
+  },
+  "minimum_transport_clearance_m": {
+    "D": 0.0317728196343569,
+    "A": 0.03008795686702104,
+    "B": 0.03177319246856819,
+    "C": 0.03183830557305891
+  },
+  "carried_wall_bounds_violations": 0,
+  "final_poses": {
+    "rack_A": [
+      0.599231018611216,
+      1.3985991648253473,
+      -8.625374880306922e-07,
+      7.4599506639856e-05,
+      -9.049682378107287e-07
+    ],
+    "rack_D": [
+      0.2479747228276247,
+      1.399366165853747,
+      -8.625285181540305e-07,
+      -0.00026686206387952036,
+      -9.015113256858113e-07
+    ],
+    "rack_C": [
+      0.5993096890974601,
+      0.7502645590655938,
+      -1.7053531020471325e-07,
+      0.0002620271573919993,
+      -2.671979412312423e-07
+    ],
+    "rack_B": [
+      0.2506865070328898,
+      0.5996610848752049,
+      -7.769437084018373e-08,
+      1.3226947731036212e-06,
+      -1.3625707774364746e-07
+    ],
+    "mycar": [
+      1.0755652292873012,
+      0.8388154699418722,
+      0.03249991244414988,
+      -2.1506244832576575,
+      0.03249991202049361
+    ]
+  },
+  "complete": true
+}

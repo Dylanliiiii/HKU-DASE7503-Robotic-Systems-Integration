@@ -1,0 +1,1106 @@
+{
+  "kind": "offline_recorded_failed_pickup_replay",
+  "source": {
+    "run": "run_20261124T223328_070696Z",
+    "bag_file": "telemetry_0.mcap",
+    "sha256": "3e9da549f6ace7451daf9855dbfc690451c99b2e436547da79f3257c58ba59a0",
+    "dock_begin_utc": "2026-11-24T22:34:03.827910+00:00",
+    "old_pickup_target_map": [
+      1.578,
+      0.465,
+      0.0
+    ],
+    "old_pickup_target_odom": [
+      1.633248146401902,
+      -0.7646711889318377,
+      -0.7550709988796969
+    ],
+    "recorded_alignment": "nominal_map: two_leg_fit_unavailable",
+    "recorded_action": "UP followed odometry-only arrival"
+  },
+  "method": {
+    "scans": "Raw /scan in laser frame; header is host grab-start time. Odometry is interpolated across scan begin/end; array indices use reverse acquisition time because MS200 clockwise=false remaps angles to 360-angle.",
+    "static_laser_xy_m": [
+      0.1209,
+      0.0
+    ],
+    "scan_duration_s_approx": 0.09,
+    "first_acquisition_min_corners": 3,
+    "tracking_min_corners": 2,
+    "lift_center_xy_m": [
+      0.01,
+      0.0
+    ],
+    "lift_center_source": "CAD reference only; not measured on assembled vehicle",
+    "linear_cap_m_s": 0.3,
+    "angular_cap_rad_s": 1.2,
+    "scan_time_order": "reverse",
+    "driver_sources": [
+      "navigation/field_mapping/ms200-jazzy.patch",
+      "tools/full_mission/runtime.py",
+      "https://github.com/enricopisanu/oradar_lidar/blob/283534db7e1308ae79c3e30dbc66d1f897f68c98/src/oradar_scan_node.cpp",
+      "https://github.com/enricopisanu/oradar_lidar/blob/283534db7e1308ae79c3e30dbc66d1f897f68c98/sdk/src/ord_lidar_driver.cpp"
+    ]
+  },
+  "summary": {
+    "replayed_frames": 40,
+    "frames_with_leg_fit": 28,
+    "pickup_completions": 0,
+    "initial_observed_legs": 4,
+    "initial_rack_pose_mapped_via_original_anchor": [
+      1.513125356486241,
+      0.3858873604561112,
+      -0.01357893385780018
+    ],
+    "initial_lateral_correction_m": -0.07878552939437343,
+    "initial_forward_correction_m": 0.3250553965009354
+  },
+  "limits": [
+    "Recorded scans follow the old failed trajectory. New outputs were never executed; replay does not establish the outcome of a new physical run.",
+    "Later scans are partially occluded. An unresolved frame requests zero velocity and never authorizes UP.",
+    "Absolute map interpretation uses the original odom/map anchor; pickup control instead uses the observed local rack frame.",
+    "Platform offset and laser extrinsics still need physical measurement. Encoder interpolation removes first-order scan motion but does not measure instantaneous slip.",
+    "Driver stamps host blocking-grab start and divides its elapsed wait by point count; it does not expose individual hardware acquisition timestamps. Motion compensation therefore approximates within-scan timing."
+  ],
+  "regression_fixture": "ros_ws/src/decision/test/data/a_pickup_20261124.json",
+  "samples": [
+    {
+      "scan_offset_s": 0.013392069,
+      "scan_stamp_ns": 1795559643841301957,
+      "command": {
+        "vx": -0.016370754648897767,
+        "vy": -0.19628231238301527,
+        "wz": -0.2496346067718993,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3250553965009354,
+        "lateral_error": -0.07878552939437343,
+        "yaw_error": -0.0832115355906331
+      },
+      "fit": {
+        "pose": [
+          0.32734777528634557,
+          -0.1063612353323844,
+          -0.08321153559063312
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.013225584624659047
+      },
+      "rack_odom": [
+        1.5317858603087218,
+        -0.777821611259057,
+        -0.768649932737497
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.113958051,
+      "scan_stamp_ns": 1795559643941867939,
+      "command": {
+        "vx": -0.015332073555805178,
+        "vy": -0.1995418829747587,
+        "wz": -0.23005707554545884,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3232294315831161,
+        "lateral_error": -0.08005201862852221,
+        "yaw_error": -0.07668569184848628
+      },
+      "fit": {
+        "pose": [
+          0.3261172718487647,
+          -0.10534564424610533,
+          -0.07668569184848624
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.012868650554481019
+      },
+      "rack_odom": [
+        1.529846444505147,
+        -0.7773331906273379,
+        -0.7679772607200435
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.213787773,
+      "scan_stamp_ns": 1795559644041697661,
+      "command": {
+        "vx": -0.014494083759741724,
+        "vy": -0.19025374708616238,
+        "wz": -0.22810810505747403,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3239717411012854,
+        "lateral_error": -0.07632201962145378,
+        "yaw_error": -0.07603603501915801
+      },
+      "fit": {
+        "pose": [
+          0.32720914739920515,
+          -0.10147092387283556,
+          -0.07603603501915798
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.014036407811568076
+      },
+      "rack_odom": [
+        1.531674183839703,
+        -0.7756918481300517,
+        -0.7721539909129449
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.313980143,
+      "scan_stamp_ns": 1795559644141890031,
+      "command": {
+        "vx": -0.014320622613392465,
+        "vy": -0.1950573938079608,
+        "wz": -0.21985799007774254,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.32312764390062587,
+        "lateral_error": -0.0782329517389588,
+        "yaw_error": -0.07328599669258085
+      },
+      "fit": {
+        "pose": [
+          0.32650520798415167,
+          -0.10241470122886778,
+          -0.07328599669258085
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.01328439072316742
+      },
+      "rack_odom": [
+        1.529634809513008,
+        -0.7764602394114317,
+        -0.7717363717753882
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.412191699,
+      "scan_stamp_ns": 1795559644240101587,
+      "command": {
+        "vx": -0.014333449290608891,
+        "vy": -0.19375140654303677,
+        "wz": -0.2215321206592583,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3246644326195166,
+        "lateral_error": -0.07771234682439754,
+        "yaw_error": -0.07384404021975277
+      },
+      "fit": {
+        "pose": [
+          0.32801901454089066,
+          -0.10219108282585807,
+          -0.07384404021975272
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.011700720835074062
+      },
+      "rack_odom": [
+        1.5307936142841596,
+        -0.7773425361649562,
+        -0.7726699060608915
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.509947624,
+      "scan_stamp_ns": 1795559644337857512,
+      "command": {
+        "vx": -0.014611479124454669,
+        "vy": -0.19257570819379954,
+        "wz": -0.22718654892534051,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3232891001353547,
+        "lateral_error": -0.07725169120069572,
+        "yaw_error": -0.07572884964178017
+      },
+      "fit": {
+        "pose": [
+          0.326489282181382,
+          -0.10224576608881217,
+          -0.07572884964178016
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.01287258438753629
+      },
+      "rack_odom": [
+        1.5295872753667572,
+        -0.7764002953425888,
+        -0.7745547154829189
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.61283718,
+      "scan_stamp_ns": 1795559644440747068,
+      "command": {
+        "vx": -0.014228073713846663,
+        "vy": -0.19513034738270776,
+        "wz": -0.21836078109505497,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3230854224788977,
+        "lateral_error": -0.07825935399815448,
+        "yaw_error": -0.07278692703168499
+      },
+      "fit": {
+        "pose": [
+          0.3265122497200579,
+          -0.10227500153459251,
+          -0.07278692703168503
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.011372286260568121
+      },
+      "rack_odom": [
+        1.5295860515457018,
+        -0.7764374534020757,
+        -0.7716127928728237
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.712546976,
+      "scan_stamp_ns": 1795559644540456864,
+      "command": {
+        "vx": -0.013522355997486664,
+        "vy": -0.20128111101754173,
+        "wz": -0.2012419419268754,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3248038309298365,
+        "lateral_error": -0.08069393014513915,
+        "yaw_error": -0.06708064730895846
+      },
+      "fit": {
+        "pose": [
+          0.32864189359958457,
+          -0.10295446245230225,
+          -0.06708064730895844
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.013233043287079459
+      },
+      "rack_odom": [
+        1.5307793924989705,
+        -0.7783276881921355,
+        -0.7659065131500972
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.811076717,
+      "scan_stamp_ns": 1795559644638986605,
+      "command": {
+        "vx": -0.014557748284563875,
+        "vy": -0.1908718748918514,
+        "wz": -0.22836709564323687,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3233766530779104,
+        "lateral_error": -0.07657049108877105,
+        "yaw_error": -0.07612236521441229
+      },
+      "fit": {
+        "pose": [
+          0.326588125497988,
+          -0.10170166766929419,
+          -0.07612236521441228
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.01266255467410281
+      },
+      "rack_odom": [
+        1.5300129785866852,
+        -0.7760473224542497,
+        -0.774948231055551
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 0.909809995,
+      "scan_stamp_ns": 1795559644737719883,
+      "command": {
+        "vx": -0.013854202693349794,
+        "vy": -0.19721023913075986,
+        "wz": -0.21040711094159337,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3235700905812787,
+        "lateral_error": -0.07907851020375121,
+        "yaw_error": -0.07013570364719779
+      },
+      "fit": {
+        "pose": [
+          0.32720832729235566,
+          -0.10226009317903971,
+          -0.0701357036471978
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.01315775203859927
+      },
+      "rack_odom": [
+        1.530003437630367,
+        -0.7769230037093617,
+        -0.7692015919958207
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.010890402,
+      "scan_stamp_ns": 1795559644838800290,
+      "command": {
+        "vx": -0.013605115759178579,
+        "vy": -0.19595490193743795,
+        "wz": -0.20795577161254997,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3245781904209153,
+        "lateral_error": -0.07857065382762862,
+        "yaw_error": -0.06931859053751666
+      },
+      "fit": {
+        "pose": [
+          0.32833263062936713,
+          -0.10155588024449798,
+          -0.06931859053751663
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.011523696834731596
+      },
+      "rack_odom": [
+        1.5297629294622133,
+        -0.7780512379062176,
+        -0.7718794405236928
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.107970346,
+      "scan_stamp_ns": 1795559644935880234,
+      "command": {
+        "vx": -0.012119038567393766,
+        "vy": -0.1996446763740958,
+        "wz": -0.1818859279781252,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3224253577970086,
+        "lateral_error": -0.0800048677522216,
+        "yaw_error": -0.060628642659375065
+      },
+      "fit": {
+        "pose": [
+          0.32696695956349436,
+          -0.10000002362161682,
+          -0.06062864265937501
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.010749195161177266
+      },
+      "rack_odom": [
+        1.5276065508757763,
+        -0.7769850834549289,
+        -0.7675345393472488
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.207220828,
+      "scan_stamp_ns": 1795559645035130716,
+      "command": {
+        "vx": -0.013123998794424184,
+        "vy": -0.19485195500534033,
+        "wz": -0.20175635718583784,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3240900428441644,
+        "lateral_error": -0.07811737191048784,
+        "yaw_error": -0.06725211906194595
+      },
+      "fit": {
+        "pose": [
+          0.32808520888104403,
+          -0.10039211241576082,
+          -0.06725211906194592
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.013272668939228393
+      },
+      "rack_odom": [
+        1.5264580941316956,
+        -0.7792254983765221,
+        -0.77833139608272
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.310879365,
+      "scan_stamp_ns": 1795559645138789253,
+      "command": {
+        "vx": -0.010793559688067979,
+        "vy": -0.19352837473754825,
+        "wz": -0.16714431409866148,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.32173630019245714,
+        "lateral_error": -0.07753165315848415,
+        "yaw_error": -0.055714771366220495
+      },
+      "fit": {
+        "pose": [
+          0.3269041322366241,
+          -0.09588440140860899,
+          -0.055714771366220495
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.012352447276897827
+      },
+      "rack_odom": [
+        1.5267208586409047,
+        -0.7765578632456828,
+        -0.7716154159422207
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.406057605,
+      "scan_stamp_ns": 1795559645233967493,
+      "command": {
+        "vx": -0.008598142688420818,
+        "vy": -0.1980717634394558,
+        "wz": -0.13014598297380797,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.32169962651482353,
+        "lateral_error": -0.07930331799334117,
+        "yaw_error": -0.04338199432460266
+      },
+      "fit": {
+        "pose": [
+          0.32794828946595855,
+          -0.0936139835237147,
+          -0.04338199432460268
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.013294434225340152
+      },
+      "rack_odom": [
+        1.5264878145681067,
+        -0.7780466752754822,
+        -0.767835795620337
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.507847291,
+      "scan_stamp_ns": 1795559645335757179,
+      "command": {
+        "vx": -0.008353043773550426,
+        "vy": -0.19253206344166252,
+        "wz": -0.1300740555582134,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.32104898408553756,
+        "lateral_error": -0.07708527101166573,
+        "yaw_error": -0.04335801851940446
+      },
+      "fit": {
+        "pose": [
+          0.32739664288732884,
+          -0.09136195650879715,
+          -0.0433580185194045
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.014690420420596723
+      },
+      "rack_odom": [
+        1.5259114059030208,
+        -0.7778110349327634,
+        -0.7737504442953855
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.606288439,
+      "scan_stamp_ns": 1795559645434198327,
+      "command": {
+        "vx": -0.0062275499875961956,
+        "vy": -0.1827056681500874,
+        "wz": -0.10221587561972856,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.3172496016688805,
+        "lateral_error": -0.07312470833092505,
+        "yaw_error": -0.03407195853990952
+      },
+      "fit": {
+        "pose": [
+          0.3245686482866164,
+          -0.08423014490265675,
+          -0.03407195853990947
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.01358005107385455
+      },
+      "rack_odom": [
+        1.5262993553679294,
+        -0.7763240076871296,
+        -0.7813061785173182
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.704532476,
+      "scan_stamp_ns": 1795559645532442364,
+      "command": {
+        "vx": 0.0015416514166566577,
+        "vy": -0.19046641550889595,
+        "wz": 0.02428172568637632,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.30911893740837504,
+        "lateral_error": -0.07618906181430285,
+        "yaw_error": 0.00809390856212544
+      },
+      "fit": {
+        "pose": [
+          0.3197251450749758,
+          -0.07360367490539965,
+          0.008093908562125477
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.015728122882368252
+      },
+      "rack_odom": [
+        1.5282900017785783,
+        -0.772233308038238,
+        -0.7577003961211124
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.802869698,
+      "scan_stamp_ns": 1795559645630779586,
+      "command": {
+        "vx": 0.004937669025301757,
+        "vy": -0.1742580613638647,
+        "wz": 0.08498341163696543,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.30024180148700513,
+        "lateral_error": -0.06973120108037247,
+        "yaw_error": 0.028327803878988478
+      },
+      "fit": {
+        "pose": [
+          0.3120923984092631,
+          -0.06091593099647552,
+          0.028327803878988488
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.0128966791164186
+      },
+      "rack_odom": [
+        1.5315756167066192,
+        -0.7715594026884706,
+        -0.7651631285923269
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 1.908757587,
+      "scan_stamp_ns": 1795559645736667475,
+      "command": {
+        "vx": 0.008345343342473137,
+        "vy": -0.17935455352131688,
+        "wz": 0.1394889901868671,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.28488667302819126,
+        "lateral_error": -0.07181944096060307,
+        "yaw_error": 0.04649633006228904
+      },
+      "fit": {
+        "pose": [
+          0.2979061087550374,
+          -0.058035613169508,
+          0.04649633006228905
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.015324959620652848
+      },
+      "rack_odom": [
+        1.5278992645131864,
+        -0.7717209473242926,
+        -0.7625634538939282
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.00449442,
+      "scan_stamp_ns": 1795559645832404308,
+      "command": {
+        "vx": 0.006884782202772981,
+        "vy": -0.1584980445008001,
+        "wz": 0.13023107604671624,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.26793997153776994,
+        "lateral_error": -0.0634590013618963,
+        "yaw_error": 0.04341035868223875
+      },
+      "fit": {
+        "pose": [
+          0.2804320422680994,
+          -0.05133753306897809,
+          0.043410358682238706
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.01586852020126228
+      },
+      "rack_odom": [
+        1.5285925889554874,
+        -0.7691635592824577,
+        -0.7793817219020214
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.103012216,
+      "scan_stamp_ns": 1795559645930922104,
+      "command": {
+        "vx": 0.007263637998785894,
+        "vy": -0.1505783076471132,
+        "wz": 0.1446027379954734,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.250040756345802,
+        "lateral_error": -0.060301359415318084,
+        "yaw_error": 0.0482009126651578
+      },
+      "fit": {
+        "pose": [
+          0.2626441900438861,
+          -0.04770197421934584,
+          0.0482009126651578
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.017601704989249414
+      },
+      "rack_odom": [
+        1.5283780137692424,
+        -0.768438776182312,
+        -0.7845946107037447
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.208223753,
+      "scan_stamp_ns": 1795559646036133641,
+      "command": {
+        "vx": 0.007920491489477119,
+        "vy": -0.14757452744838043,
+        "wz": 0.16085904893139213,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.2273236531904544,
+        "lateral_error": -0.059114770184173326,
+        "yaw_error": 0.05361968297713071
+      },
+      "fit": {
+        "pose": [
+          0.24015077041136992,
+          -0.04631068870591501,
+          0.05361968297713067
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.018118646274661563
+      },
+      "rack_odom": [
+        1.5263740219341326,
+        -0.7672085472014282,
+        -0.7873524501354334
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.307357772,
+      "scan_stamp_ns": 1795559646135267660,
+      "command": {
+        "vx": 0.007329995734244013,
+        "vy": -0.1353539745621427,
+        "wz": 0.16230427256979407,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.20554143978253148,
+        "lateral_error": -0.05422092181766476,
+        "yaw_error": 0.05410142418993136
+      },
+      "fit": {
+        "pose": [
+          0.21815807398101714,
+          -0.042486178731170846,
+          0.054101424189931364
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.019036932671730906
+      },
+      "rack_odom": [
+        1.5280226590395412,
+        -0.7648995933504796,
+        -0.7931464686198627
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.403713475,
+      "scan_stamp_ns": 1795559646231623363,
+      "command": {
+        "vx": 0.006076171971049028,
+        "vy": -0.12434644033440873,
+        "wz": 0.14647808238947768,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.17419531835416546,
+        "lateral_error": -0.04979792299228623,
+        "yaw_error": 0.04882602746315923
+      },
+      "fit": {
+        "pose": [
+          0.18640627169209917,
+          -0.04074862343428712,
+          0.048826027463159186
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.017753186264526103
+      },
+      "rack_odom": [
+        1.5268609399623798,
+        -0.7604439327223291,
+        -0.8002369870581736
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.505097883,
+      "scan_stamp_ns": 1795559646333007771,
+      "command": {
+        "vx": 0.007833917448807579,
+        "vy": -0.13411881583170346,
+        "wz": 0.17503196198733983,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.1443787242523928,
+        "lateral_error": -0.05373896466839401,
+        "yaw_error": 0.05834398732911328
+      },
+      "fit": {
+        "pose": [
+          0.15724961155987174,
+          -0.044645565173896784,
+          0.058343987329113306
+        ],
+        "observed_legs": 4,
+        "mean_residual": 0.019762577448360463
+      },
+      "rack_odom": [
+        1.5240062928208316,
+        -0.7599810122806413,
+        -0.7883551253525116
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.600378105,
+      "scan_stamp_ns": 1795559646428287993,
+      "command": {
+        "vx": 0.0022157513528216367,
+        "vy": -0.09833903862451021,
+        "wz": 0.06758383650188093,
+        "done": false,
+        "phase": "align",
+        "along_error": 0.10971789818186278,
+        "lateral_error": -0.03934559913718522,
+        "yaw_error": 0.022527945500626978
+      },
+      "fit": {
+        "pose": [
+          0.1205738210925681,
+          -0.036638845283173335,
+          0.022527945500626968
+        ],
+        "observed_legs": 3,
+        "mean_residual": 0.01589083620771391
+      },
+      "rack_odom": [
+        1.5303002624521787,
+        -0.7473422110226839,
+        -0.8113474065049077
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 2.698017827,
+      "scan_stamp_ns": 1795559646525927715,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 2.799074642,
+      "scan_stamp_ns": 1795559646626984530,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 2.899821308,
+      "scan_stamp_ns": 1795559646727731196,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 2.999960586,
+      "scan_stamp_ns": 1795559646827870474,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.097712512,
+      "scan_stamp_ns": 1795559646925622400,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.19697929,
+      "scan_stamp_ns": 1795559647024889178,
+      "command": {
+        "vx": -0.007522375820182721,
+        "vy": -0.14120496131282992,
+        "wz": -0.15966730302705956,
+        "done": false,
+        "phase": "align",
+        "along_error": -0.07123763324044256,
+        "lateral_error": -0.056562075262264366,
+        "yaw_error": -0.053222434342353186
+      },
+      "fit": {
+        "pose": [
+          -0.06415987233729345,
+          -0.053224307083579885,
+          -0.053222434342353235
+        ],
+        "observed_legs": 2,
+        "mean_residual": 0.018220662619972128
+      },
+      "rack_odom": [
+        1.5405090660394696,
+        -0.7482117235117866,
+        -0.7947885305466192
+      ],
+      "reason": "leg_observation"
+    },
+    {
+      "scan_offset_s": 3.296215289,
+      "scan_stamp_ns": 1795559647124125177,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.39575666,
+      "scan_stamp_ns": 1795559647223666548,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.498958271,
+      "scan_stamp_ns": 1795559647326868159,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.594104456,
+      "scan_stamp_ns": 1795559647422014344,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.696913289,
+      "scan_stamp_ns": 1795559647524823177,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.793296048,
+      "scan_stamp_ns": 1795559647621205936,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    },
+    {
+      "scan_offset_s": 3.894292474,
+      "scan_stamp_ns": 1795559647722202362,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "done": false,
+        "phase": "waiting_for_legs",
+        "along_error": 0.0,
+        "lateral_error": 0.0,
+        "yaw_error": 0.0
+      },
+      "fit": null,
+      "rack_odom": null,
+      "reason": "rack_legs_unresolved"
+    }
+  ],
+  "driver_stamp_audit": {
+    "frames": 2863,
+    "scan_time_s": {
+      "min": 0.07318520545959473,
+      "median": 0.0982208177447319,
+      "p95": 0.10171113163232803,
+      "max": 0.11322498321533203
+    },
+    "receive_minus_header_s": {
+      "min": 0.074601315,
+      "median": 0.098930426,
+      "p95": 0.104072833,
+      "max": 0.120225111
+    },
+    "receive_minus_header_and_duration_s": {
+      "min": 0.0001441870593528738,
+      "median": 0.0004017759135360732,
+      "p95": 0.00330661286271286,
+      "max": 0.018143182822757717
+    },
+    "conclusion": "Source plus measured one-revolution offset supports acquisition-start stamp, not end stamp. Positive time_increment does not describe increasing-array-index acquisition order when clockwise=false."
+  }
+}

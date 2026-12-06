@@ -1,0 +1,17 @@
+{
+  "release": "/home/ray/dase7503_full_mission/releases/b818047c7b667999/source",
+  "sha256": {
+    "ros_ws/src/decision/decision/mission.py": "7bf63db9db5f6b3edaa86c4513507becd12fa40b92d5388ce4217e0e582edf24",
+    "ros_ws/src/decision/decision/docking.py": "88b923bfb97a94ee40104f948182d0cd3e332f39672bfa8a80939fa7d8ca8c91",
+    "ros_ws/src/decision/decision/cargo_scene.py": "51db5e60a8a078d8303373b6c2b09bc18337ad5c7a97295f023bb88362323155",
+    "tools/full_mission/plan.json": "1ed1e0348bc4e7136fc47c999c57961912fe9074260939a2fc2e4e65a3b9e396"
+  },
+  "interfaces": "lo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             DOWN           \nusb0             UP             10.12.194.1/28 fe80::75:3ff:fe00:1/64 \nwlan0            UP             10.42.0.1/24 fe80::9afe:54ff:fe11:285f/64 \nwlxe89c255da5f5  DOWN           \n",
+  "services": "Id=dase7503-full-stack.service\nActiveState=inactive\nSubState=dead\n\nId=dase7503-full-run.service\nActiveState=inactive\nSubState=dead\n",
+  "connection_for_this_deploy": "explicit USB --host 10.12.194.1",
+  "default_connection": "AP 10.42.0.1 unchanged",
+  "network_modified": false,
+  "esp_flashed": false,
+  "robot_started": false,
+  "validation": "Targeted TF queue/leg fitting/cargo geometry tests; recorded scan replay; observed-width static geometry sensitivity. No new physical run."
+}

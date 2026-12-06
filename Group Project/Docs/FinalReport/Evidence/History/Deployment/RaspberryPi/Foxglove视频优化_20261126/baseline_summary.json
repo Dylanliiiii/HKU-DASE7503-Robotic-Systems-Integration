@@ -1,0 +1,18 @@
+{
+  "note": "Initial 16-second direct USB WebSocket probe, before runtime changes; scalar tool output retained here, no per-frame data.",
+  "settings": {
+    "fps": 10,
+    "jpeg_quality": 95,
+    "message_backlog_size": 1024
+  },
+  "count": 159,
+  "fps": 10.019119026368205,
+  "bytes_mean": 166723.98113207548,
+  "bytes_min": 166336,
+  "bytes_max": 167199,
+  "mbps": 13.44799789521239,
+  "source_to_bridge_ms_p50": 25.779052734375,
+  "source_to_bridge_ms_p95": 26.820556640625,
+  "gap_ms_p95": 101.38162499999999,
+  "gap_ms_max": 105.59504200000083
+}

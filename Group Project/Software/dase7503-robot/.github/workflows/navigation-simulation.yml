@@ -1,0 +1,39 @@
+name: Navigation simulation checks
+on:
+  push:
+    paths:
+      - 'simulation/navigation/**'
+      - 'simulation/foxglove/**'
+      - 'simulation/car_lift_description/**'
+      - '.github/workflows/navigation-simulation.yml'
+  pull_request:
+    paths:
+      - 'simulation/navigation/**'
+      - 'simulation/foxglove/**'
+      - 'simulation/car_lift_description/**'
+      - '.github/workflows/navigation-simulation.yml'
+permissions:
+  contents: read
+jobs:
+  portable-baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check relocatable models and preserve historical source
+        working-directory: simulation/navigation
+        run: python3 -B -m unittest -v test_portability
+      - name: Check mission, routing, stopping and audit logic without ROS
+        working-directory: simulation/navigation/gamefield/mecanum/navigation
+        run: python3 -B -m unittest discover -v -p 'test_*.py'
+      - name: Check Foxglove scene and lift linkage without ROS
+        working-directory: simulation/foxglove
+        run: python3 -B -m unittest discover -v -p 'test_*.py'
+      - name: Check that the standalone URDF resolves its meshes
+        run: python3 -B simulation/car_lift_description/prepare_gazebo_urdf.py "${RUNNER_TEMP}/car_lift.urdf"
+      - name: Check shell syntax
+        run: |
+          bash -n simulation/navigation/run_simulation.sh
+          for script in simulation/navigation/gamefield/mecanum/navigation/*.sh simulation/foxglove/*.sh; do
+            bash -n "$script"
+          done

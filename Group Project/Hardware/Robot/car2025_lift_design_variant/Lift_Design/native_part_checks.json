@@ -1,0 +1,172 @@
+[
+  {
+    "part": "H_M2x8_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M2_Washer_OD5.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M2_Hex_Nut.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3_Washer_OD6.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3x16_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3_Nyloc_Nut.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L15_Rack_Forward_Stop.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3x3_Grub_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L07_Bottom_Slide_Rail.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L05_Rack_HoldDown_Guide.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L02_Deck_200x110x4.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L06_Fixed_Pivot_Bracket.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L10_MG996R_Mount.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3x20_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3_Washer_OD7.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_Slide_Bush_OD5_ID3p2_L5.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L12_Upper_Slider_Spacer_L6.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3x25_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L03_Pinion_m1p25_z24.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L14_Driven_Link_82_D4.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L01_Link_82.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L04_Captured_Rack_140.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L09_Lift_Platform.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M4_Hex_Nut.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M4x65_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M4_Washer_OD9.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M2x12_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_Shaft_Collar_ID4_OD9_L5.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_Inner_Slide_Bush_OD5_ID4p1_L4p5.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M3x8_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L17_Shaft_Spacer_L14p5.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "L16_Shaft_Spacer_L12p75.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_Direct_Steel_Shaft_D4_L100.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  },
+  {
+    "part": "H_M2x10_Socket_Screw.SLDPRT",
+    "solid_bodies": 1,
+    "feature_errors": []
+  }
+]

@@ -1,0 +1,371 @@
+{
+  "01_Folded": {
+    "links": {
+      "R1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "R2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "L2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      }
+    },
+    "front_shaft_and_screws_overlap_mm3": {
+      "drive_shaft / rail_left": 0,
+      "drive_shaft / rail_right": 0,
+      "drive_shaft / L1b": 0,
+      "drive_shaft / R1b": 0,
+      "R_end_M2 / drive_shaft": 0,
+      "R_end_M2 / L1b": 0,
+      "R_end_M2 / R1b": 0,
+      "L_end_M2 / drive_shaft": 0,
+      "L_end_M2 / L1b": 0,
+      "L_end_M2 / R1b": 0
+    },
+    "fastener_relative_error": 1.7061352330927093e-13,
+    "geometry": {
+      "platform_origin_y_mm": 106.00000000000031,
+      "rack_x_mm": 50.21845174272563,
+      "q_mm": 17.00000000000012,
+      "errors": [
+        7.105427357601002e-14,
+        0.0,
+        2.1316282072803006e-14,
+        7.105427357601002e-15,
+        2.220446049250313e-15
+      ]
+    },
+    "rack_pinion_overlap_mm3": 0,
+    "rack_pinion": [
+      50.21845174272563,
+      7.499999999693844
+    ],
+    "features": []
+  },
+  "02_Shelf_Contact": {
+    "links": {
+      "R1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "R2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "L2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      }
+    },
+    "front_shaft_and_screws_overlap_mm3": {
+      "drive_shaft / rail_left": 0,
+      "drive_shaft / rail_right": 0,
+      "drive_shaft / L1b": 0,
+      "drive_shaft / R1b": 0,
+      "R_end_M2 / drive_shaft": 0,
+      "R_end_M2 / L1b": 0,
+      "R_end_M2 / R1b": 0,
+      "L_end_M2 / drive_shaft": 0,
+      "L_end_M2 / L1b": 0,
+      "L_end_M2 / R1b": 0
+    },
+    "fastener_relative_error": 1.705857677336553e-13,
+    "geometry": {
+      "platform_origin_y_mm": 162.2500000000002,
+      "rack_x_mm": 38.4670312997431,
+      "q_mm": 45.12500000000009,
+      "errors": [
+        0.0,
+        3.469446951953614e-15,
+        5.684341886080802e-14,
+        2.1316282072803006e-14,
+        2.220446049250313e-16
+      ]
+    },
+    "rack_pinion_overlap_mm3": 0,
+    "rack_pinion": [
+      38.4670312997431,
+      -37.38711964461105
+    ],
+    "features": []
+  },
+  "03_Lift_15mm": {
+    "links": {
+      "R1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "R2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "L2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      }
+    },
+    "front_shaft_and_screws_overlap_mm3": {
+      "drive_shaft / rail_left": 0,
+      "drive_shaft / rail_right": 0,
+      "drive_shaft / L1b": 0,
+      "drive_shaft / R1b": 0,
+      "R_end_M2 / drive_shaft": 0,
+      "R_end_M2 / L1b": 0,
+      "R_end_M2 / R1b": 0,
+      "L_end_M2 / drive_shaft": 0,
+      "L_end_M2 / L1b": 0,
+      "L_end_M2 / R1b": 0
+    },
+    "fastener_relative_error": 1.705857677336553e-13,
+    "geometry": {
+      "platform_origin_y_mm": 177.25000000000009,
+      "rack_x_mm": 32.88568497678945,
+      "q_mm": 52.62500000000002,
+      "errors": [
+        2.842170943040401e-14,
+        4.85722573273506e-14,
+        2.1316282072803006e-14,
+        7.105427357601002e-15,
+        1.1102230246251565e-16
+      ]
+    },
+    "rack_pinion_overlap_mm3": 0,
+    "rack_pinion": [
+      32.88568497678945,
+      -58.70629219835516
+    ],
+    "features": []
+  },
+  "04_Maximum_Travel": {
+    "links": {
+      "R1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "R2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "L2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      }
+    },
+    "front_shaft_and_screws_overlap_mm3": {
+      "drive_shaft / rail_left": 0,
+      "drive_shaft / rail_right": 0,
+      "drive_shaft / L1b": 0,
+      "drive_shaft / R1b": 0,
+      "R_end_M2 / drive_shaft": 0,
+      "R_end_M2 / L1b": 0,
+      "R_end_M2 / R1b": 0,
+      "L_end_M2 / drive_shaft": 0,
+      "L_end_M2 / L1b": 0,
+      "L_end_M2 / R1b": 0
+    },
+    "fastener_relative_error": 1.7053025658242404e-13,
+    "geometry": {
+      "platform_origin_y_mm": 206.0000000000001,
+      "rack_x_mm": 17.275786614291267,
+      "q_mm": 67.00000000000006,
+      "errors": [
+        0.0,
+        5.204170427930421e-14,
+        8.171241461241152e-14,
+        1.4210854715202004e-14,
+        5.551115123125783e-16
+      ]
+    },
+    "rack_pinion_overlap_mm3": 0,
+    "rack_pinion": [
+      17.275786614291267,
+      -118.33171185160057
+    ],
+    "features": []
+  },
+  "05_Drag_Lift": {
+    "links": {
+      "R1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "R2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "R2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L1b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L14_Driven_Link_82_D4.SLDPRT",
+        "mm": 4.0
+      },
+      "L2a": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      },
+      "L2b": {
+        "path": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\Lift_Design\\Parts\\L01_Scissor_Link_82_4mm.SLDPRT",
+        "mm": 4.0
+      }
+    },
+    "front_shaft_and_screws_overlap_mm3": {
+      "drive_shaft / rail_left": 0,
+      "drive_shaft / rail_right": 0,
+      "drive_shaft / L1b": 0,
+      "drive_shaft / R1b": 0,
+      "R_end_M2 / drive_shaft": 0,
+      "R_end_M2 / L1b": 0,
+      "R_end_M2 / R1b": 0,
+      "L_end_M2 / drive_shaft": 0,
+      "L_end_M2 / L1b": 0,
+      "L_end_M2 / R1b": 0
+    },
+    "fastener_relative_error": 0.0002091487462565489,
+    "geometry": {
+      "platform_origin_y_mm": 162.15504073849704,
+      "rack_x_mm": 38.49830039760102,
+      "q_mm": 45.077520369248546,
+      "errors": [
+        5.684341886080802e-14,
+        2.6700421599259924e-14,
+        3.552713678800501e-14,
+        2.842170943040401e-14,
+        5.551115123125783e-16
+      ]
+    },
+    "rack_pinion_overlap_mm3": 0,
+    "rack_pinion": [
+      38.49830039760102,
+      -37.2676804698023
+    ],
+    "features": []
+  },
+  "drag_checks": [
+    {
+      "before": [
+        38.4983,
+        38.4983,
+        162.15504
+      ],
+      "after": [
+        36.41018,
+        36.41018,
+        168.20162
+      ],
+      "platform_shift_mm": 6.046579999999977,
+      "fastener_relative_error": 0.0002091487462565489,
+      "rack_pinion_overlap_mm3": 0
+    },
+    {
+      "before": [
+        36.41018,
+        36.41018,
+        168.20162
+      ],
+      "after": [
+        38.52843,
+        38.52843,
+        162.06341
+      ],
+      "platform_shift_mm": 6.138209999999987,
+      "fastener_relative_error": 0.00020914874625643787,
+      "rack_pinion_overlap_mm3": 0
+    }
+  ],
+  "saved_opening_configuration": "05_Drag_Lift",
+  "saved_pose_overlap_mm3": 0
+}

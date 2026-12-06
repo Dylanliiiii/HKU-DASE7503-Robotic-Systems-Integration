@@ -1,0 +1,463 @@
+<?xml version='1.0' encoding='utf8'?>
+<robot xmlns:gz="http://gazebosim.org/schema" name="mycar">
+  <gazebo>
+    <plugin filename="gz-sim-mecanum-drive-system" name="gz::sim::systems::MecanumDrive">
+      <topic>cmd_vel</topic>
+      <front_left_joint>front_left_wheel_joint</front_left_joint>
+      <front_right_joint>front_right_wheel_joint</front_right_joint>
+      <back_left_joint>rear_left_wheel_joint</back_left_joint>
+      <back_right_joint>rear_right_wheel_joint</back_right_joint>
+      <wheel_separation>0.159000</wheel_separation>
+      <wheelbase>0.164000</wheelbase>
+      <wheel_radius>.0325</wheel_radius>
+      <min_acceleration>-5</min_acceleration>
+      <max_acceleration>5</max_acceleration>
+      <odom_topic>odom</odom_topic>
+      <tf_topic>tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+      <odom_publish_frequency>30</odom_publish_frequency>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>
+      <joint_name>front_left_wheel_joint</joint_name>
+      <joint_name>front_right_wheel_joint</joint_name>
+      <joint_name>rear_left_wheel_joint</joint_name>
+      <joint_name>rear_right_wheel_joint</joint_name>
+      <joint_name>lift_joint</joint_name>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>lift_joint</joint_name>
+      <topic>/lift_height</topic>
+      <p_gain>800</p_gain>
+      <d_gain>10</d_gain>
+      <cmd_max>20</cmd_max>
+      <cmd_min>-20</cmd_min>
+      <i_gain>50</i_gain>
+      <cmd_offset>.7848</cmd_offset>
+    </plugin>
+  </gazebo>
+  <gazebo reference="imu_link">
+    <sensor name="imu" type="imu">
+      <always_on>1</always_on>
+      <update_rate>15</update_rate>
+      <visualize>true</visualize>
+      <topic>imu</topic>
+      <enable_metrics>true</enable_metrics>
+      <gz_frame_id>imu_link</gz_frame_id>
+    </sensor>
+  </gazebo>
+  <gazebo reference="scan_link">
+    <sensor name="gpu_lidar" type="gpu_lidar">
+      <update_rate>10</update_rate>
+      <topic>scan</topic>
+      <gz_frame_id>scan_link</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>720</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14156</min_angle>
+            <max_angle>3.14156</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.05</min>
+          <max>10.0</max>
+          <resolution>0.01</resolution>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.01</stddev>
+        </noise>
+        <frame_id>scan_link</frame_id>
+      </lidar>
+      <always_on>1</always_on>
+      <visualize>true</visualize>
+    </sensor>
+  </gazebo>
+  <gazebo reference="base_link">
+    <sensor name="navsat" type="navsat">
+      <always_on>1</always_on>
+      <update_rate>1</update_rate>
+      <topic>navsat</topic>
+      <gz_frame_id>base_link</gz_frame_id>
+    </sensor>
+  </gazebo>
+  <material name="black">
+    <color rgba="0.0 0.0 0.0 1.0" />
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <material name="red">
+    <color rgba="0.8 0.0 0.0 1.0" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0" />
+  </material>
+  <material name="green">
+    <color rgba="0.0 0.8 0.0 1.0" />
+  </material>
+  <material name="grey">
+    <color rgba="0.5 0.5 0.5 1.0" />
+  </material>
+  <material name="orange">
+    <color rgba="1.0 0.4235294117647059 0.0392156862745098 1.0" />
+  </material>
+  <material name="brown">
+    <color rgba="0.8705882352941177 0.8117647058823529 0.7647058823529411 1.0" />
+  </material>
+  <link name="base_footprint" />
+  <joint name="base_footprint_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="base_footprint" />
+    <child link="base_link" />
+  </joint>
+  <link name="base_link">
+    <inertial>
+      <mass value="1.875" />
+      <origin rpy=" 0 0 0" xyz="0.0 0 0" />
+      <inertia ixx="0.001953125" ixy="0.0" ixz="0.0" iyy="0.006640625" iyz="0.0" izz="0.0078125" />
+    </inertial>
+    <visual name="chassis">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/chassis.stl" />
+      </geometry>
+      <material name="chassis_material">
+        <color rgba=".37 .41 .45 1" />
+      </material>
+    </visual>
+    <visual name="electronics">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/electronics.stl" />
+      </geometry>
+      <material name="electronics_material">
+        <color rgba=".11 .28 .23 1" />
+      </material>
+    </visual>
+    <visual name="hardware">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/hardware.stl" />
+      </geometry>
+      <material name="hardware_material">
+        <color rgba=".29 .30 .31 1" />
+      </material>
+    </visual>
+    <visual name="deck">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/deck.stl" />
+      </geometry>
+      <material name="deck_material">
+        <color rgba=".16 .35 .51 1" />
+      </material>
+    </visual>
+    <visual name="guides">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/guides.stl" />
+      </geometry>
+      <material name="guides_material">
+        <color rgba=".18 .47 .31 1" />
+      </material>
+    </visual>
+    <visual name="scissors">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/scissors.stl" />
+      </geometry>
+      <material name="scissors_material">
+        <color rgba=".12 .30 .50 1" />
+      </material>
+    </visual>
+    <visual name="rack">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/rack.stl" />
+      </geometry>
+      <material name="rack_material">
+        <color rgba=".59 .18 .12 1" />
+      </material>
+    </visual>
+    <collision name="lower_chassis">
+      <origin xyz="0.0199999981 -2.98023203e-10 0.0217499999" />
+      <geometry>
+        <box size="0.240000002 0.109999999 0.00400000019" />
+      </geometry>
+    </collision>
+    <collision name="battery">
+      <origin xyz="0.0252500008 8.04662718e-10 0.00324999991" />
+      <geometry>
+        <box size="0.0670000017 0.0780000016 0.0329999998" />
+      </geometry>
+    </collision>
+    <collision name="upper_chassis">
+      <origin xyz="0 0 0.0757500001" />
+      <geometry>
+        <box size="0.200000003 0.109999999 0.00400000019" />
+      </geometry>
+    </collision>
+    <collision name="servo_mount">
+      <origin xyz="-0.0702500008 0.0337000002 0.0967499994" />
+      <geometry>
+        <box size="0.0595000014 0.0370000005 0.0379999988" />
+      </geometry>
+    </collision>
+    <collision name="camera">
+      <origin xyz="0.0994999998 1.86264521e-10 0.12175" />
+      <geometry>
+        <box size="0.0109999997 0.0250000004 0.0240000002" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_left_wheel_joint" type="continuous">
+    <origin rpy="-1.57079632679 0 0" xyz="0.082 0.0795 0" />
+    <child link="front_left_wheel" />
+    <parent link="base_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="10000" velocity="19" />
+    <dynamics damping="1.0" friction="1.0" />
+  </joint>
+  <link name="front_left_wheel">
+    <inertial>
+      <mass value="0.06865625000000004" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0005287770709863286" ixy="0.0" ixz="0.0" iyy="0.0005287770709863286" iyz="0.0" izz="0.00045323852539062544" />
+    </inertial>
+    <visual name="front_left">
+      <origin rpy="1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/front_left.stl" />
+      </geometry>
+      <material name="front_left_material">
+        <color rgba=".10 .16 .13 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius=".0325" length="0.030400" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_left_wheel_joint" type="continuous">
+    <origin rpy="-1.57079632679 0 0" xyz="-0.082 0.0795 0" />
+    <child link="rear_left_wheel" />
+    <parent link="base_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="10000" velocity="19" />
+    <dynamics damping="1.0" friction="1.0" />
+  </joint>
+  <link name="rear_left_wheel">
+    <inertial>
+      <mass value="0.06865625000000004" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0005287770709863286" ixy="0.0" ixz="0.0" iyy="0.0005287770709863286" iyz="0.0" izz="0.00045323852539062544" />
+    </inertial>
+    <visual name="rear_left">
+      <origin rpy="1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/rear_left.stl" />
+      </geometry>
+      <material name="rear_left_material">
+        <color rgba=".10 .16 .13 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius=".0325" length="0.030400" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_right_wheel_joint" type="continuous">
+    <origin rpy="-1.57079632679 0 0" xyz="0.082 -0.0795 0" />
+    <child link="front_right_wheel" />
+    <parent link="base_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="10000" velocity="19" />
+    <dynamics damping="1.0" friction="1.0" />
+  </joint>
+  <link name="front_right_wheel">
+    <inertial>
+      <mass value="0.06865625000000004" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0005287770709863286" ixy="0.0" ixz="0.0" iyy="0.0005287770709863286" iyz="0.0" izz="0.00045323852539062544" />
+    </inertial>
+    <visual name="front_right">
+      <origin rpy="1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/front_right.stl" />
+      </geometry>
+      <material name="front_right_material">
+        <color rgba=".10 .16 .13 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius=".0325" length="0.030400" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_right_wheel_joint" type="continuous">
+    <origin rpy="-1.57079632679 0 0" xyz="-0.082 -0.0795 0" />
+    <child link="rear_right_wheel" />
+    <parent link="base_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="10000" velocity="19" />
+    <dynamics damping="1.0" friction="1.0" />
+  </joint>
+  <link name="rear_right_wheel">
+    <inertial>
+      <mass value="0.06865625000000004" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0005287770709863286" ixy="0.0" ixz="0.0" iyy="0.0005287770709863286" iyz="0.0" izz="0.00045323852539062544" />
+    </inertial>
+    <visual name="rear_right">
+      <origin rpy="1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/rear_right.stl" />
+      </geometry>
+      <material name="rear_right_material">
+        <color rgba=".10 .16 .13 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius=".0325" length="0.030400" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="front_left_wheel">
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.5</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 -1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+  <gazebo reference="rear_left_wheel">
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.5</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+  <gazebo reference="front_right_wheel">
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.5</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+  <gazebo reference="rear_right_wheel">
+    <collision>
+      <surface>
+        <friction>
+          <ode>
+            <mu>1.5</mu>
+            <mu2>0.0</mu2>
+            <fdir1 gz:expressed_in="base_footprint">1 -1 0</fdir1>
+          </ode>
+        </friction>
+      </surface>
+    </collision>
+  </gazebo>
+  <gazebo reference="base_link">
+    <mu1>0.000002</mu1>
+    <mu2>0.000002</mu2>
+  </gazebo>
+  <joint name="imu_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="base_link" />
+    <child link="imu_link" />
+  </joint>
+  <link name="imu_link">
+  </link>
+  <joint name="scan_joint" type="fixed">
+    <origin rpy="0 0 0" xyz=".1209 0 .03875" />
+    <child link="scan_link" />
+    <parent link="base_link" />
+    <axis rpy="0 0 0" xyz="0 1 0" />
+  </joint>
+  <link name="scan_link">
+    <inertial>
+      <mass value="1.25e-06" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="3.125e-08" ixy="0.0" ixz="0.0" iyy="3.125e-08" iyz="0.0" izz="3.125e-08" />
+    </inertial>
+    <visual name="lidar">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/lidar.stl" />
+      </geometry>
+      <material name="lidar_material">
+        <color rgba=".26 .26 .26 1" />
+      </material>
+    </visual>
+    <collision name="ms200_housing">
+      <origin xyz="0 0 .00149" />
+      <geometry>
+        <box size=".03804 .03804 .03318" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="scan_link">
+    <selfCollide>false</selfCollide>
+    <mu1 value="0.05" />
+    <mu2 value="0.05" />
+  </gazebo>
+  <link name="lift_platform">
+    <inertial>
+      <mass value="0.08" />
+      <origin xyz="0 0 -0.00950000016" />
+      <inertia ixx="8.01666707819e-05" iyy="0.00017307334168" izz="0.000248426678966" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="platform">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/platform.stl" />
+      </geometry>
+      <material name="platform_material">
+        <color rgba=".64 .45 .20 1" />
+      </material>
+    </visual>
+    <visual name="platform_hardware">
+      <geometry>
+        <mesh filename="file:///home/dase7503/DASE7503/gamefield/mecanum/final_car_mesh/platform_hardware.stl" />
+      </geometry>
+      <material name="platform_hardware_material">
+        <color rgba=".29 .30 .31 1" />
+      </material>
+    </visual>
+    <collision name="lift_top_surface">
+      <origin xyz="0 0 -0.002" />
+      <geometry>
+        <box size="0.160000004 0.108000003 0.004" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lift_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="lift_platform" />
+    <origin xyz="0.0100000016 -1.40070915e-09 0.138231055" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper=".095" effort="100" velocity=".085" />
+    <dynamics damping="2" />
+  </joint>
+  <gazebo reference="lift_platform">
+    <mu1>1.2</mu1>
+    <mu2>1.2</mu2>
+  </gazebo>
+</robot>

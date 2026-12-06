@@ -1,0 +1,146 @@
+[
+  {
+    "triangles": 592,
+    "print_bbox_mm": [
+      96.0,
+      14.0,
+      4.0
+    ],
+    "mesh_volume_mm3": 5102.5151970842735,
+    "nonmanifold_edges": 0,
+    "part": "L01_Scissor_Link_82_4mm",
+    "native_volume_mm3": 5105.116328110821
+  },
+  {
+    "triangles": 5452,
+    "print_bbox_mm": [
+      200.0,
+      110.0,
+      4.0
+    ],
+    "mesh_volume_mm3": 85515.41125797032,
+    "nonmanifold_edges": 0,
+    "part": "L02_Deck_Compact50",
+    "native_volume_mm3": 85511.80094543129
+  },
+  {
+    "triangles": 2684,
+    "print_bbox_mm": [
+      32.49151113629341,
+      32.49151113629341,
+      8.000000000000004
+    ],
+    "mesh_volume_mm3": 4914.4576625609225,
+    "nonmanifold_edges": 0,
+    "part": "L03_Pinion_m1p25_z24",
+    "native_volume_mm3": 4915.938346448307
+  },
+  {
+    "triangles": 636,
+    "print_bbox_mm": [
+      145.0,
+      18.0,
+      17.0
+    ],
+    "mesh_volume_mm3": 14666.905645011342,
+    "nonmanifold_edges": 0,
+    "part": "L04_Rack_140_C50",
+    "native_volume_mm3": 14665.613642691598
+  },
+  {
+    "triangles": 184,
+    "print_bbox_mm": [
+      12.699999809265137,
+      7.0,
+      18.0
+    ],
+    "mesh_volume_mm3": 946.4710928584834,
+    "nonmanifold_edges": 0,
+    "part": "L05_Rack_HoldDown_Guide",
+    "native_volume_mm3": 946.3410420018052
+  },
+  {
+    "triangles": 688,
+    "print_bbox_mm": [
+      20.0,
+      21.0,
+      16.0
+    ],
+    "mesh_volume_mm3": 2100.157160405766,
+    "nonmanifold_edges": 0,
+    "part": "L06_Fixed_Pivot_Outboard_C50",
+    "native_volume_mm3": 2100.1783182292756
+  },
+  {
+    "triangles": 720,
+    "print_bbox_mm": [
+      67.0,
+      21.0,
+      13.0
+    ],
+    "mesh_volume_mm3": 6927.883097396467,
+    "nonmanifold_edges": 0,
+    "part": "L07_Bottom_Slide_Outboard_C50",
+    "native_volume_mm3": 6927.53345718024
+  },
+  {
+    "triangles": 1052,
+    "print_bbox_mm": [
+      130.0,
+      108.0,
+      19.0
+    ],
+    "mesh_volume_mm3": 66068.8627413437,
+    "nonmanifold_edges": 0,
+    "part": "L09_Lift_Platform_Compact50",
+    "native_volume_mm3": 66068.93057839433
+  },
+  {
+    "triangles": 1806,
+    "print_bbox_mm": [
+      59.5,
+      38.0,
+      37.0
+    ],
+    "mesh_volume_mm3": 11332.5766704805,
+    "nonmanifold_edges": 0,
+    "part": "L10_MG996R_Mount",
+    "native_volume_mm3": 11329.62836796745
+  },
+  {
+    "triangles": 592,
+    "print_bbox_mm": [
+      96.0,
+      14.0,
+      4.0
+    ],
+    "mesh_volume_mm3": 5052.035676567437,
+    "nonmanifold_edges": 0,
+    "part": "L14_Lower_Slider_Link_C50",
+    "native_volume_mm3": 5054.379606755346
+  },
+  {
+    "triangles": 580,
+    "print_bbox_mm": [
+      13.999996185302734,
+      22.0,
+      19.0
+    ],
+    "mesh_volume_mm3": 1861.5195079646187,
+    "nonmanifold_edges": 0,
+    "part": "L15_Rack_Forward_Stop",
+    "native_volume_mm3": 1861.5952660744472
+  },
+  {
+    "triangles": 592,
+    "print_bbox_mm": [
+      96.0,
+      14.0,
+      4.0
+    ],
+    "mesh_volume_mm3": 5052.03566120685,
+    "nonmanifold_edges": 0,
+    "part": "L18_Upper_Slider_Link_C50",
+    "native_volume_mm3": 5054.379606755345
+  }
+]

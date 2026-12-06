@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "packages": {
+    "robot_interfaces": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install/robot_interfaces",
+    "camera_scan": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install/camera_scan",
+    "robot_bringup": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install/robot_bringup",
+    "decision": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install/decision",
+    "dase7503_nav": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install/dase7503_nav",
+    "dase7503_chassis_bridge": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install/dase7503_chassis_bridge"
+  },
+  "mission_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source/ros_ws/src/decision/decision/mission.py",
+  "qr_models_load": true,
+  "plan_parse": true,
+  "node_created": false,
+  "hardware_opened": false,
+  "services_started": false
+}

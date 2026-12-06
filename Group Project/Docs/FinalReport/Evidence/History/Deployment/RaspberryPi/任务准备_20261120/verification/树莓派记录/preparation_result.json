@@ -1,0 +1,24 @@
+{
+  "route_assets_sha256": "pass",
+  "qr_package_sha256": "pass",
+  "reference_map_dimensions": [
+    104,
+    154
+  ],
+  "route_export": "pass",
+  "qr_storage": {
+    "passed": true,
+    "offline_image_decode": true,
+    "physical_camera_test": false,
+    "simulated_rejected": true,
+    "deduplication": true,
+    "utf8_raw_text_preserved": true,
+    "restart_persistence": true,
+    "record_count": 3,
+    "output_directory": "/home/ray/dase7503_preparation_checks/20261120/qr_test_20261119_225314/records"
+  },
+  "existing_service": "active",
+  "test_processes_remaining": false,
+  "hardware_camera_enumeration": "No cameras listed by built libcamera cam -l",
+  "qr_installed_artifacts_sha256": "pass"
+}

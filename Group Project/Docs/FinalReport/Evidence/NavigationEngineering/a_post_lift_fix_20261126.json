@@ -1,0 +1,163 @@
+{
+  "run": "run_20261125T125216_695095Z",
+  "previous_release": "f71584140a7964a0",
+  "client_date": "2026-11-26",
+  "clock_note": "Pi clock read 2026-11-25; incident linked by run ID, not assumed wall-clock date.",
+  "recorded": {
+    "lift_completed_utc": "2026-11-25T12:54:06.088253+00:00",
+    "nav_start_utc": "2026-11-25T12:54:06.968133+00:00",
+    "replan_wait_utc": "2026-11-25T12:54:12.963027+00:00",
+    "operator_stop_utc": "2026-11-25T12:54:58.681282+00:00",
+    "goal": [
+      1.2,
+      0.1,
+      0.0
+    ],
+    "stopped_pose": [
+      1.2300762475667595,
+      0.1649235279189346,
+      0.01081012493331461
+    ],
+    "distance_m": 0.07155133268390751,
+    "fault_events": 0,
+    "wheel_fault": false
+  },
+  "dwb_replay": {
+    "library": "Actual ROS Jazzy DWB on Pi, isolated ROS_DOMAIN_ID=176, no motor interfaces",
+    "original_axis_limit": 0.4,
+    "original_selected_velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fine_axis_limit": 0.12,
+    "fine_selected_velocity": [
+      -0.024,
+      -0.048,
+      0.0
+    ],
+    "dynamic_update_and_restore_verified": true,
+    "limitation": "Frozen recorded local costmap, path and TF. Occupancy transport quantizes cost values; inverse uses middle of each bucket. Reproduces stalled command and changed selection, not closed-loop physical completion.",
+    "source": "https://github.com/ros-navigation/navigation2/blob/jazzy/nav2_dwb_controller/dwb_plugins/src/xy_theta_iterator.cpp"
+  },
+  "refresh_replay": {
+    "run": "run_20261125T125216_695095Z",
+    "results": {
+      "before": {
+        "ready": false,
+        "elapsed_s": 44.947,
+        "events": [
+          {
+            "event": "NAV_REPLAN_WAIT",
+            "leg": "transit",
+            "reason": "recorded stall",
+            "attempt": 1
+          }
+        ],
+        "enable_requests": [
+          false
+        ]
+      },
+      "after": {
+        "ready": true,
+        "elapsed_s": 1.141,
+        "events": [
+          {
+            "event": "NAV_REPLAN_WAIT",
+            "leg": "transit",
+            "reason": "recorded stall",
+            "attempt": 1
+          },
+          {
+            "event": "NAV_REPLAN_OBSERVATION_WAIT",
+            "leg": "transit",
+            "reason": "scan_tf_pending",
+            "fresh_scans": 0,
+            "tf_errors": {
+              "end": {
+                "reason": "future"
+              }
+            }
+          },
+          {
+            "event": "NAV_REPLAN_READY",
+            "leg": "transit",
+            "attempt": 1,
+            "scan_stamp_ns": 1795611253937903137,
+            "fresh_scans": 10,
+            "stopped_seconds": 1.065866231918335
+          }
+        ],
+        "enable_requests": [
+          false
+        ]
+      }
+    },
+    "limitation": "Recorded ROS bag arrival order approximates task callback scheduling. Map pose availability verified from recorded TF; no physical movement or new sensing."
+  },
+  "scan_changes": [
+    {
+      "rack": "A",
+      "before": [
+        1.083,
+        0.465,
+        0.0
+      ],
+      "after": [
+        1.053,
+        0.465,
+        0.0
+      ],
+      "backward_m": 0.03
+    },
+    {
+      "rack": "B",
+      "before": [
+        0.371,
+        -0.375,
+        0.0
+      ],
+      "after": [
+        0.341,
+        -0.375,
+        0.0
+      ],
+      "backward_m": 0.03
+    },
+    {
+      "rack": "C",
+      "before": [
+        0.877,
+        -0.685,
+        0.0
+      ],
+      "after": [
+        0.847,
+        -0.685,
+        0.0
+      ],
+      "backward_m": 0.03
+    },
+    {
+      "rack": "D",
+      "before": [
+        0.277,
+        0.605,
+        0.0
+      ],
+      "after": [
+        0.247,
+        0.605,
+        0.0
+      ],
+      "backward_m": 0.03
+    }
+  ],
+  "validation": {
+    "decision_tests": 113,
+    "geometry_segments": 48,
+    "geometry_passed": true,
+    "plan_generation_check": true,
+    "physical_test_started": false
+  }
+}

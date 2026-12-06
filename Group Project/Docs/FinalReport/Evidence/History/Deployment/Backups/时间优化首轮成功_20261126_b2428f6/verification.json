@@ -1,0 +1,9 @@
+{
+  "run": "run_20261125T224550_025856Z",
+  "archive": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/时间优化首轮成功_20261126_b2428f6/candidate_and_successful_run.tar.gz",
+  "sha256": "4741faf385b48e985cbb0a7978245368544b1418b26ba880d673a350da108c0c",
+  "verified_entries": 1131,
+  "source_matches_b2428f6": true,
+  "source_files_compared": 127,
+  "base_full_backup": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/完整任务可恢复备份_20261126"
+}

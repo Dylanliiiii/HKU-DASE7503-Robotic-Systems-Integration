@@ -1,0 +1,5 @@
+<library path="operator_progress_checker">
+  <class type="dase7503_nav::OperatorProgressChecker" base_class_type="nav2_core::ProgressChecker">
+    <description>Operator-controlled test without an automatic no-progress deadline.</description>
+  </class>
+</library>

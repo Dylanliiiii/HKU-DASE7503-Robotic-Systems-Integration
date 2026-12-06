@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-26",
+  "release": "f586934ba906642e",
+  "installation": "build-lNnYNMXZ",
+  "build": "6 packages succeeded",
+  "files_match_remote": {
+    "tools/full_mission/runtime.py": "326c15717062c137c7153226fe099a97fac5f7031338767272b20f99af8a2cb9",
+    "tools/full_mission/plan.json": "991ddecab010b994c2a0376c673fa511ae31784b9902e5f4349b3cff02499862",
+    "ros_ws/src/decision/decision/mission.py": "251ce22de73f7c9b779c077bb4a1f791a511fd9d3d4a5a6481f62b6eed83ddcf",
+    "navigation/dase7503_nav/config/speed_profiles.yaml": "e38f82e62c596e1513e0dd57858f634b787890d5df05422c34b30e8727ade9b9"
+  },
+  "latest_passive_telemetry": {
+    "observed_at": "2026-11-25T15:15:33.093700+00:00",
+    "kind": "TELEMETRY",
+    "ages": {
+      "scan": 0.1,
+      "odom": 0.1,
+      "wheels": 0.0,
+      "bridge": 0.15
+    },
+    "wheels": {
+      "active": false,
+      "fault": false,
+      "drive_fault": false,
+      "command": [
+        0,
+        0,
+        0
+      ],
+      "speed_mm_s": [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    "bridge": {
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "ready_disabled",
+      "fault_events": 0
+    },
+    "scan": {
+      "beams": 450,
+      "valid": 352
+    },
+    "velocity": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "wz": 0.0
+    },
+    "route_rack": "A",
+    "stage": "waiting_for_run",
+    "loaded": false
+  },
+  "new_full_mission_started": false,
+  "robot_outside_field_per_user": true,
+  "full_localization_and_driving_validation": "Requires next in-field run; current verification only unit, isolated ROS and static real Nav2 configuration/cleanup",
+  "firmware_changed": false
+}

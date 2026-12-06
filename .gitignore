@@ -1,0 +1,21 @@
+# Local environments and dependencies
+/Environment/
+.venv/
+venv/
+node_modules/
+
+# System, editor, and interpreter caches
+.DS_Store
+__pycache__/
+*.py[cod]
+~$*
+
+# Temporary authoring and packaging files
+.work/
+.submission_build/
+
+# Large files retained locally
+*.iso
+/Tutorial/Video/
+/Group Project/Video/
+/Group Project/Hardware/Robot/car2025_lift_design_variant/car.STEP

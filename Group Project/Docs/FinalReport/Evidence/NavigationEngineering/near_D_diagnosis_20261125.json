@@ -1,0 +1,188 @@
+{
+  "run": "run_20261125T002720_253503Z",
+  "source_sha256": {
+    "mission_20261125T002735_999847Z.jsonl": "c35bb763206649b05a03fec8ab01ecacd8ef455282ab814892143b883b7bd84c",
+    "telemetry_0.mcap": "8b8250faf0fff9e091a72384bc5bc3ecaedfbf2f1e17ebcf3227353fd8fa6752"
+  },
+  "abort": {
+    "event": "MISSION_ABORTED",
+    "timestamp": "2026-11-25T00:27:45.742732+00:00",
+    "rehearsal": false,
+    "reason": "Nav2 failed scan: status=6, error=208",
+    "preflight": {
+      "health": null,
+      "navigator": true,
+      "enable_service": true,
+      "lift_fresh": true,
+      "input_subscribers": [
+        [
+          "chassis_bridge",
+          "/"
+        ]
+      ],
+      "candidate_subscribers": [],
+      "input_publishers": 1
+    },
+    "bridge": {
+      "operator_control": true,
+      "phase": "READY",
+      "motion_enabled": true,
+      "latched_fault": "",
+      "reason": "command_sent",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.051,
+      "command_age_s": 0.04,
+      "last_wheel_scaling": 1.0,
+      "rejected_commands": 0,
+      "fault_events": 0,
+      "odometry_published": false,
+      "lift_supported": true
+    },
+    "wheels": {
+      "battery_mv": 6782,
+      "active": true,
+      "fault": false,
+      "command": [
+        254,
+        -120,
+        153
+      ],
+      "target_mm_s": [
+        349.0,
+        109.0,
+        159.0,
+        399.0
+      ],
+      "speed_mm_s": [
+        356.0,
+        165.0,
+        194.0,
+        393.0
+      ],
+      "s1_gpio_level": 0,
+      "encoder_counts": [
+        5957,
+        2863,
+        2027,
+        5554
+      ],
+      "boot_id": 2400520603,
+      "drive_fault": false,
+      "received_ros_ns": 1795566465614151611,
+      "received_monotonic_ns": 3673952590233,
+      "wheel_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "wheel_speed_mps": [
+        0.356,
+        0.165,
+        0.194,
+        0.393
+      ],
+      "physical_wheel_mapping_verified": false,
+      "board_sample_timestamp_available": false
+    },
+    "lift": {
+      "session_id": "0ba6fe1002374884ad666e55c4f2c2a5",
+      "fresh": true,
+      "operator_control": true,
+      "state_age_s": 0.05081453699995109,
+      "initialized": true,
+      "busy": false,
+      "estimated_position": "down",
+      "position_verified": false,
+      "reason": "manual_low_assumed",
+      "board": {
+        "boot": 2400520603,
+        "id": 1,
+        "phase": "assumed",
+        "target": "down",
+        "estimate": "down",
+        "source": "manual",
+        "complete": false,
+        "verified": false,
+        "fault": false,
+        "pulse_us": 0,
+        "duration_ms": 2000,
+        "error": "none"
+      },
+      "pending": null,
+      "last_result": {
+        "session_id": "0ba6fe1002374884ad666e55c4f2c2a5",
+        "boot_id": 2400520603,
+        "request_id": 1,
+        "operation": "INIT",
+        "success": true,
+        "reason": "manual_low_assumed",
+        "command_completed": false,
+        "estimated_position": "down",
+        "position_verified": false,
+        "source": "manual"
+      },
+      "results": [
+        {
+          "session_id": "0ba6fe1002374884ad666e55c4f2c2a5",
+          "boot_id": 2400520603,
+          "request_id": 1,
+          "operation": "INIT",
+          "success": true,
+          "reason": "manual_low_assumed",
+          "command_completed": false,
+          "estimated_position": "down",
+          "position_verified": false,
+          "source": "manual"
+        }
+      ]
+    },
+    "map_pose": [
+      0.7993434414405686,
+      0.22197388906893772,
+      0.4753374915668439
+    ]
+  },
+  "interpretation": "Nav2 planning failure 208 after no valid local trajectories. No board fault or elapsed-time cancellation.",
+  "bag_geometry": {
+    "scan_stamp": 1795566465.59,
+    "base_pose": [
+      0.7955,
+      0.2212,
+      0.4744
+    ],
+    "fitted_D": [
+      0.7459,
+      0.5843,
+      -0.1052
+    ],
+    "nearest_leg_range_from_base_m": 0.1575,
+    "global_envelope_with_padding_approx_m": 0.179,
+    "actual_padded_body_clearance_m": 0.0385
+  },
+  "filtered_scan_delay": {
+    "identical_raw_navigation_scan_pairs": 33,
+    "median_s": 0.1015,
+    "range_s": [
+      0.096,
+      0.114
+    ],
+    "max_odom_translation_m": 0.0378,
+    "max_yaw_change_deg": 2.09
+  },
+  "limitation": "Values estimated from recorded scan/TF, not ruler truth; field poses and odometry can drift.",
+  "changes": {
+    "rack_exterior_margin_m": 0.05,
+    "transit_center": [
+      1.2,
+      0.1,
+      0
+    ],
+    "scan_front_gap_target_m": 0.25,
+    "exit_distance_m": 0.36,
+    "scan_timestamp": "preserve original",
+    "normal_entry": "run with fresh QR after each arrival",
+    "firmware_changed": false
+  }
+}

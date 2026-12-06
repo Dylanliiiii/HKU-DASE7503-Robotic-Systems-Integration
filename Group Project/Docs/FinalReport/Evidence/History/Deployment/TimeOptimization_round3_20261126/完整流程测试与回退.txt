@@ -1,0 +1,40 @@
+第三轮完整流程测试与回退
+
+版本：e011e132805383a6a11dd97e78ae25ebec6b0ba9
+树莓派独立候选：/home/ray/dase7503_offline_timing/round3-Z3j5S5qa
+目标：START 扫码成功至 END 扫码确认、MISSION_COMPLETE，严格小于 180 秒。
+当前只有离线验证；没有启动实车或验证三分钟达标。
+
+准备好 START、最低平台和四架初始位置后，在树莓派 SSH 终端直接运行以下整段。
+用户按约定进行完整流程测试；无需分段运行。
+
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round3-Z3j5S5qa
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+systemctl --user stop dase7503-full-run.service dase7503-full-stack.service 2>/dev/null || true
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare &&
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+
+中止：运行终端按 Ctrl+C。需要独立终端停车时使用：
+DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round3-Z3j5S5qa bash /home/ray/dase7503_offline_timing/round3-Z3j5S5qa/source/scripts/full_mission.sh stop
+
+重点观察：
+1. A/B/C 是否连续完成接近扫码位置；B 仍保留柱旁对中。
+2. D 改从另一面扫码/进入，抬起后到通道中央再转向；最终放置和直线倒退位置不变。
+3. 搜索中读到 END 应立即停车，新的里程计确认停稳后记录 QR_SAVED 和 MISSION_COMPLETE。
+4. 跨尺寸扫码尝试会记录在 /perception/qr_status 的 decode_pass/scaled_retry 中。
+只以完整任务日志计时，未完成不能作为达标结果。
+
+回退到已完整实测成功的 217.211 秒版本：
+将上面的第一行改为下面这一行，其余 prepare/run 命令原样执行：
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/microtrim-dVX33mgp
+仅改 motion_profile=baseline 不等于恢复旧版本。
+
+上一轮 END 漏接版也保留：/home/ray/dase7503_offline_timing/round2-eLma3fWF
+主部署目录仍是原始 3c245b2f7775e427；未切换软链接；未刷固件。
+新候选全部 229 个源文件逐项匹配归档，原成功版和上一轮版关键文件匹配原提交。
+新包 SHA256：e38efeb3142f5ca2638abd3edfadfecff7c8c0e2732fd5a9ace4f0030f3af411
+本地归档：/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/TimeOptimization_round3_20261126/round3_candidate.tar.gz
+本次离线结果：194 项决策测试、44 项相机测试、6 包编译、真实 ROS 参数服务验证、
+41 段名义几何检查及 405 个 ABC 接近扰动场景通过；D 转向也进行了位置/载荷扰动检查。

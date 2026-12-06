@@ -1,0 +1,21 @@
+在树莓派终端执行，启动完整 START -> ABCD -> END 流程：
+
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round2-eLma3fWF
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+systemctl --user stop dase7503-full-run.service dase7503-full-stack.service 2>/dev/null || true
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare &&
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+
+现场按 Ctrl+C 中止。也可在另一个树莓派终端执行：
+DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round2-eLma3fWF bash /home/ray/dase7503_offline_timing/round2-eLma3fWF/source/scripts/full_mission.sh stop
+
+回到刚才实车成功的完整版本：将第一行 workspace 改为
+/home/ray/dase7503_offline_timing/microtrim-dVX33mgp，其他行保持一致。
+选择 baseline 运动档不等于完整版本回退。
+
+开始测试前在聊天中发“开始监听”，然后运行以上指令。
+日志目录：/home/ray/dase7503_data/full_mission/run_*
+本候选提交：4b9d5a184f1b060f446c4ed4d3e9ddcf2054a27a
+物理全程测试尚未执行，是否严格小于 180 秒仍待实测。

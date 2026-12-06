@@ -1,0 +1,17 @@
+<!-- Full carry mission only: periodic planning and path following.
+     Explicit planning/controller FAILURE propagates immediately to the caller.
+     No BT-owned recovery actions. The mission may perform a bounded, sensor-checked
+     translational retreat after the action releases the chassis, then replan.
+     The controller's existing failure_tolerance policy is unchanged. -->
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <PipelineSequence name="NavigateFullMission">
+      <RateController hz="1.0">
+        <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"
+                           error_code_id="{compute_path_error_code}"/>
+      </RateController>
+      <FollowPath path="{path}" controller_id="FollowPath"
+                  error_code_id="{follow_path_error_code}"/>
+    </PipelineSequence>
+  </BehaviorTree>
+</root>

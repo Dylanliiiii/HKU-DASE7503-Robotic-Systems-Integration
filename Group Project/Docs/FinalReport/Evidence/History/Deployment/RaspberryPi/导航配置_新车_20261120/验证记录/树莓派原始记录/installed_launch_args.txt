@@ -1,0 +1,56 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'map':
+        Explicit YAML map in the agreed physical map frame
+
+    'speed_profile':
+        One of: ['commissioning', 'simulation_reference']
+        (default: 'commissioning')
+
+    'cargo':
+        One of: ['empty', 'loaded']
+        (default: 'empty')
+
+    'cmd_vel_out':
+        Future motor adapter input; currently disconnected
+        (default: '/navigation/cmd_vel_candidate')
+
+    'autostart':
+        One of: ['true', 'false']
+        (default: 'true')
+
+    'use_rviz':
+        One of: ['true', 'false']
+        (default: 'false')
+
+    'publish_laser_tf':
+        no description given
+        (default: 'true')
+
+    'laser_frame':
+        no description given
+        (default: 'laser')
+
+    'laser_x':
+        no description given
+        (default: '0.1209')
+
+    'laser_y':
+        no description given
+        (default: '0.0')
+
+    'laser_z':
+        no description given
+        (default: '0.03875')
+
+    'laser_roll':
+        no description given
+        (default: '0.0')
+
+    'laser_pitch':
+        no description given
+        (default: '0.0')
+
+    'laser_yaw':
+        no description given
+        (default: '0.0')

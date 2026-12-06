@@ -1,0 +1,134 @@
+{
+  "run": "run_20261125T133546_247746Z",
+  "completion": {
+    "event": "MISSION_COMPLETE",
+    "timestamp": "2026-11-25T13:42:46.232787+00:00",
+    "rehearsal": false,
+    "racks": 4,
+    "navigation_only": false,
+    "qr_skipped": false,
+    "resume_rack": null
+  },
+  "qr_codes": [
+    "START",
+    "RACKA_75CS",
+    "RACKB_CSIN",
+    "RACKC_8DSA",
+    "RACKD_VI32",
+    "END"
+  ],
+  "qr_skips": 0,
+  "start_qr_to_complete_s": 380.213,
+  "qr_waits": [
+    {
+      "code": "START",
+      "seconds": 1.846
+    },
+    {
+      "code": "RACKA",
+      "seconds": 104.17
+    },
+    {
+      "code": "RACKB",
+      "seconds": 0.319
+    },
+    {
+      "code": "RACKC",
+      "seconds": 0.13
+    },
+    {
+      "code": "RACKD",
+      "seconds": 18.453
+    },
+    {
+      "code": "END",
+      "seconds": 0.514
+    }
+  ],
+  "navigation_starts": 18,
+  "navigation_arrivals": 18,
+  "replans": 0,
+  "fine_translation_count": 8,
+  "lift_confirmed": [
+    "INIT",
+    "UP",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP",
+    "DOWN"
+  ],
+  "exit_complete": 4,
+  "scan_front_gap_m": 0.31,
+  "final_feedback": {
+    "wheels": {
+      "battery_mv": 7116,
+      "active": false,
+      "fault": false,
+      "command": [
+        0,
+        0,
+        0
+      ],
+      "target_mm_s": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "speed_mm_s": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "s1_gpio_level": 0,
+      "encoder_counts": [
+        7835,
+        10495,
+        9873,
+        8890
+      ],
+      "boot_id": 2394547003,
+      "drive_fault": false,
+      "received_ros_ns": 1795614211392292900,
+      "received_monotonic_ns": 1690148173620,
+      "wheel_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "wheel_speed_mps": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "physical_wheel_mapping_verified": false,
+      "board_sample_timestamp_available": false
+    },
+    "bridge": {
+      "operator_control": true,
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "disabled",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.057,
+      "command_age_s": null,
+      "last_wheel_scaling": 1,
+      "rejected_commands": 0,
+      "fault_events": 0,
+      "odometry_published": false,
+      "lift_supported": true
+    }
+  },
+  "services": [
+    "active",
+    "inactive"
+  ]
+}

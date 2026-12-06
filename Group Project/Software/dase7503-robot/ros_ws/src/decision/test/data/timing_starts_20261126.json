@@ -1,0 +1,319 @@
+{
+  "release": "3c245b2f7775e427",
+  "run": "run_20261125T215512_859114Z",
+  "method": "Relative targets computed from DOCK_BEGIN initial_map and target_map. Model starts at rest; this is not a replayed physical trajectory.",
+  "cases": [
+    {
+      "rack": "A",
+      "leg": "scan_stage",
+      "target": [
+        0.08183217042711216,
+        -0.049509003442515166,
+        -0.22273818754797636
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 6.174735069274902
+    },
+    {
+      "rack": "A",
+      "leg": "scan_shift",
+      "target": [
+        0.030581600093784005,
+        0.37286595763337754,
+        0.015029469692184291
+      ],
+      "linear": 0.35,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 4.646454095840454
+    },
+    {
+      "rack": "A",
+      "leg": "scan",
+      "target": [
+        -0.11481824817940064,
+        0.013157152336079215,
+        -0.009894522767945984
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 2.849759817123413
+    },
+    {
+      "rack": "A",
+      "leg": "drop",
+      "target": [
+        0.3302504144369435,
+        -0.04056621549951453,
+        -0.007726864025048415
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 6.772351980209351
+    },
+    {
+      "rack": "A",
+      "leg": "exit",
+      "target": [
+        -0.3599999999999999,
+        1.1600963245594897e-17,
+        0.0
+      ],
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "recorded_s": 4.776894807815552
+    },
+    {
+      "rack": "A",
+      "leg": "exit_clear",
+      "target": [
+        0.0397094143453716,
+        0.46987787267573805,
+        -0.022109369605504386
+      ],
+      "linear": 0.35,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 4.885265111923218
+    },
+    {
+      "rack": "B",
+      "leg": "scan_stage",
+      "target": [
+        -0.05896006603517956,
+        -0.008176240266082598,
+        -0.11389803457933358
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 4.307059049606323
+    },
+    {
+      "rack": "B",
+      "leg": "scan_shift",
+      "target": [
+        0.0020897522724359907,
+        -0.4964321304135165,
+        0.07468313220837142
+      ],
+      "linear": 0.35,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 4.411781072616577
+    },
+    {
+      "rack": "B",
+      "leg": "scan",
+      "target": [
+        -0.13951621162214847,
+        -0.05369841316815349,
+        0.05873871882907252
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 5.566358804702759
+    },
+    {
+      "rack": "B",
+      "leg": "drop",
+      "target": [
+        0.3054667965071437,
+        -0.09472118614497921,
+        -0.10968398819497056
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 7.816030979156494
+    },
+    {
+      "rack": "B",
+      "leg": "exit",
+      "target": [
+        -0.3600000000000001,
+        -5.204170427930421e-18,
+        0.0
+      ],
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "recorded_s": 4.686292886734009
+    },
+    {
+      "rack": "B",
+      "leg": "exit_clear",
+      "target": [
+        0.05160631970177299,
+        0.48022310186849815,
+        -0.02978611874450954
+      ],
+      "linear": 0.35,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 4.611480951309204
+    },
+    {
+      "rack": "C",
+      "leg": "scan_stage",
+      "target": [
+        -0.025565625159779035,
+        0.004646908353539992,
+        0.13677180316956125
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 3.440160036087036
+    },
+    {
+      "rack": "C",
+      "leg": "scan_shift",
+      "target": [
+        -0.004990207390105566,
+        -0.7912083911454838,
+        0.013748133005111721
+      ],
+      "linear": 0.35,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 5.332612991333008
+    },
+    {
+      "rack": "C",
+      "leg": "scan",
+      "target": [
+        -0.03883618178942418,
+        -0.08411558449133208,
+        0.06436671633372043
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 3.524738073348999
+    },
+    {
+      "rack": "C",
+      "leg": "drop",
+      "target": [
+        0.17633777245357482,
+        0.05038478966808918,
+        0.041313096504465456
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 6.848412036895752
+    },
+    {
+      "rack": "C",
+      "leg": "exit",
+      "target": [
+        -0.3599999999999998,
+        3.469446951953614e-18,
+        0.0
+      ],
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "recorded_s": 4.754923105239868
+    },
+    {
+      "rack": "C",
+      "leg": "exit_clear",
+      "target": [
+        0.038809813584501876,
+        -0.26787879965201916,
+        -0.04434154199047069
+      ],
+      "linear": 0.35,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 3.94321608543396
+    },
+    {
+      "rack": "D",
+      "leg": "scan_stage",
+      "target": [
+        -0.02443404565649123,
+        0.023008359050773874,
+        0.21047060020478753
+      ],
+      "linear": 0.12,
+      "angular": 0.2,
+      "narrow_passage": true,
+      "recorded_s": 5.070280075073242
+    },
+    {
+      "rack": "D",
+      "leg": "scan_shift",
+      "target": [
+        -0.01563444073097099,
+        0.5073885367650061,
+        -0.016172024097137614
+      ],
+      "linear": 0.12,
+      "angular": 0.2,
+      "narrow_passage": true,
+      "recorded_s": 9.365279912948608
+    },
+    {
+      "rack": "D",
+      "leg": "scan",
+      "target": [
+        -0.2054774133675101,
+        0.04936839804606767,
+        -0.00533562792504986
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 5.67988395690918
+    },
+    {
+      "rack": "D",
+      "leg": "drop",
+      "target": [
+        0.31764964133232143,
+        0.04942295911717699,
+        0.03397505766551484
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 6.472613096237183
+    },
+    {
+      "rack": "D",
+      "leg": "exit",
+      "target": [
+        -0.3600000000000001,
+        -5.204170427930421e-18,
+        0.0
+      ],
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "recorded_s": 4.423762083053589
+    },
+    {
+      "rack": "END",
+      "leg": "end_scan",
+      "target": [
+        -0.051405397829761834,
+        -0.0701742701477119,
+        0.9433330599280483
+      ],
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "recorded_s": 6.300774097442627
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+foxglove_bridge:
+  ros__parameters:
+    # Bridge 3.x uses a message-count queue; send_buffer_limit is a legacy knob.
+    # Keep a small backlog so a slow display does not accumulate seconds of video.
+    message_backlog_size: 8
+    # Do not let a preview subscriber request reliable delivery of old frames.
+    # Other topics retain their normal QoS (including latched maps and TF).
+    best_effort_qos_topic_whitelist:
+      - '^/camera/image_raw(/compressed)?$'

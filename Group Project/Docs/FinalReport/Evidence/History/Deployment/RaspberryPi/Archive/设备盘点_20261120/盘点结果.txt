@@ -1,0 +1,58 @@
+树莓派只读盘点
+检查时间（Mac 本地）：2026-11-20T12:31:44+08:00
+
+连接已验证
+设备：Raspberry Pi 5 Model B Rev 1.1
+系统：Ubuntu 24.04.5 LTS，aarch64
+主机名：dase7503-pi；登录用户：ray
+USB 网络：树莓派 10.12.194.1，Mac 10.12.194.9，Mac 接口 en7
+项目专用 SSH 私钥位于本目录 .ssh/dase7503_pi_ed25519；本报告不包含密钥内容。
+该项目密钥可以登录；Mac ~/.ssh/dase7503_fusion_ed25519 是另一个密钥，不能用于此次树莓派登录。
+
+已有内容
+1. /opt/ros/jazzy：ROS 2 Jazzy，安装了 Nav2、slam_toolbox 和 robot_localization。
+2. /home/ray/camera_ws：camera_ros、libcamera 源码和相机工作区。
+3. /home/ray/.local/share/dase7503/current/source：团队项目部署。
+   包含 camera_scan、robot_interfaces、decision、robot_bringup。
+   当前 release 指向 a28175528dd9c9345dcec21f0e93b71b1034c9de。
+   相机解码及真实相机启动代码已在目录中，但本次没有启动相机或复测实拍。
+4. /home/ray/dase7503_ws/src/dase7503_nav：已有独立导航配置包，并有编译安装目录。
+   源文件修改时间显示 2026-11-18 UTC。源码已只读复制到本报告旁的 dase7503_nav/。
+
+当前正在运行
+用户服务 dase7503-robot.service 为 active/running。
+服务实际运行 robot_bringup mock.launch.py，包含 mock_scanner；ROS_DOMAIN_ID=73。
+这是模拟扫码链路。decision/observation_monitor.py 只订阅并记录 /perception/qr，不发送运动或执行器指令。
+本次没有发现运行中的电机控制、串口控制、micro-ROS Agent 或真实导航进程。
+
+已有导航包需要注意
+- AMCL 参数为 nav2_amcl::DifferentialMotionModel。
+- DWB max_vel_y=0.0，max_vel_x=0.25：当前配置不支持麦克纳姆车的侧向导航。
+- footprint 为 0.30×0.30m 正方形。
+- 雷达默认安装位置 x=0、y=0、z=0.15m。
+- map/ 只有 README.md，没有默认启动期望的 map.yaml/map.pgm。
+因此，这个包属于较早的配置，不是当前 Mac 中已验证的新车前置雷达仿真版本。
+不能因为包存在且已编译，就认定已经接通真实底盘与定位导航。
+
+未找到的部分及检查边界
+已检查 ray 的可访问用户目录、Desktop/Documents/Downloads、两个已知工作区、
+当前部署的 firmware 目录、相关进程、用户/系统服务及常见开发工具位置。
+当前部署的 firmware 目录只有 README.md，说明源码等待单片机同学补充。
+在这些位置未找到昨天的 ESP32 运控工程或树莓派侧电机通信脚本。
+未发现 micro_ros_ws、常见 Arduino/PlatformIO 项目目录；Docker CLI 不存在；
+/opt/ros/jazzy/share 未发现相关 micro-ROS Agent 包。
+历史命令中未发现匹配的 ros2 发速度、micro-ROS 或电机脚本调用记录。
+这不证明同学没有完成控制；工程可能只在同学电脑上、使用临时命令，或在未检查的位置。
+
+当前外设
+未发现 /dev/ttyUSB*、/dev/ttyACM* 或 /dev/serial/by-id/*。
+USB 列表只看到根集线器和 ASUSTek Wi-Fi 网卡，没有识别到 USB 方式接入的 ESP32。
+这不能判断 GPIO/UART 接线或无线 ESP32 是否存在；本次没有打开任何串口。
+
+本次操作
+只读访问树莓派文件、目录、进程、服务及设备清单，并将导航包复制到 Mac。
+未启动运动测试、未发送速度/舵机指令、未修改服务或树莓派配置、未烧录 ESP32。
+
+后续需要的资料
+向运控同学索取完整工程、烧录步骤、昨天实际使用的命令、通信协议与反馈示例。
+拿到接口后再制作并验证实车适配；现有只读盘点不等于实车运动验收。

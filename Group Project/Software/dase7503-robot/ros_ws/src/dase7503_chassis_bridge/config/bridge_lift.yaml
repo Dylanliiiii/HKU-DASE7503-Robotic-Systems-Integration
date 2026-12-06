@@ -1,0 +1,11 @@
+chassis_bridge:
+  ros__parameters:
+    use_sim_time: false
+    port: auto
+    cmd_vel_topic: /navigation/cmd_vel_candidate
+    enable_motion: false
+    command_timeout: 0.22
+    feedback_timeout: 0.60
+    reconnect_interval: 1.0
+    firmware_version: 5
+    status_period: 0.2

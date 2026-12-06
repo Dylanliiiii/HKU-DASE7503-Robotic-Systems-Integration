@@ -1,0 +1,209 @@
+{
+  "parts": [
+    {
+      "file": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\adapter 15 degree.SLDPRT",
+      "solid_count": 1,
+      "size_xyz_mm": [
+        30.0,
+        58.0,
+        23.000728901061642
+      ],
+      "vertical_height_mm": 58.0,
+      "tilt_from_vertical_deg": 15,
+      "normal_wall_thickness_mm": 2.999999999999999,
+      "camera_holes_D2p2_centres_m": [
+        [
+          0.0045,
+          -0.05413629669484373,
+          0.016035276180410084
+        ],
+        [
+          0.0045,
+          -0.04206222386623037,
+          0.019270514244191597
+        ],
+        [
+          0.0255,
+          -0.05413629669484373,
+          0.016035276180410084
+        ],
+        [
+          0.0255,
+          -0.04206222386623037,
+          0.019270514244191597
+        ]
+      ],
+      "camera_pitch_mm": [
+        21,
+        12.5
+      ],
+      "base_holes_xz_m": [
+        [
+          0.005,
+          0.0045
+        ],
+        [
+          0.025,
+          0.0045
+        ]
+      ],
+      "sketches": [
+        [
+          "Side_profile_15deg_H58_T3",
+          3
+        ],
+        [
+          "Openings_keep_8mm_rails_and_10mm_crossbar",
+          3
+        ],
+        [
+          "Original_base_holes_D2p6_P20",
+          3
+        ],
+        [
+          "Camera_4x_D2p2_P21x12p5",
+          3
+        ]
+      ],
+      "feature_errors": [],
+      "saved_file_bytes": 148509
+    },
+    {
+      "file": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\adapter 10 degree.SLDPRT",
+      "solid_count": 1,
+      "size_xyz_mm": [
+        30.0,
+        58.0,
+        20.27329049568181
+      ],
+      "vertical_height_mm": 58.0,
+      "tilt_from_vertical_deg": 10,
+      "normal_wall_thickness_mm": 2.999999999999999,
+      "camera_holes_D2p2_centres_m": [
+        [
+          0.0045,
+          -0.05406076898795118,
+          0.01569459271066772
+        ],
+        [
+          0.0045,
+          -0.041750672075298575,
+          0.01786519493150435
+        ],
+        [
+          0.0255,
+          -0.05406076898795118,
+          0.01569459271066772
+        ],
+        [
+          0.0255,
+          -0.041750672075298575,
+          0.01786519493150435
+        ]
+      ],
+      "camera_pitch_mm": [
+        21,
+        12.5
+      ],
+      "base_holes_xz_m": [
+        [
+          0.005,
+          0.0045
+        ],
+        [
+          0.025,
+          0.0045
+        ]
+      ],
+      "sketches": [
+        [
+          "Side_profile_10deg_H58_T3",
+          3
+        ],
+        [
+          "Openings_keep_8mm_rails_and_10mm_crossbar",
+          3
+        ],
+        [
+          "Original_base_holes_D2p6_P20",
+          3
+        ],
+        [
+          "Camera_4x_D2p2_P21x12p5",
+          3
+        ]
+      ],
+      "feature_errors": [],
+      "saved_file_bytes": 147474
+    },
+    {
+      "file": "D:\\Education\\HKU\\Courses\\DASE 7503\\Group Project\\Hardware\\Robot\\car2025_lift_design_variant\\adapter 5 degree.SLDPRT",
+      "solid_count": 1,
+      "size_xyz_mm": [
+        30.0,
+        58.0,
+        17.62056781830043
+      ],
+      "vertical_height_mm": 58.0,
+      "tilt_from_vertical_deg": 5,
+      "normal_wall_thickness_mm": 2.999999999999999,
+      "camera_holes_D2p2_centres_m": [
+        [
+          0.0045,
+          -0.054015221207633024,
+          0.015348622970990631
+        ],
+        [
+          0.0045,
+          -0.041562787481486195,
+          0.016438069755336362
+        ],
+        [
+          0.0255,
+          -0.054015221207633024,
+          0.015348622970990631
+        ],
+        [
+          0.0255,
+          -0.041562787481486195,
+          0.016438069755336362
+        ]
+      ],
+      "camera_pitch_mm": [
+        21,
+        12.5
+      ],
+      "base_holes_xz_m": [
+        [
+          0.005,
+          0.0045
+        ],
+        [
+          0.025,
+          0.0045
+        ]
+      ],
+      "sketches": [
+        [
+          "Side_profile_5deg_H58_T3",
+          3
+        ],
+        [
+          "Openings_keep_8mm_rails_and_10mm_crossbar",
+          3
+        ],
+        [
+          "Original_base_holes_D2p6_P20",
+          3
+        ],
+        [
+          "Camera_4x_D2p2_P21x12p5",
+          3
+        ]
+      ],
+      "feature_errors": [],
+      "saved_file_bytes": 148697
+    }
+  ],
+  "originals_unchanged": true
+}

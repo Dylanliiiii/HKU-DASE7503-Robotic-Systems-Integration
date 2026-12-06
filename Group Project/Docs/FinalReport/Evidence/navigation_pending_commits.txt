@@ -1,0 +1,43 @@
+55b18fd 2026-11-26 09:06:50 +0800 Set empty sideways and short-move limits to requested 0.55 and 0.30 mps
+04ec54c 2026-11-26 09:04:22 +0800 Adjust field clearances and speed up empty local motion with closer END scans
+8a7c754 2026-11-26 08:28:26 +0800 Carry D backwards to its slot and refine empty scan poses together
+e011e13 2026-11-26 08:00:50 +0800 Keep QR detections during search and shorten rack scan routes
+4b9d5a1 2026-11-26 07:21:37 +0800 Reduce empty transit turns and add bounded END QR search
+b2428f6 2026-11-26 06:44:10 +0800 Reduce mission handoff overhead and stop accepted-axis micro adjustments
+69ecf6e 2026-11-26 06:22:40 +0800 Snapshot verified field release 3c245b2f7775e427 for timing work
+d5af6d4 2026-11-24 23:52:28 +0800 Verify ABCD field-speed simulation and correct measured-map approach paths [skip ci]
+2b5d8f7 2026-11-24 23:14:14 +0800 Apply required ABCD rack order across field and simulation missions [skip ci]
+c9d7235 2026-11-24 22:28:26 +0800 Prepare four-rack carry flow and raise field speed limits [skip ci]
+17c9a78 2026-11-24 21:24:15 +0800 Preserve executable field entry points and check scan installation [skip ci]
+adee949 2026-11-24 21:23:56 +0800 Add operator-run field trials without redundant mission gates [skip ci]
+6f04c2b 2026-11-24 16:22:38 +0800 Complete collision-checked final navigation segment [skip ci]
+faf1bd0 2026-11-24 16:18:35 +0800 Recover stopped robot feedback and relax mission waits
+1726ec9 2026-11-24 16:00:01 +0800 Keep rehearsal UART independent of ROS callbacks [skip ci]
+70ea482 2026-11-24 15:53:35 +0800 Install desktop test dependencies and expose rehearsal failure logs
+3841a5a 2026-11-24 15:48:17 +0800 Integrate corrected field layout and audited robot mission stack
+37d2511 2026-11-24 07:19:37 +0800 Keep rehearsal telemetry live and make the Nav2 guard executable
+adf986f 2026-11-24 07:16:50 +0800 Connect Nav2, QR persistence and v5 lift for lab integration
+be5dd26 2026-11-24 07:09:24 +0800 Add ESP32 v5 lift firmware and ROS bridge
+95e91fa 2026-11-23 17:17:41 +0800 camera: 新增 qr_logger，将扫码结果写入 SD 卡 JSONL 文件
+a86b73e 2026-11-23 14:07:51 +0800 Merge control/field-test-20261120: v4 firmware, wheel odometry and real field map
+5989381 2026-11-23 14:02:41 +0800 navigation: Nav2 速度上限按 v4 放开到 0.25 m/s
+b81260c 2026-11-23 14:02:40 +0800 通信: 升级到 v4 (ID -4, ±0.25m/s, STATE 遥测经 UDP 转发给里程计)
+bf2803a 2026-11-23 12:50:09 +0800 Load the Foxglove field fixture from the repository
+698fb51 2026-11-23 12:48:25 +0800 Update left-servo simulation and add Foxglove dashboard
+f9de0c6 2026-11-23 12:42:33 +0800 Merge remote-tracking branch 'origin/main' into navigation/simulation-baseline-20261119
+f8ead65 2026-11-20 22:16:29 +0800 Share v4 keyboard teleop and real-field mapping handoff
+80a293e 2026-11-20 15:58:23 +0800 navigation: 将 Nav2 速度上限下调到底盘范围 (0.12 m/s, 0.7 rad/s)
+317925b 2026-11-20 15:55:16 +0800 通信: 新增底盘桥接与里程计节点 (dase7503_comms)
+7c64110 2026-11-19 18:16:15 +0800 Add files via upload
+a37b01e 2026-11-19 03:08:51 +0800 Add isolated navigation simulation baseline and team integration guide
+ee1d53b 2026-10-19 21:54:38 +0800 Clarify merge request instructions in collaboration.md
+43992bd 2026-10-19 21:23:31 +0800 Document camera scan module entry points and preview usage
+a281755 2026-10-19 21:02:08 +0800 Use offline WeChat QR decoding and add live camera preview
+3d10576 2026-10-19 19:41:16 +0800 Record successful image scanner CI and Pi deployment
+a4fe07d 2026-10-19 19:37:44 +0800 Add camera image QR scanner, hardware launch and verified Pi camera setup
+4da0714 2026-10-19 19:24:50 +0800 Record camera chip detection failure and source build progress
+3001bd9 2026-10-19 19:05:39 +0800 Record successful device rollback and camera reseating next step
+75c966d 2026-10-19 19:02:47 +0800 Restore matching service configuration on rollback and stop nodes gracefully
+516cf51 2026-10-19 19:02:03 +0800 Record verified CI and Raspberry Pi deployment, and camera detection status
+30ea220 2026-10-19 18:59:43 +0800 Correct Python package manifests for rosdep resolution
+dc1792f 2026-10-19 18:57:42 +0800 Add modular ROS QR pipeline, CI checks and checked device releases

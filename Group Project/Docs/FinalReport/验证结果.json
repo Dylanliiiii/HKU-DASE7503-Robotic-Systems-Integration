@@ -1,0 +1,53 @@
+{
+  "mechanical_files_unchanged": {
+    "count": 367,
+    "mismatches": []
+  },
+  "final_run_source_hashes": {
+    "ros_ws/src/decision/decision/mission.py": true,
+    "ros_ws/src/decision/decision/docking.py": true,
+    "ros_ws/src/decision/decision/cargo_scene.py": true,
+    "ros_ws/src/camera_scan/camera_scan/decoder.py": true,
+    "ros_ws/src/camera_scan/camera_scan/image_scanner.py": true,
+    "tools/full_mission/plan.json": true,
+    "navigation/dase7503_nav/config/full_mission_through_no_recovery.xml": true
+  },
+  "pi_archive_symlinks": {
+    "missing": [],
+    "ros_system_links": 14,
+    "archive_members": 7960,
+    "removed_apple_metadata": [
+      "dase7503_lab_20261124/install/robot_bringup/share/robot_bringup/launch/._mock.launch.py",
+      "dase7503_lab_20261124/install/robot_bringup/share/robot_bringup/launch/._camera.launch.py"
+    ],
+    "remaining_apple_metadata": []
+  },
+  "tests": {
+    "decision": {
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 206 tests in 2.281s\n\nOK\n"
+    },
+    "bridge": {
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 79 tests in 0.044s\n\nOK\n"
+    },
+    "teleop": {
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 42 tests in 0.012s\n\nOK\n"
+    },
+    "mac_teleop": {
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 22 tests in 0.011s\n\nOK\n"
+    },
+    "firmware": {
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 1 test in 1.679s\n\nOK\n"
+    },
+    "simulation_portability": {
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 5 tests in 0.333s\n\nOK\n"
+    }
+  },
+  "python_syntax_errors": [],
+  "mac_launcher_and_key_present": true
+}

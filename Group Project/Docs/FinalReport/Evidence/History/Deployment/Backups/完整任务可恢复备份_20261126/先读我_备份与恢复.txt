@@ -1,0 +1,73 @@
+完整任务可恢复备份 — 2026-11-26
+
+本备份的默认恢复版本是用户刚刚实测的最新版，不是最初分析的旧版本。
+源码 release：3c245b2f7775e427
+安装目录：build-jYddSqzg
+对应实车记录：run_20261125T215512_859114Z
+START 至 MISSION_COMPLETE：259.043694 秒；四架完成，未跳过二维码。
+当前已知问题：用户仍观察到 D 处间距偏近，原对话已记录暂缓处理。本备份原样保存该版本，不宣称修复此问题。
+
+1. 备份位置和内容
+
+Mac：/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/完整任务可恢复备份_20261126
+Pi：/home/ray/dase7503_backups/complete_20261126_3c245b2f7775e427
+
+主包 raspberrypi_releases_dependencies_runs.tar.gz：
+- 最新部署的完整任务源码，包括未纳入 Git 的任务代码、配置、地图、模型及计划；直接从部署 release 复制，而非重新打包正在编辑的 Mac 工作副本。
+- 与源码配套的 ROS 编译、安装目录和符号链接。
+- dase7503_lab_20261124、camera_ws、dase7503_ms200_check 三个依赖工作区的源码、构建和安装文件。
+- 0.70 版本 ESP32-S3 应用固件、当时刷写后的逐字节读回文件、分区备份和验证记录。
+- 五轮完整运行的事件、计划、定位与 MCAP 原始遥测。
+- 四个较早版本及配套安装目录，作为历史参考；它们不是默认恢复目标。
+
+esp32_matching_build.tar.gz：与已验证应用二进制 SHA256 完全一致的编译输出及编译时 sketch、ELF、构建配置、bootloader/partition 输出。
+mac_reference：Mac 远程入口及当前说明文档的参考副本。真正的运行基线以 Pi release 为准。
+raspberrypi_dpkg_packages.tsv：当前系统软件包版本清单。
+
+主包 SHA256：127bd86de40227af189b0c62c766255abffb183013b51085ccaa67373895c19b
+应用固件 SHA256：a41ca51630c18407c06ed6052bae05cd533ea323334cb0c7aad3832f3f1b3836
+应用分区偏移：0x10000；芯片类型 ESP32-S3。
+
+2. 已完成的恢复验证
+
+- 复制前后逐文件读取远端清单，内容一致；主包中 8668 个普通文件、909 个符号链接及目录共 12586 项核对通过。
+- Mac 独立目录解包，文件内容、普通文件/目录权限、符号链接目标均一致；固件与原刷写读回一致。
+- 在 Pi 的备份目录下创建独立 restore_test/home/ray，用恢复程序从主包重建最新版及依赖，共 6745 项验证通过。
+- Pi 当前基线也通过同样的 6745 项只读核验；六个 ROS 包来自正确安装目录，任务模块、计划和离线二维码模型可加载。
+- 未切换当前 source/install，未启动 ROS 节点、任务或硬件，未打开串口，未重新刷固件。
+
+证据：capture_verification.json、restore_verification.json、pi_restore_check.json、pi_restore_drill.json、pi_import_verification.json。
+
+这是当前树莓派、原 /home/ray 路径和 ROS Jazzy 系统下的项目软件恢复包，不是整张 SD 卡的磁盘镜像。系统 /opt/ros/jazzy 和操作系统通过软件包清单记录，未打进主包。不能把软件恢复演练等同于又一次实车完整运行。
+两个原有 ._ 开头的 Apple 元数据链接没有目标，不参与运行；其余运行链接依赖完整。macOS/Linux 的符号链接权限位不同，不影响目标访问；原 Linux 链接权限已保存在包中。
+
+3. 恢复步骤（本次仅验证，以下切换步骤未执行）
+
+在 Pi 上先核验，不改变任何运行状态：
+python3 -B /home/ray/dase7503_backups/complete_20261126_3c245b2f7775e427/restore_on_pi.py --check
+
+如果原 release、安装或依赖文件缺失，停止完整任务后恢复缺失文件：
+python3 -B /home/ray/dase7503_backups/complete_20261126_3c245b2f7775e427/restore_on_pi.py --extract-missing
+
+该命令只补缺失项；若现有同名文件内容或权限冲突，会停止并列出差异。先另存冲突目录，不能直接覆盖正在使用的代码。不要从 Mac 的 verified_restore 目录复制安装链接来部署；使用原 tar.gz 在 Linux 下恢复。
+
+当完整任务服务和准备服务都已停止，切回本次最新版：
+python3 -B /home/ray/dase7503_backups/complete_20261126_3c245b2f7775e427/restore_on_pi.py --activate
+
+该命令再次验证文件，仅配套切换：
+/home/ray/dase7503_full_mission/source -> releases/3c245b2f7775e427/source
+/home/ray/dase7503_full_mission/install -> installations/build-jYddSqzg/install
+会记录切换前的链接；不会启动小车，也不会刷固件。
+
+恢复软件后，使用原有 prepare / run 操作流程。prepare 时使用 commissioning 档和相机方向 180；平台处于原最低位，小车在 START 原姿态，由操作者决定何时开始任务。
+
+恢复固件只在以后确实改过 ESP 固件且需要回退时进行。本次没有改固件，无需刷写。
+恢复目标文件是归档中：
+dase7503_data/full_mission/firmware_20261126_cruise070/chassis_lift.ino.bin
+它与 app0_after.bin 完全一致。app0_before.bin 是之前的固件，不是本备份的目标。
+只对已核对板卡、串口无人占用、任务停止的 ESP32-S3 使用 esptool 5.3.1 的 write-flash，将该应用写到 0x10000；随后 read-flash 读回 350112 字节并与目标逐字节比较。先保存当时固件并核对分区，不整片擦除、不改分区。具体已有刷写与读回日志也在备份中；正常软件恢复不涉及此步骤。
+
+4. 后续使用
+
+把本文件夹和 Pi 备份目录作为固定基线，不在其中开发优化程序。后续优化另开副本；本次没有修改另一个对话使用的代码。
+latest_short_action_analysis.json 和 优化方案_只读分析.txt 依据本次最新实测，而非旧的 274 秒记录。

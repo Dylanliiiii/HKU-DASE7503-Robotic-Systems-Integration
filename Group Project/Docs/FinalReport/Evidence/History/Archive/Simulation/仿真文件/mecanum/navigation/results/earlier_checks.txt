@@ -1,0 +1,16 @@
+nav-1794985814263.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794986986989.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.09369753539464529, y=-0.14370015622976387, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=-0.0655241763843674, w=0.9978509820154261))
+nav-1794985515558.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794985535054.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794986954938.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.09369753539464529, y=-0.14370015622976387, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=-0.0655241763843674, w=0.9978509820154261))
+nav-1794985756377.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794986056339.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.09559415567449378, y=-0.11777545372112125, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=-0.06269188395342674, w=0.9980329291593389))
+nav-1794987025152.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.09369753539464529, y=-0.14370015622976387, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=-0.0655241763843674, w=0.9978509820154261))
+nav-1794985732119.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794987841953.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=-0.0027786232391934194, y=-0.012706914498523883, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0036354038144082853, w=0.9999933918977196))
+nav-1794985560530.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794985497047.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794988035451.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=-0.0027786232391934194, y=-0.012706914498523883, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0036354038144082853, w=0.9999933918977196))
+nav-1794985587572.out: INITIAL_LOCALIZATION geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))
+nav-1794985010383.out: j translation_m 0.015717028981330847 yaw_degrees 63.20327845987252
+nav-1794985010383.out: l translation_m 0.01566804569817165 yaw_degrees -62.9795208407801

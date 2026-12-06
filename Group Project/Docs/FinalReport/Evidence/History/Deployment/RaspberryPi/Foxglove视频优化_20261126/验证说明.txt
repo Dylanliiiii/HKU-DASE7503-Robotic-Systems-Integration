@@ -1,0 +1,57 @@
+Foxglove 摄像头优化，2026-11-26（香港时间）
+
+已在 Type-C 连接的树莓派上应用。用户现场确认：“已经明显流畅，延迟也小了”。
+
+问题依据
+1. 设备实际相机是 1280×720、FrameDurationLimits=[100000,100000]、JPEG 质量 95，限制为 10 FPS。
+2. 优化前 WebSocket 接收约 10.02 FPS、每帧 167 KB、约 13.45 Mbps。见 baseline_summary.json。
+3. Bridge 3.6.3 使用默认 message_backlog_size=1024；上一轮无线连接日志有 outbox full。
+4. Mac 此时通过 USB 10.12.194.1 连接，旧 Foxglove 标签页仍指向断开的 10.42.0.1。
+
+变更
+1. 原始图像仍为 1280×720 RGB；将相机周期改为 50000 微秒（20 FPS），预览 JPEG 质量改为 50。
+2. Bridge 发送队列改为 8；仅图像订阅使用 Best Effort，其余话题 QoS 策略保留。
+3. Foxglove 打开 Type-C 连接和现有“DASE7503 实车导航台”，图像话题仍为 /camera/image_raw/compressed。
+4. 主仓库及 full-mission-sim-map 工作副本的 camera.launch.py 都补上 jpeg_quality=50。
+   树莓派当前部署的 source/src 和 source/install 两份相机启动文件均已更新；未替换其他节点。
+   轨迹、速度、升降、导航及扫码算法没有修改。
+
+验证
+- 原生 USB，最初 15 秒：20.007 FPS、3.87 Mbps，接收延迟中位数 25.1 ms，P95 26.5 ms。
+- 两个测量连接与 Foxglove 同时查看，连续 30 秒：两路均约 20.00 FPS、5.81 Mbps，
+  接收延迟中位数 27.6–27.9 ms，P95 30.4–30.5 ms，最大约 85 ms。每路 600 帧。
+- 在 Mac 回环端口给下行模拟 8 Mbps 限速，连续 20 秒：20.004 FPS、5.96 Mbps，
+  接收延迟中位数 68.7 ms、P95 74.4 ms、最大 75.3 ms。400 帧，无持续积压。
+  这是 USB 上的软件限速测试，不是实际 Wi-Fi 测试；临时限速服务最多 60 秒自动退出。
+- Foxglove 窗口图像频率显示 20.00 Hz；用户已完成现场观察。
+- camera.launch.py 语法、两份布局的压缩话题和 synchronize=false、Pi 启动脚本语法通过检查。
+- persistent_config_check.txt 保存已安装配置、相机文件哈希和服务状态。
+
+延迟是传感器图像时间戳到 Mac 收到 WebSocket 数据，不包含 Foxglove 绘制、屏幕刷新时间。
+Pi 的时钟比 Mac 慢约 12410 秒，测量工具通过同一 SSH 会话多次往返校正；没有修改设备时间。
+JPEG 码率随画面复杂程度变化，前后不同时间段的数值不能视为完全相同场景。
+
+服务情况
+系统级 dase7503-foxglove.service 的 Restart=on-failure 不会在正常 SIGTERM 退出后自动重启。
+本次重载时该服务正常退出，直接 start 提示需要管理员认证。
+已立即用临时用户服务 dase7503-foxglove-session.service 执行同一个 ~/start_foxglove.sh 恢复画面。
+当前用户服务 active、NRestarts=0；原系统服务仍 enabled，但在本次开机内 inactive。
+临时用户服务不跨重启保留；下一次启动原系统服务会加载已保存的新配置。
+没有重启整车，没有实测断电重启或导航运动中的效果。
+如本次开机就要交回原服务，可先 sudo -v 验证管理员身份，再执行：
+  systemctl --user stop dase7503-foxglove-session.service
+  sudo systemctl start dase7503-foxglove.service
+同一端口不能同时启动两份 Bridge。
+
+恢复旧配置
+本目录 before/ 保存原始相机启动文件及两个启动脚本。
+Pi 备份目录：~/.local/share/dase7503/backups/foxglove-camera-20261126/
+恢复相机时将该目录 camera.launch.py 复制回当前部署的两处：
+  ~/.local/share/dase7503/current/source/ros_ws/src/robot_bringup/launch/camera.launch.py
+  ~/.local/share/dase7503/current/source/ros_ws/install/robot_bringup/share/robot_bringup/launch/camera.launch.py
+恢复 Bridge 时将备份 start_foxglove.sh 复制回 ~/start_foxglove.sh，保留可执行权限。
+正在运行的相机可通过 ros2 param set /camera jpeg_quality 95 和
+ros2 param set /camera FrameDurationLimits '[100000, 100000]' 即时恢复；需先加载 ROS 环境并设置 domain 75。
+当前会话重载 Bridge 用 systemctl --user restart dase7503-foxglove-session；
+下一次开机由系统服务运行时用 sudo systemctl restart dase7503-foxglove。
+恢复源码时也同步相机质量参数，以免后续重新部署覆盖恢复结果。

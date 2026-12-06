@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-25",
+  "release": "ee2d1f9531479927",
+  "deployed": true,
+  "firmware_changed": false,
+  "mission_started": false,
+  "live_readback": {
+    "source": "/home/ray/dase7503_full_mission/releases/ee2d1f9531479927/source",
+    "mission_module": "/home/ray/dase7503_full_mission/installations/build-KUQgPCUe/build/decision/decision/mission.py",
+    "linear_m_s": 0.3,
+    "yaw_rad_s": 1.2,
+    "local_static_map": "/navigation_map",
+    "global_static_map": "/navigation_map",
+    "global_vertices": 32,
+    "scan_points": 454,
+    "scan_start_end_odom_tf_available": true,
+    "bridge_phase": "READY",
+    "motion_enabled": false,
+    "lift_fault": false,
+    "lift_phase": "idle"
+  },
+  "validation": {
+    "decision_checks": 60,
+    "navigation_launch_checks": 5,
+    "static_route_segments": 23,
+    "static_cargo_scenes": 9,
+    "new_full_hardware_run": false
+  },
+  "scope": "Shared ABCD pickup/navigation behavior; not rack-specific coordinate patches",
+  "evidence": [
+    "pickup_incident_20261124.json",
+    "whole_rack_transit_20261125.json",
+    "planner_footprint_20261125.json"
+  ]
+}

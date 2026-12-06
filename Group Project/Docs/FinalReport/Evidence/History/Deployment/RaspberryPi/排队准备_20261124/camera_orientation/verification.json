@@ -1,0 +1,114 @@
+{
+  "success": true,
+  "counts": {
+    "lift": 375,
+    "chassis": 75,
+    "raw": 102,
+    "compressed": 136,
+    "scanner": 13
+  },
+  "latest": {
+    "lift": {
+      "session_id": "fa7cd53f5dc04120bedfd4de21ca7ff2",
+      "fresh": true,
+      "initialized": true,
+      "busy": false,
+      "estimated_position": "down",
+      "position_verified": false,
+      "reason": "manual_low_assumed",
+      "board": {
+        "boot": 48527745,
+        "id": 1,
+        "phase": "assumed",
+        "target": "down",
+        "estimate": "down",
+        "source": "manual",
+        "complete": false,
+        "verified": false,
+        "fault": false,
+        "pulse_us": 0,
+        "duration_ms": 5000,
+        "error": "none"
+      },
+      "pending": null,
+      "last_result": {
+        "session_id": "fa7cd53f5dc04120bedfd4de21ca7ff2",
+        "boot_id": 48527745,
+        "request_id": 1,
+        "operation": "INIT",
+        "success": true,
+        "reason": "manual_low_assumed",
+        "command_completed": false,
+        "estimated_position": "down",
+        "position_verified": false,
+        "source": "manual"
+      },
+      "results": [
+        {
+          "session_id": "fa7cd53f5dc04120bedfd4de21ca7ff2",
+          "boot_id": 48527745,
+          "request_id": 1,
+          "operation": "INIT",
+          "success": true,
+          "reason": "manual_low_assumed",
+          "command_completed": false,
+          "estimated_position": "down",
+          "position_verified": false,
+          "source": "manual"
+        }
+      ]
+    },
+    "chassis": [
+      {
+        "name": "chassis_bridge",
+        "level": 1,
+        "message": "lift_request",
+        "values": {
+          "phase": "\"READY\"",
+          "motion_enabled": "false",
+          "latched_fault": "\"\"",
+          "reason": "\"lift_request\"",
+          "port": "\"/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0\"",
+          "firmware": "\"DASE7503-PI-KEYS-5 READY\"",
+          "state_age_s": "0.001",
+          "command_age_s": "null",
+          "last_wheel_scaling": "1.0",
+          "rejected_commands": "0",
+          "fault_events": "0",
+          "odometry_published": "false",
+          "lift_supported": "true"
+        }
+      }
+    ],
+    "raw": {
+      "width": 1280,
+      "height": 720,
+      "encoding": "bgr8"
+    },
+    "compressed": {
+      "format": "jpg",
+      "bytes": 257968
+    },
+    "scanner": [
+      {
+        "name": "camera_scan",
+        "level": 0,
+        "message": "no_qr",
+        "values": {
+          "image_age_seconds": "0.048109233999866774",
+          "simulated": "false",
+          "decoder": "wechat_qrcode",
+          "decode_ms": "16.2"
+        }
+      }
+    ]
+  },
+  "age_seconds": {
+    "lift": 0.026241599000059068,
+    "chassis": 0.12457103399992775,
+    "raw": 0.0002719690000958508,
+    "compressed": 0.09734511900001053,
+    "scanner": 0.0478372649999983
+  },
+  "motor_input_publishers": 0
+}

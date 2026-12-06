@@ -1,0 +1,14 @@
+2026-11-23 新板连接检查
+
+USB: CP2102 USB to UART Bridge Controller
+串口: /dev/cu.usbserial-0001
+被动115200波特率监听8秒: 0字节；未据此判定故障。
+随后通过esptool的ROM下载协议查询芯片身份，使用--no-stub、--after no-reset及read-mac。
+结果: ESP32-S3 (QFN56), revision v0.2；40MHz晶振；2MB embedded PSRAM。
+新板MAC: 74:4d:bd:3f:4d:a4
+此前旧板MAC: 80:b5:4e:79:e3:bc
+
+结论: 新板ESP32主芯片能响应ROM读取命令，不只是USB转串口芯片可见。
+未写入Flash，未烧录程序，未发送电机/舵机动作命令，未测试外设或负载。
+结束时工具回报Staying in bootloader；未启动板上未知应用程序。
+舵机标定_20261120目录中的备份属于旧板，不是这块新板的备份。

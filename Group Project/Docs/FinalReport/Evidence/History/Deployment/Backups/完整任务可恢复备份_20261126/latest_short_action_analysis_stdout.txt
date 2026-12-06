@@ -1,0 +1,90 @@
+{
+  "release": "3c245b2f7775e427",
+  "run": "run_20261125T215512_859114Z",
+  "START_to_complete_s": 259.0436940193176,
+  "groups_s": {
+    "HEADING_BEGIN": 4.020663022994995,
+    "NAV_START": 42.368314027786255,
+    "DOCK_BEGIN": 165.05399346351624,
+    "WAIT_QR": 19.229384899139404,
+    "LIFT_REQUEST": 16.46843194961548
+  },
+  "by_leg_s": {
+    "HEADING_BEGIN:start_departure": 4.020663022994995,
+    "NAV_START:transit": 20.15172505378723,
+    "NAV_START:scan_approach": 9.530008792877197,
+    "DOCK_BEGIN:scan_stage": 18.992234230041504,
+    "DOCK_BEGIN:scan_shift": 23.756128072738647,
+    "DOCK_BEGIN:scan": 17.62074065208435,
+    "WAIT_QR:RACKA": 0.18198204040527344,
+    "DOCK_BEGIN:pickup": 38.39287328720093,
+    "LIFT_REQUEST:UP": 8.274999141693115,
+    "NAV_START:drop_approach": 12.686580181121826,
+    "DOCK_BEGIN:drop": 27.90940809249878,
+    "LIFT_REQUEST:DOWN": 8.193432807922363,
+    "DOCK_BEGIN:exit": 18.641872882843018,
+    "DOCK_BEGIN:exit_clear": 13.439962148666382,
+    "WAIT_QR:RACKB": 0.2977440357208252,
+    "WAIT_QR:RACKC": 8.863807916641235,
+    "WAIT_QR:RACKD": 0.18404603004455566,
+    "DOCK_BEGIN:end_scan": 6.300774097442627,
+    "WAIT_QR:END": 9.701804876327515
+  },
+  "other_intervals_s": 11.902906656265259,
+  "dock_telemetry_totals": {
+    "linear_under_3cmps_s": 113.42678332328796,
+    "nearly_still_s": 71.92907786369324,
+    "nearly_still_despite_command_s": 57.870527029037476,
+    "within_3cm_s": 50.397934675216675,
+    "within_3cm_yaw_aligned_s": 42.034053802490234
+  },
+  "method": "Stage timestamps use original event log. Repeated WAIT_QR remains part of the original QR stage. Odometry metrics integrate clipped MCAP intervals. XY terminal metrics exclude four moving-target lidar pickup stages. Near-still is translation <0.01 m/s AND yaw <0.05 rad/s; low translation alone may be useful rotation. Encoder estimates are not ground truth and cannot reveal slip.",
+  "no_code_or_robot_changes": true
+}
+GAPS OVER 0.2s
+A LIFT_REQUEST:UP -> NAV_START:transit 0.464
+A NAV_START:transit -> NAV_START:drop_approach 0.877
+A NAV_START:drop_approach -> DOCK_BEGIN:drop 0.473
+A LIFT_REQUEST:DOWN -> DOCK_BEGIN:exit 0.322
+B LIFT_REQUEST:UP -> NAV_START:transit 0.719
+B NAV_START:transit -> NAV_START:drop_approach 1.171
+B NAV_START:drop_approach -> DOCK_BEGIN:drop 0.551
+B LIFT_REQUEST:DOWN -> DOCK_BEGIN:exit 0.676
+C LIFT_REQUEST:UP -> NAV_START:transit 0.689
+C NAV_START:transit -> NAV_START:drop_approach 0.802
+C NAV_START:drop_approach -> DOCK_BEGIN:drop 0.397
+C LIFT_REQUEST:DOWN -> DOCK_BEGIN:exit 0.362
+C NAV_START:scan_approach -> DOCK_BEGIN:scan_stage 0.298
+D LIFT_REQUEST:UP -> NAV_START:transit 0.56
+D NAV_START:transit -> NAV_START:drop_approach 0.94
+D NAV_START:drop_approach -> DOCK_BEGIN:drop 0.713
+D LIFT_REQUEST:DOWN -> DOCK_BEGIN:exit 0.413
+DOCK STAGES
+A scan_stage 6.17 {'linear_under_3cmps_s': 5.0788, 'nearly_still_s': 3.9746, 'nearly_still_despite_command_s': 2.3287, 'within_3cm_s': 2.0075, 'within_3cm_yaw_aligned_s': 2.0075}
+A scan_shift 4.65 {'nearly_still_s': 1.4645, 'linear_under_3cmps_s': 2.4537, 'nearly_still_despite_command_s': 1.4535, 'within_3cm_s': 0.4049, 'within_3cm_yaw_aligned_s': 0.4049}
+A scan 2.85 {'nearly_still_s': 1.6246, 'linear_under_3cmps_s': 2.0988, 'nearly_still_despite_command_s': 1.5883, 'within_3cm_s': 1.811, 'within_3cm_yaw_aligned_s': 1.811}
+A pickup 11.04 {'nearly_still_s': 5.2737, 'linear_under_3cmps_s': 8.4841, 'nearly_still_despite_command_s': 2.444}
+A drop 6.77 {'nearly_still_s': 3.1925, 'linear_under_3cmps_s': 5.1843, 'nearly_still_despite_command_s': 3.0207, 'within_3cm_s': 2.3486, 'within_3cm_yaw_aligned_s': 2.3486}
+A exit 4.78 {'nearly_still_s': 1.6641, 'linear_under_3cmps_s': 2.7137, 'nearly_still_despite_command_s': 1.1776, 'within_3cm_s': 2.6473, 'within_3cm_yaw_aligned_s': 2.6473}
+A exit_clear 4.89 {'nearly_still_s': 1.1798, 'linear_under_3cmps_s': 2.5868, 'nearly_still_despite_command_s': 1.0318, 'within_3cm_s': 1.3334, 'within_3cm_yaw_aligned_s': 1.3334}
+B scan_stage 4.31 {'within_3cm_s': 4.2802, 'nearly_still_s': 2.36, 'linear_under_3cmps_s': 3.4779, 'nearly_still_despite_command_s': 2.36, 'within_3cm_yaw_aligned_s': 1.2337}
+B scan_shift 4.41 {'nearly_still_s': 0.8088, 'linear_under_3cmps_s': 1.8418, 'nearly_still_despite_command_s': 0.6558, 'within_3cm_s': 0.35, 'within_3cm_yaw_aligned_s': 0.35}
+B scan 5.57 {'linear_under_3cmps_s': 4.499, 'nearly_still_s': 2.7087, 'nearly_still_despite_command_s': 2.5948, 'within_3cm_s': 2.6357, 'within_3cm_yaw_aligned_s': 2.6357}
+B pickup 7.8 {'nearly_still_s': 4.1258, 'linear_under_3cmps_s': 5.1164, 'nearly_still_despite_command_s': 2.5393}
+B drop 7.82 {'nearly_still_s': 4.1151, 'linear_under_3cmps_s': 5.4577, 'nearly_still_despite_command_s': 4.0494, 'within_3cm_s': 2.8735, 'within_3cm_yaw_aligned_s': 2.8735}
+B exit 4.69 {'nearly_still_s': 1.8771, 'linear_under_3cmps_s': 2.9141, 'nearly_still_despite_command_s': 1.5067, 'within_3cm_s': 2.5847, 'within_3cm_yaw_aligned_s': 2.5847}
+B exit_clear 4.61 {'nearly_still_s': 0.7774, 'linear_under_3cmps_s': 2.0059, 'nearly_still_despite_command_s': 0.504, 'within_3cm_s': 0.3584, 'within_3cm_yaw_aligned_s': 0.3584}
+C scan_stage 3.44 {'within_3cm_s': 3.4402, 'linear_under_3cmps_s': 3.0137, 'nearly_still_s': 1.883, 'nearly_still_despite_command_s': 1.4511, 'within_3cm_yaw_aligned_s': 0.5279}
+C scan_shift 5.33 {'nearly_still_s': 1.2272, 'linear_under_3cmps_s': 2.1743, 'nearly_still_despite_command_s': 1.1521, 'within_3cm_s': 2.058, 'within_3cm_yaw_aligned_s': 2.058}
+C scan 3.52 {'nearly_still_s': 1.2591, 'linear_under_3cmps_s': 2.4259, 'nearly_still_despite_command_s': 1.1813, 'within_3cm_s': 0.2864, 'within_3cm_yaw_aligned_s': 0.2864}
+C pickup 11.1 {'nearly_still_s': 6.5356, 'linear_under_3cmps_s': 8.6657, 'nearly_still_despite_command_s': 5.7748}
+C drop 6.85 {'nearly_still_s': 4.3035, 'linear_under_3cmps_s': 5.5458, 'nearly_still_despite_command_s': 4.1946, 'within_3cm_s': 3.4535, 'within_3cm_yaw_aligned_s': 3.4535}
+C exit 4.75 {'nearly_still_s': 1.5763, 'linear_under_3cmps_s': 2.6557, 'within_3cm_s': 2.6184, 'within_3cm_yaw_aligned_s': 2.6184, 'nearly_still_despite_command_s': 1.3658}
+C exit_clear 3.94 {'nearly_still_s': 0.867, 'linear_under_3cmps_s': 1.9055, 'nearly_still_despite_command_s': 0.7155, 'within_3cm_s': 0.3191, 'within_3cm_yaw_aligned_s': 0.3191}
+D scan_stage 5.07 {'nearly_still_s': 3.0306, 'linear_under_3cmps_s': 5.0703, 'nearly_still_despite_command_s': 1.4861, 'within_3cm_s': 4.6394, 'within_3cm_yaw_aligned_s': 2.5897}
+D scan_shift 9.37 {'linear_under_3cmps_s': 5.3164, 'nearly_still_s': 3.0113, 'nearly_still_despite_command_s': 2.812, 'within_3cm_s': 2.2088, 'within_3cm_yaw_aligned_s': 2.2088}
+D scan 5.68 {'linear_under_3cmps_s': 4.274, 'nearly_still_s': 2.137, 'nearly_still_despite_command_s': 2.137, 'within_3cm_s': 2.0851, 'within_3cm_yaw_aligned_s': 2.0851}
+D pickup 8.45 {'nearly_still_s': 4.6533, 'linear_under_3cmps_s': 6.0543, 'nearly_still_despite_command_s': 2.7536}
+D drop 6.47 {'nearly_still_s': 2.797, 'linear_under_3cmps_s': 4.3694, 'nearly_still_despite_command_s': 2.7005, 'within_3cm_s': 1.8104, 'within_3cm_yaw_aligned_s': 1.8104}
+D exit 4.42 {'nearly_still_s': 1.3061, 'linear_under_3cmps_s': 2.3743, 'nearly_still_despite_command_s': 1.2661, 'within_3cm_s': 2.2375, 'within_3cm_yaw_aligned_s': 2.2375}
+END end_scan 6.3 {'linear_under_3cmps_s': 5.6685, 'nearly_still_s': 2.1953, 'nearly_still_despite_command_s': 1.6253, 'within_3cm_s': 1.6058, 'within_3cm_yaw_aligned_s': 1.2504}

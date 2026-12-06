@@ -1,0 +1,7 @@
+仅离线准备，未打开新板串口、未烧录、未发运动指令。
+Sketch uses 294210 bytes (9%) of program storage space. Maximum is 3145728 bytes.
+Global variables use 21936 bytes (6%) of dynamic memory, leaving 305744 bytes for local variables. Maximum is 327680 bytes.
+
+候选应用SHA256：fd11920b909ff3459348cc958841091a55bea7a4a79d2f0f48a81b24a3ed4dba
+源码：Group Project/Software/MotionControl/servo_signal_diagnostic_20261123
+需要断电后拔下舵机三线插头，不能沿用脱机构假设。

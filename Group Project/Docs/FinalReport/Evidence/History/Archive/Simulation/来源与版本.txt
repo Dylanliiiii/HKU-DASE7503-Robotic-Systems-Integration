@@ -1,0 +1,23 @@
+DASE7503 导航与搬运仿真
+整理日期：2026-11-18
+
+小车几何来源：
+D:\Education\HKU\Courses\DASE 7503\Group Project\Materials\car\car_1.STEP
+SHA256：158B5F8FFAEA4C825472F03C500A200671A9EE32F978B7E9479565653D06F14C
+仿真使用该文件转换得到的网格。原始 STEP 保留；可视装配不等同于运动关节定义。
+
+课程要求来源：
+Group Project\Materials\1. DASE7503 Group Project_2026-27_1B.pdf
+Group Project\Materials\2. DASE7503 Group Project_QR Code and Gamefield.pdf
+
+场地尺寸及假设的既有记录：
+Group Project\Gamefield\比赛场地与货架尺寸记录.txt
+
+系统：Ubuntu 24.04 / ROS 2 Jazzy / Gazebo Harmonic。
+具体安装版本见仿真副本 mecanum/navigation/results/software_versions.txt。
+底盘模型保留原有 LICENSE；本次增加的地图、任务程序和配置在 navigation 子目录。
+
+特别说明：
+二维码结果、近距离摄像头对位输入和货架连接采用仿真替代。
+真实摄像头识码、机构受力、ESP32 电机与举升反馈、树莓派部署仍需实物联调。
+一次仿真完成不构成实车验收或正式比赛成绩。

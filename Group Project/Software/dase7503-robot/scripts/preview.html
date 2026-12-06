@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实时预览</title>
+<style>
+:root{color-scheme:light;font-family:Arial,"PingFang SC",sans-serif;color:#222;background:#fff;font-size:14px}
+body{max-width:1480px;margin:0 auto;padding:20px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid #ccc;padding-bottom:12px;margin-bottom:18px}
+h1{font-size:20px;font-weight:600;margin:0}h2{font-size:15px;margin:0 0 14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px}
+.view{position:relative;background:#eee;overflow:hidden;min-height:0}
+.view img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;max-height:calc(100dvh - 180px)}
+.warning{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#ffffffe8;text-align:center;padding:20px}
+.warning[hidden]{display:none}
+.badge{font-size:13px;color:#555}.bad{color:#a11}
+.metrics{display:flex;gap:20px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:#666}
+.metrics b{font-size:12px;font-weight:400;margin-left:6px;color:#333}small{font-size:12px}
+.actions{display:flex;gap:8px;margin-top:14px}
+a,button{display:inline-block;background:#f6f6f6;color:#222;border:1px solid #bbb;border-radius:2px;padding:5px 10px;text-decoration:none;font:inherit;cursor:pointer}
+a:hover,button:hover{background:#eaeaea}
+aside{border-left:1px solid #ddd;padding-left:20px}
+.payload{font-family:ui-monospace,monospace;font-size:18px;overflow-wrap:anywhere;white-space:pre-wrap}
+p{font-size:12px;color:#666;line-height:1.7;margin:12px 0}
+dl{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px 10px;margin:22px 0}
+dt{color:#666}dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:760px){body{padding:12px}main{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid #ddd;padding:16px 0 0}header{align-items:flex-start}.metrics{gap:10px}}
+main.comparing{grid-template-columns:minmax(0,1.4fr) minmax(380px,1fr);align-items:start}
+.compare{min-width:0;border-left:1px solid #ddd;padding-left:20px}
+.compare[hidden],aside[hidden]{display:none}.compare-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.compare-head h2{margin:0}
+table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #ddd;overflow-wrap:anywhere;vertical-align:top}th{font-weight:600;background:#f6f6f6}th:first-child{width:24%}.code-result{font-family:ui-monospace,monospace;font-size:16px;white-space:pre-wrap}.compare-note{font-size:12px;color:#666;margin:10px 0}
+@media(max-width:960px){
+ main.comparing{grid-template-columns:minmax(0,1fr);gap:16px}
+ main.comparing .view img{max-height:34dvh}
+ .compare{border-left:0;border-top:1px solid #ccc;padding:12px 0 0}
+ .compare-head{margin-bottom:8px}th,td{padding:7px 8px}
+}
+</style>
+<header><h1>实时预览</h1><span class="badge" id="state">正在连接</span></header>
+<main><section class="card"><div class="view"><img id="video" src="/stream" alt="实时画面"><div class="warning" id="warning">等待实时画面…</div></div>
+<div class="metrics"><div><small>预览帧率</small><b id="fps">—</b></div><div><small>预览尺寸</small><b>960 × 540</b></div></div>
+<div class="actions"><a href="/snapshot.jpg" download="camera-snapshot.jpg">保存图片</a><button id="reconnect">重新连接</button></div>
+</section>
+<aside class="card" id="single-result"><h2>扫码结果 · WeChat</h2><div class="payload" id="text">暂无结果</div><p id="qrage"></p><dl><dt>类型 / 货架</dt><dd id="kind">—</dd><dt>小组标识</dt><dd id="token">—</dd></dl></aside>
+<section class="compare" id="comparison" hidden>
+<div class="compare-head"><h2>扫码对比</h2><button id="reset-comparison">清零统计</button></div>
+<div class="compare-note" id="comparison-info">正在加载</div>
+<table><thead><tr><th></th><th>OpenCV（原版）</th><th>WeChat QRCode</th></tr></thead><tbody>
+<tr><td>本帧结果</td><td class="code-result" id="opencv-text">—</td><td class="code-result" id="wechat-text">—</td></tr>
+<tr><td>本帧耗时</td><td id="opencv-ms">—</td><td id="wechat-ms">—</td></tr>
+<tr><td>读到 / 采样</td><td id="opencv-hits">—</td><td id="wechat-hits">—</td></tr>
+<tr><td>耗时中位数</td><td id="opencv-median">—</td><td id="wechat-median">—</td></tr>
+<tr><td>耗时 P95</td><td id="opencv-p95">—</td><td id="wechat-p95">—</td></tr>
+</tbody></table></section></main>
+<script>
+const $=id=>document.getElementById(id);let lastSequence=-1,lastProgress=performance.now();
+const labels={no_qr:'画面正常，未识别到二维码',qr_found:'已识别到二维码',camera_stale:'相机画面中断',scanner_stale:'扫码程序无更新',preview_error:'预览处理异常'};
+function renderComparison(c){
+ const enabled=!!(c&&c.enabled);$('comparison').hidden=!enabled;$('single-result').hidden=enabled;document.querySelector('main').classList.toggle('comparing',enabled);if(!enabled)return;
+ $('comparison-info').textContent='同一帧原图 1280 × 720 · 最近 '+c.samples+' 帧'+(c.age===null?' · 等待采样':' · 更新于 '+c.age.toFixed(1)+' 秒前');
+ for(const name of ['opencv','wechat']){const result=c.results&&c.results[name],stats=c.stats[name];
+ $(name+'-text').textContent=result?(result.error?'识别出错':result.texts.join(' / ')||'未读到'):'—';
+ $(name+'-ms').textContent=result?result.ms+' ms':'—';
+ $(name+'-hits').textContent=c.samples?stats.hits+' / '+c.samples+'（'+Math.round(stats.hits/c.samples*100)+'%）':'—';
+ $(name+'-median').textContent=stats.median_ms===null?'—':stats.median_ms+' ms';
+ $(name+'-p95').textContent=stats.p95_ms===null?'—':stats.p95_ms+' ms';
+ }
+}
+$('reset-comparison').onclick=async()=>{const button=$('reset-comparison');button.disabled=true;try{const response=await fetch('/comparison/reset',{method:'POST'});if(!response.ok)throw Error('reset');button.textContent='清零统计'}catch(e){button.textContent='清零失败，重试'}finally{button.disabled=false}};
+$('reconnect').onclick=()=>{$('video').src='/stream?t='+Date.now()};
+$('video').onerror=()=>{$('warning').hidden=false;$('warning').textContent='画面连接断开，请重新连接'};
+async function poll(){try{const r=await fetch('/status',{cache:'no-store',signal:AbortSignal.timeout(2500)});if(!r.ok)throw Error('status');const s=await r.json();renderComparison(s.comparison);if(s.sequence!==lastSequence){lastSequence=s.sequence;lastProgress=performance.now()}const stale=s.image_age===null||s.image_age>3||performance.now()-lastProgress>3500;const healthy=!stale&&['no_qr','qr_found'].includes(s.state);$('state').textContent=s.comparison&&s.comparison.enabled&&healthy?'画面正常':labels[s.state]||s.state;$('state').className='badge '+(healthy?'good':'bad');$('warning').hidden=!stale;$('warning').textContent='画面中断';$('fps').textContent=s.preview_fps+' FPS';if(s.last_qr){const q=s.last_qr;$('text').textContent=q.raw_text;$('qrage').textContent='上次识别：'+s.qr_age.toFixed(1)+' 秒前';$('kind').textContent=q.kind+(q.rack?' / '+q.rack:'');$('token').textContent=q.team_token||'—';}}catch(e){$('state').textContent='连接中断';$('state').className='badge bad';$('warning').hidden=false;$('warning').textContent='连接中断'}finally{setTimeout(poll,500)}}poll();
+</script></html>

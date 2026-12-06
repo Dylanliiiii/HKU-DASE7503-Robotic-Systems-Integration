@@ -1,0 +1,93 @@
+{
+  "run": "run_20261125T232123_751188Z",
+  "source_commit": "4b9d5a184f1b060f446c4ed4d3e9ddcf2054a27a",
+  "source_fingerprints_match": true,
+  "result": "operator_aborted_waiting_for_END",
+  "mission_complete": false,
+  "start_to_end_scan_s": 197.10886979103088,
+  "start_to_first_published_end_s": 224.0266752243042,
+  "start_to_abort_s": 274.0524899959564,
+  "end_observations": [
+    {
+      "received_after_start_s": 224.0266752243042,
+      "image_after_start_s": 223.9428985118866,
+      "decode_transport_delay_s": 0.08377671241760254,
+      "valid": true,
+      "raw_text": "END",
+      "during_search": true,
+      "offset_m": -0.01
+    },
+    {
+      "received_after_start_s": 224.07781672477722,
+      "image_after_start_s": 223.9428985118866,
+      "decode_transport_delay_s": 0.134918212890625,
+      "valid": true,
+      "raw_text": "END",
+      "during_search": true,
+      "offset_m": -0.01
+    },
+    {
+      "received_after_start_s": 224.79308009147644,
+      "image_after_start_s": 224.69269680976868,
+      "decode_transport_delay_s": 0.10038328170776367,
+      "valid": true,
+      "raw_text": "END",
+      "during_search": true,
+      "offset_m": -0.01
+    },
+    {
+      "received_after_start_s": 238.00154829025269,
+      "image_after_start_s": 237.88923501968384,
+      "decode_transport_delay_s": 0.11231327056884766,
+      "valid": true,
+      "raw_text": "END",
+      "during_search": true,
+      "offset_m": 0.0
+    },
+    {
+      "received_after_start_s": 239.18618512153625,
+      "image_after_start_s": 239.0889174938202,
+      "decode_transport_delay_s": 0.09726762771606445,
+      "valid": true,
+      "raw_text": "END",
+      "during_search": true,
+      "offset_m": 0.0
+    },
+    {
+      "received_after_start_s": 239.92283153533936,
+      "image_after_start_s": 239.83872056007385,
+      "decode_transport_delay_s": 0.08411097526550293,
+      "valid": true,
+      "raw_text": "END",
+      "during_search": true,
+      "offset_m": 0.0
+    }
+  ],
+  "stage_totals_s": {
+    "HEADING:start_departure": 4.472265005111694,
+    "NAV:scan_approach": 18.36577820777893,
+    "DOCK:scan_stage": 12.264832973480225,
+    "DOCK:scan_shift": 19.49731206893921,
+    "DOCK:scan": 15.594255208969116,
+    "DOCK:pickup": 23.346925258636475,
+    "LIFT:UP": 8.226601362228394,
+    "NAV:transit": 13.426285743713379,
+    "NAV:drop_approach": 13.787433385848999,
+    "DOCK:drop": 23.8178231716156,
+    "LIFT:DOWN": 8.205642938613892,
+    "DOCK:exit": 13.868916034698486,
+    "DOCK:exit_clear": 12.254671812057495,
+    "DOCK:end_scan": 6.814966917037964
+  },
+  "backup": {
+    "remote_backup": "/home/ray/dase7503_backups/round2_capture_i631o44y",
+    "sha256": "bad5e61ce62e3ea1fd8db08a337a5b4708b1a3497bb8f1237db0e7797c377674",
+    "entries": 1160,
+    "stable": true,
+    "verified_entries": 1160,
+    "run": "run_20261125T232123_751188Z",
+    "result": "operator_aborted_while_waiting_for_END",
+    "source_commit": "4b9d5a184f1b060f446c4ed4d3e9ddcf2054a27a"
+  },
+  "physical_under_180_verified": false
+}

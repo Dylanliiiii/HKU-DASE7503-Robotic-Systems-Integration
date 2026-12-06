@@ -1,0 +1,17 @@
+# Reference only; this file is not loaded by serial.launch.py.
+# Update and verify firmware + host limits together before enabling higher speeds.
+simulation_target:
+  linear_mps: 0.55
+  angular_radps: 0.65
+  wheel_radps: 18.0
+  wheel_radius_m: 0.0325
+  wheel_rim_mps: 0.585
+  chassis_linear_accel_mps2: 0.80
+  chassis_angular_accel_radps2: 1.00
+current_v2_test_contract:
+  firmware_id: DASE7503-PI-KEYS-2 READY
+  input_axis_mps: 0.120
+  input_yaw_radps: 0.700
+  wheel_rim_mps: 0.125
+  turn_arm_m: 0.165
+  note: Software commissioning limits, not a measured motor capability limit.

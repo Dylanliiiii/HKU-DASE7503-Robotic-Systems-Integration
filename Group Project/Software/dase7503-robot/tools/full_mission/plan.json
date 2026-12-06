@@ -1,0 +1,448 @@
+{
+  "mode": "carry",
+  "status": "prepared_offline_not_field_validated",
+  "map": "simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.yaml",
+  "localization_map": "tools/full_mission/maps/localization.yaml",
+  "frame": "map",
+  "localization_map_sha256": {
+    "pgm": "a00ecaf6bddb9dda52f687f63dd6f5ee27dbe33892c3fa5d769a1c06643e3b8d",
+    "yaml": "6a634ce19be171168780fc078c06e53ca9a7b18cf0c5c0718fdb11aa35e81dc3"
+  },
+  "start_pose": [
+    0.0,
+    0.0,
+    0.7853981633974483
+  ],
+  "start_departure_yaw": 0.0,
+  "exit_distance_m": 0.36,
+  "navigation_recovery": {
+    "attempts": 2,
+    "replan_attempts": 2,
+    "distance_m": 0.08,
+    "speed_mps": 0.04,
+    "stalled_seconds": 3.0
+  },
+  "rack_qr_search": {
+    "wait_seconds": 2.0,
+    "offsets_m": [
+      -0.01,
+      -0.02,
+      0.0,
+      0.01,
+      0.02,
+      0.0
+    ],
+    "linear_mps": 0.03
+  },
+  "end_qr_search": {
+    "wait_seconds": 2.0,
+    "offsets_m": [
+      0.02,
+      0.03,
+      0.0,
+      -0.02,
+      -0.03,
+      0.0
+    ],
+    "linear_mps": 0.03
+  },
+  "continuous_transit": true,
+  "end": [
+    1.668456931598,
+    0.219834989655,
+    0.9641912182
+  ],
+  "end_scan_refine": true,
+  "end_from_final_exit": true,
+  "transit_center": [
+    1.2,
+    0.1,
+    0.0
+  ],
+  "racks": [
+    {
+      "rack": "A",
+      "scan_approach": [
+        1.2,
+        0.1,
+        0.0
+      ],
+      "scan_shift": [
+        1.2,
+        0.465,
+        0.0
+      ],
+      "scan": [
+        1.103,
+        0.465,
+        0.0
+      ],
+      "pickup": [
+        1.578,
+        0.465,
+        0.0
+      ],
+      "drop_approach": [
+        2.15,
+        -0.4,
+        0.0
+      ],
+      "drop": [
+        2.45,
+        -0.4,
+        0.0
+      ],
+      "exit": [
+        2.09,
+        -0.4,
+        0.0
+      ],
+      "exit_clear": [
+        2.09,
+        0.1,
+        0.0
+      ],
+      "scan_face": "world_east",
+      "entry": "forward_straight",
+      "exit_direction": "reverse_straight",
+      "scan_path": "align_x_then_sideways",
+      "scan_stage_required": false
+    },
+    {
+      "rack": "B",
+      "scan_approach": [
+        0.361,
+        0.04,
+        0.0
+      ],
+      "scan_shift": [
+        0.361,
+        -0.375,
+        0.0
+      ],
+      "scan": [
+        0.311,
+        -0.375,
+        0.0
+      ],
+      "pickup": [
+        0.866,
+        -0.375,
+        0.0
+      ],
+      "drop_approach": [
+        1.8,
+        -0.4,
+        0.0
+      ],
+      "drop": [
+        2.1,
+        -0.4,
+        0.0
+      ],
+      "exit": [
+        1.74,
+        -0.4,
+        0.0
+      ],
+      "exit_clear": [
+        1.74,
+        0.1,
+        0.0
+      ],
+      "scan_face": "world_east",
+      "entry": "forward_straight",
+      "exit_direction": "reverse_straight",
+      "scan_path": "align_x_then_sideways",
+      "scan_stage_required": true
+    },
+    {
+      "rack": "C",
+      "scan_approach": [
+        0.892,
+        0.1,
+        0.0
+      ],
+      "scan_shift": [
+        0.892,
+        -0.685,
+        0.0
+      ],
+      "scan": [
+        0.847,
+        -0.685,
+        0.0
+      ],
+      "pickup": [
+        1.372,
+        -0.685,
+        0.0
+      ],
+      "drop_approach": [
+        2.3,
+        0.4,
+        0.0
+      ],
+      "drop": [
+        2.45,
+        0.4,
+        0.0
+      ],
+      "exit": [
+        2.09,
+        0.4,
+        0.0
+      ],
+      "exit_clear": [
+        2.09,
+        0.1,
+        0.0
+      ],
+      "scan_face": "world_east",
+      "entry": "forward_straight",
+      "exit_direction": "reverse_straight",
+      "scan_path": "align_x_then_sideways",
+      "scan_stage_required": false
+    },
+    {
+      "rack": "D",
+      "scan_approach": [
+        1.297,
+        0.605,
+        0.0
+      ],
+      "scan": [
+        1.297,
+        0.605,
+        3.141592653589793
+      ],
+      "pickup": [
+        0.772,
+        0.605,
+        3.141592653589793
+      ],
+      "drop_approach": [
+        1.83,
+        0.25,
+        0.0
+      ],
+      "drop": [
+        2.13,
+        0.25,
+        0.0
+      ],
+      "exit": [
+        1.77,
+        0.25,
+        0.0
+      ],
+      "exit_clear": [
+        1.77,
+        0.1,
+        0.0
+      ],
+      "scan_face": "world_west",
+      "entry": "forward_straight",
+      "exit_direction": "forward_straight",
+      "scan_path": "navigate_direct",
+      "delivery_mode": "reverse"
+    }
+  ],
+  "scene": {
+    "racks": {
+      "A": [
+        1.578,
+        0.465,
+        -3.14159265359
+      ],
+      "B": [
+        0.866,
+        -0.375,
+        -3.14159265359
+      ],
+      "C": [
+        1.372,
+        -0.685,
+        -3.14159265359
+      ],
+      "D": [
+        0.772,
+        0.605,
+        -3.14159265359
+      ]
+    },
+    "leg_half_spacing": [
+      0.06125,
+      0.17125
+    ],
+    "leg_width": 0.027499999999999997,
+    "map_leg_half_spacing": [
+      0.07,
+      0.174
+    ],
+    "physical_geometry_measured": true,
+    "map_leg_radius": 0.04,
+    "carried_leg_radius": 0.0275,
+    "rack_half_size": [
+      0.075,
+      0.185
+    ],
+    "transit_rack_margin_m": 0.01,
+    "empty_footprint": [
+      [
+        0.14,
+        0.095
+      ],
+      [
+        0.14,
+        -0.095
+      ],
+      [
+        -0.115,
+        -0.095
+      ],
+      [
+        -0.115,
+        0.095
+      ]
+    ]
+  },
+  "markers": {
+    "start": {
+      "position": [
+        0.24,
+        0.34
+      ],
+      "base_size": 0.12
+    },
+    "end": {
+      "position": [
+        1.96,
+        0.64
+      ],
+      "base_size": 0.12
+    }
+  },
+  "provenance": {
+    "source": "simulation positions with physical START heading and ruler-measured rack sizes",
+    "world_to_map": {
+      "rotation_rad": 3.141592653589793,
+      "translation_m": [
+        2.7,
+        1.0
+      ]
+    },
+    "rack_measurement": {
+      "outer_size_m": [
+        0.37,
+        0.15
+      ],
+      "long_edge_clear_gap_m": 0.315,
+      "inferred_leg_width_m": 0.027499999999999997,
+      "leg_half_spacing_m": [
+        0.06125,
+        0.17125
+      ],
+      "assumption": "Square legs flush with plate corners; short-edge leg width not separately measured",
+      "source": "User ruler measurements 2026-11-25; not inferred from lidar span"
+    },
+    "d_passage_adjustment": {
+      "previous_x_m": 0.466,
+      "adjusted_x_m": 0.446,
+      "status": "Legacy old-face route; current D route approaches the opposite face",
+      "additional_rearward_m": 0.02,
+      "measured_clear_corridor_m": 0.39,
+      "measured_robot_total_length_m": 0.25,
+      "source": "Operator measurements 2026-11-26 and near-contact photos after run_20261125T211908_466303Z",
+      "limitation": "Measurements give available width, not absolute map placement; retain the original footprint. A 3cm adverse map offset can still intersect START in the nominal model. Both physical gaps require field observation."
+    },
+    "source_sha256": {
+      "simulation/navigation/gamefield/mecanum/navigation/photo_assumptions.json": "4e90822763da5528054474b623fc6f9d4e0b2ca82ead8fc5e049fd491c569989",
+      "simulation/navigation/gamefield/mecanum/navigation/sim_rack_mission.py": "ab986ed309e42b24cbf834f28339d83a4ea195dac6638ae5c887588d3a37334f",
+      "simulation/navigation/gamefield/mecanum/navigation/start_simulation.sh": "35c39cb385a8199ada19fc39f83b62fc71c65b122ceb947cdae8fb53ff14d5ce",
+      "simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.yaml": "71a1c88a52ffea742dfdd33c5e27a57ff36cb89d8edcf2df960848933a2101bb",
+      "simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.pgm": "3680b99ca2979314f36dcbfc728c3ee0b2b44909c0a9b766ec060f2888384641"
+    },
+    "end_scan_adjustment": {
+      "original_pose": [
+        1.62,
+        0.15,
+        0.9641912182
+      ],
+      "forward_m": 0.085,
+      "adjusted_pose": [
+        1.668456931598,
+        0.219834989655,
+        0.9641912182
+      ],
+      "source": "2026-11-26 round4: operator confirms yaw is correct but distance too far; move another 5cm forward and search at 2/3cm offsets",
+      "sequence": "After the final D straight exit clears the rack, refine END XY/yaw together; skip final exit_clear/transit/Nav2 detour, then accept a fresh END QR"
+    },
+    "approach_selection": "A/B/C retain east faces; D uses the opposite west face, with QR on both faces confirmed by the operator",
+    "scan_standoff": {
+      "robot_front_to_rack_face_m": 0.31,
+      "per_rack_front_gap_m": {
+        "A": 0.26,
+        "B": 0.34,
+        "C": 0.31,
+        "D": 0.31
+      },
+      "requested_front_gap_range_m": [
+        0.26,
+        0.34
+      ],
+      "base_to_rack_center_m": 0.525,
+      "robot_front_x_m": 0.14,
+      "rack_half_depth_m": 0.075,
+      "basis": "Nominal geometry; head-on pose. Actual distance depends on field layout and localization.",
+      "selection": "A crossing advances 5cm away from D; B crossing backs up 3cm based on field clearance; C/D retain their 31cm nominal nose gap"
+    },
+    "transit_route": {
+      "rack_exterior_margin_m": 0.01,
+      "center": [
+        1.2,
+        0.1,
+        0.0
+      ],
+      "scan_sequence": "A/C align X at final scan standoff then move sideways; B first centres in the aisle; D navigates directly to its opposite scan face",
+      "exit_distance_m": 0.36,
+      "exit_sequence": "ABC reverse 36cm; D carries backwards and exits forwards 36cm along its actual placement heading. No lateral/yaw command before clearing the rack. Final D then refines END directly.",
+      "rationale": "D avoids the START-post gap and retains its pickup heading through both loaded Nav goals. The measured load offset preserves the original rack-centre drop reference. B retains aisle centring beside START. Separate ABC exit_clear retains rack-leg clearance.",
+      "limitation": "The 1cm rack margin is modelled geometry, not a bound on real localization or rack placement error."
+    },
+    "delivery_alignment": {
+      "straight_in_distance_m": {
+        "A": 0.3,
+        "B": 0.3,
+        "C": 0.15,
+        "D": 0.3
+      },
+      "sequence": "Navigate to inner staging position; align heading and lateral position there; translate straight to drop",
+      "evidence": "tools/full_mission/evidence/early_drop_alignment_20261125.json"
+    },
+    "qr_policy": "Read actual START, RACKA_*, RACKB_*, RACKC_*, RACKD_* and END at runtime; no simulated payloads",
+    "round3_scan_routes": {
+      "source": "Operator confirms QR on both rack faces and requests C/D opposite-face evaluation; run_20261125T232123_751188Z timing and static footprint checks.",
+      "ABC": "A/C align X at the final camera standoff then translate sideways; B first centres in the aisle beside START. Round5 changes A standoff and B staging, retaining the pickup centres.",
+      "D": "The opposite-face route completed the physical run 235613. Round4 retains heading pi after pickup, carries backwards through the same aisle, compensates the drop for measured load offset and exits forwards.",
+      "C_opposite_face": "Not selected: the nominal 31cm camera standoff at [1.897,-0.685,pi] intersects the padded footprint of the delivered B rack.",
+      "limitation": "Round3 completed in 188.512 seconds. Round4 reached END scanning in 171.419 seconds but did not read END. Round5 changes need another full physical run."
+    },
+    "round5_field_adjustments": {
+      "source_run": "run_20261126T002012_008216Z",
+      "source": "Operator clearance observations and photos IMG_6943 through IMG_6946",
+      "a_scan_forward_m": 0.05,
+      "b_scan_rearward_m": 0.03,
+      "b_stage_previous_pose": [
+        0.45,
+        0.1,
+        0.0
+      ],
+      "b_stage_selection": "Back staging up 8.9cm and shift aisle Y by -6cm to clear START; then align another 5cm rearward before crossing. Retain precise local staging.",
+      "d_drop_inward_map_x_m": 0.03,
+      "end_additional_forward_m": 0.05,
+      "limitation": "Photos establish direction only. Coordinate shifts and nominal clearances require a new full field test."
+    },
+    "limitation": "Nominal simulation geometry. No real lift, camera or driving result is inferred. No old measured-map goal coordinates are reused."
+  }
+}

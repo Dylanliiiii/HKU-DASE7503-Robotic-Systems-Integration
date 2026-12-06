@@ -1,0 +1,386 @@
+{
+  "run": "run_20261125T211908_466303Z",
+  "complete": true,
+  "QR": [
+    "START",
+    "RACKA_75CS",
+    "RACKB_CSIN",
+    "RACKC_8DSA",
+    "RACKD_VI32",
+    "END"
+  ],
+  "total_START_to_END_s": 250.23744797706604,
+  "up_count": 4,
+  "down_count": 4,
+  "nav_successes": 18,
+  "fault_samples": 1298,
+  "lateral": [
+    {
+      "rack": "A",
+      "leg": "scan_shift",
+      "duration_s": 4.359645843505859,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.27242050179573607,
+      "speed_max_mps": 0.2877978891513973,
+      "stop_speed_mps": 0.0,
+      "terminal_position_error_m": 0.007645319999030717,
+      "terminal_yaw_error_deg": -0.16921062619785524,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.0,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.04897052433671119,
+      "initial_forward_error_m": 0.056566152325134705,
+      "max_yaw_error_deg": 2.470346989834232,
+      "phases": [
+        "align",
+        "translate",
+        "braking_at_target",
+        "complete"
+      ]
+    },
+    {
+      "rack": "A",
+      "leg": "exit_clear",
+      "duration_s": 4.792750120162964,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.30311389727345595,
+      "speed_max_mps": 0.32176175192213263,
+      "stop_speed_mps": 0.006800735254367722,
+      "terminal_position_error_m": 0.008580330621738989,
+      "terminal_yaw_error_deg": 1.219428526762649,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.21211864573917755,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.03164612671591072,
+      "initial_forward_error_m": 0.040172903995538994,
+      "max_yaw_error_deg": 2.412610344944474,
+      "phases": [
+        "align",
+        "translate",
+        "braking_at_target",
+        "complete"
+      ]
+    },
+    {
+      "rack": "B",
+      "leg": "scan_shift",
+      "duration_s": 5.003330945968628,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.33090878652583405,
+      "speed_max_mps": 0.3346210543286241,
+      "stop_speed_mps": 0.006020797289396147,
+      "terminal_position_error_m": 0.006090112234984299,
+      "terminal_yaw_error_deg": -1.3674564642171543,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.4325922423993202,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.027174862090985193,
+      "initial_forward_error_m": -0.03318058948560862,
+      "max_yaw_error_deg": 1.820043535782851,
+      "phases": [
+        "align",
+        "translate",
+        "braking_at_target",
+        "complete"
+      ]
+    },
+    {
+      "rack": "B",
+      "leg": "exit_clear",
+      "duration_s": 4.467128038406372,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.3210344442102726,
+      "speed_max_mps": 0.3370534082308025,
+      "stop_speed_mps": 0.0,
+      "terminal_position_error_m": 0.01152579414204005,
+      "terminal_yaw_error_deg": 0.15054146875742488,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.6601352659179122,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.03340740379423358,
+      "initial_forward_error_m": 0.044129102636909556,
+      "max_yaw_error_deg": 1.5482687414846992,
+      "phases": [
+        "align",
+        "translate",
+        "braking_at_target",
+        "complete"
+      ]
+    },
+    {
+      "rack": "C",
+      "leg": "scan_shift",
+      "duration_s": 5.573127031326294,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.34480309001289094,
+      "speed_max_mps": 0.34652308725393755,
+      "stop_speed_mps": 0.01983053201505194,
+      "terminal_position_error_m": 0.011404168131730763,
+      "terminal_yaw_error_deg": 0.5235199708431804,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.0,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.009568370182864133,
+      "initial_forward_error_m": -0.013695147614460335,
+      "max_yaw_error_deg": 1.3757926981159125,
+      "phases": [
+        "align",
+        "translate",
+        "complete"
+      ]
+    },
+    {
+      "rack": "C",
+      "leg": "exit_clear",
+      "duration_s": 3.8422930240631104,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.21812039689419227,
+      "speed_max_mps": 0.2330434508841645,
+      "stop_speed_mps": 0.010776131031126152,
+      "terminal_position_error_m": 0.007645742623719062,
+      "terminal_yaw_error_deg": -1.109528911347594,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.9861278867303153,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.02435720765551886,
+      "initial_forward_error_m": 0.029986482151509092,
+      "max_yaw_error_deg": 3.3424834568021455,
+      "phases": [
+        "align",
+        "translate",
+        "braking_at_target",
+        "complete"
+      ]
+    },
+    {
+      "rack": "D",
+      "leg": "scan_shift",
+      "duration_s": 9.403479099273682,
+      "limit_mps": 0.12,
+      "speed_p95_mps": 0.12835578693232721,
+      "speed_max_mps": 0.14450778525740404,
+      "stop_speed_mps": 0.011559628021696891,
+      "terminal_position_error_m": 0.00713242235036074,
+      "terminal_yaw_error_deg": -0.8259119186127724,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 1.7163794168448163,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.03872061135233415,
+      "initial_forward_error_m": -0.027474379164425383,
+      "max_yaw_error_deg": 0.8770482822491363,
+      "phases": [
+        "align_before_sideways",
+        "sideways",
+        "complete"
+      ]
+    },
+    {
+      "rack": "D",
+      "leg": "exit_clear",
+      "duration_s": 3.817351818084717,
+      "limit_mps": 0.35,
+      "speed_p95_mps": 0.16283351906732513,
+      "speed_max_mps": 0.16850408006929685,
+      "stop_speed_mps": 0.009219544457292887,
+      "terminal_position_error_m": 0.005387995078425869,
+      "terminal_yaw_error_deg": -0.8552042939317079,
+      "sideways_target_overshoot_m": 0.0,
+      "reverse_motion_mm_above_zero_including_noise": 0.0,
+      "velocity_direction_changes_above_003": 0,
+      "max_forward_deviation_from_start_m": 0.03249941415188327,
+      "initial_forward_error_m": 0.036597322263406395,
+      "max_yaw_error_deg": 0.8552042939317016,
+      "phases": [
+        "align",
+        "translate",
+        "braking_at_target",
+        "complete"
+      ]
+    }
+  ],
+  "D": {
+    "goal": [
+      0.466,
+      0.1,
+      0.0
+    ],
+    "start": 1795641757.974469,
+    "end": 1795641763.101755,
+    "duration_s": 5.127285957336426,
+    "fine_event": {
+      "event": "NAV_FINE_TRANSLATION",
+      "timestamp": "2026-11-25T21:22:38.739040+00:00",
+      "rehearsal": false,
+      "leg": "scan_approach",
+      "distance_m": 0.6981022255096937,
+      "entry_distance_m": 0.8,
+      "approach_policy": "boundary",
+      "axis_limit_mps": 0.12,
+      "previous": {
+        "FollowPath.min_vel_x": -0.7,
+        "FollowPath.max_vel_x": 0.7,
+        "FollowPath.min_vel_y": -0.7,
+        "FollowPath.max_vel_y": 0.7
+      }
+    },
+    "speed_at_fine_log_mps": 0.27404014304477364,
+    "nav_arrival_map_pose": [
+      0.48337779338133463,
+      0.0647704212896299,
+      -0.2620431805026957
+    ],
+    "nav_arrival_speed_mps": 0.050310287218420846,
+    "after_centring_map_pose": [
+      0.4979681806241478,
+      0.10904448408960554,
+      -0.008158101508071613
+    ],
+    "after_centring_speed_mps": 0.006041522986797286,
+    "min_map_x_through_centring": 0.4828235068952562,
+    "first_at_0.5m": {
+      "t": 1795641759.1726692,
+      "dt": 1.1982002258300781,
+      "map_pose": [
+        0.9588103674057774,
+        0.12585037381656028,
+        -0.10128699348907577
+      ],
+      "distance_m": 0.4934878925050474,
+      "speed_mps": 0.3038420642373271,
+      "vx": -0.29200000000000004,
+      "vy": -0.08400000000000002,
+      "command": [
+        -0.1862448984051221,
+        -0.15340267808578376,
+        0.0020244356267030555
+      ]
+    },
+    "first_at_0.3m": {
+      "t": 1795641760.718752,
+      "dt": 2.7442829608917236,
+      "map_pose": [
+        0.7393923448779813,
+        0.012174311269577243,
+        -0.09305184340091144
+      ],
+      "distance_m": 0.28715279180055725,
+      "speed_mps": 0.1396611971880522,
+      "vx": -0.1275,
+      "vy": -0.05699999999999999,
+      "command": [
+        -0.12,
+        -0.04800000000000001,
+        -0.10627705627705591
+      ]
+    },
+    "first_at_0.2m": {
+      "t": 1795641761.4695027,
+      "dt": 3.4950337409973145,
+      "map_pose": [
+        0.6369975602877991,
+        0.004779760087682106,
+        -0.16193877075790009
+      ],
+      "distance_m": 0.1957218938017381,
+      "speed_mps": 0.12173844914405638,
+      "vx": -0.12,
+      "vy": -0.020500000000000004,
+      "command": [
+        -0.12,
+        -6.938893903907228e-18,
+        0.0
+      ]
+    },
+    "first_at_0.1m": {
+      "t": 1795641762.476106,
+      "dt": 4.501636981964111,
+      "map_pose": [
+        0.5349976838558675,
+        0.036051171330795995,
+        -0.18522857908575596
+      ],
+      "distance_m": 0.09407514584435918,
+      "speed_mps": 0.11928170438084794,
+      "vx": -0.11925,
+      "vy": 0.0027499999999999955,
+      "command": [
+        -0.12,
+        0.052461913768323695,
+        0.06709956709956724
+      ]
+    }
+  },
+  "last_bridge": [
+    1795641834.821455,
+    {
+      "operator_control": true,
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "disabled",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.024,
+      "command_age_s": null,
+      "last_wheel_scaling": 1.0,
+      "rejected_commands": 0,
+      "fault_events": 1,
+      "odometry_published": false,
+      "lift_supported": true
+    }
+  ],
+  "last_wheels": [
+    1795641834.9245346,
+    {
+      "battery_mv": 7032,
+      "active": false,
+      "fault": false,
+      "command": [
+        0,
+        0,
+        0
+      ],
+      "target_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "speed_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s1_gpio_level": 0,
+      "encoder_counts": [
+        12371,
+        8719,
+        10517,
+        15599
+      ],
+      "boot_id": 3767517648,
+      "drive_fault": false,
+      "received_ros_ns": 1795641834921966928,
+      "received_monotonic_ns": 2749949233747,
+      "wheel_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "wheel_speed_mps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physical_wheel_mapping_verified": false,
+      "board_sample_timestamp_available": false
+    }
+  ],
+  "limitations": [
+    "Encoder-derived motion may not reveal wheel slip. Map poses use most recent map->odom by bag arrival time; not external ground truth.",
+    "Lateral forward correction is intentional if starting forward error exists. One run does not establish repeatability."
+  ]
+}

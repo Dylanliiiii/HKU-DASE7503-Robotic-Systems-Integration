@@ -1,0 +1,6 @@
+{
+  "START_model_min_m": 0.03623328433108211,
+  "D_model_min_m": 0.5450654182857864,
+  "samples": 9,
+  "limitation": "Nominal footprints and AMCL, 0.5 second sampling; not externally measured clearance. Actual field trial passed by operator observation."
+}

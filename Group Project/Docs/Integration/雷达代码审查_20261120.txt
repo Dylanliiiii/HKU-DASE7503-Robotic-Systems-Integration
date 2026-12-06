@@ -1,0 +1,96 @@
+网络恢复后复查与位置修改（2026-11-20）
+团队 GitHub 再次读取成功，main 提交仍为 7c64110ed20351c58bd0f8cb0e2a17dc38146ebb，
+雷达/导航文件的上游 SHA 均未变化。厂商驱动链接通过 GitHub API 和网页复查仍返回 404。
+
+按用户指定，以当前本地仿真 mission_robot.urdf 的 scan_joint 为准，已修改团队仓库中
+navigation/dase7503_nav/launch/navigation.launch.py 和 slam.launch.py 的默认值：
+xyz=(0.1209, 0, 0.03875) m，rpy=(0,0,0)，父帧 base_link，实车子帧 laser。
+仿真子帧为 scan_link；沿用实车 laser 名称，仅对齐安装外参。
+base_link 在轮轴中点；扫描平面距地 0.07125 m，不应把距地高度直接填入 laser_z。
+现有 Deployment/RaspberryPi/导航配置_新车_20261120 中 robot_geometry.yaml 已一致。
+本次未改动仿真模型、旧归档或树莓派现场文件，也未推送 GitHub。
+
+已验证两个 launch 的 Python 语法、位置/旋转默认值与 URDF 一致、TF 帧名正确，
+并核对仿真滤波 SCAN_ORIGIN 与当前部署参数一致；其余 5 个原始文件 SHA 校验通过。
+没有进行 ROS 运行、硬件扫描或整车测试。上游旧版的其他导航问题仍未因位置修改而解决。
+校验清单现在明确区分上游原始哈希与本地修改文件。
+
+以下是首次同步时的审查快照；其中“原始文件未修改”“默认位置 (0,0,0.15)”及
+“与旧归档完全相同”描述的是修改前的上游内容，不代表本地修改后的两个 launch。
+
+雷达代码同步与适配审查 — 2026-11-20
+
+结论
+同学上传的是 MS200 接入说明和 ROS 2 导航配置，不含雷达驱动源码、扫描录包、
+实测地图或进架对准算法。/scan 与 laser 接口能沿用到当前项目。
+本次同步完成，但不代表已接通真实雷达或验证整车效果。
+
+来源与保存位置
+来源：https://github.com/ig1a/dase7503-robot
+分支：main
+提交：7c64110ed20351c58bd0f8cb0e2a17dc38146ebb
+原始雷达说明：Software/dase7503-robot/lidar/README.md
+原始导航配置：Software/dase7503-robot/navigation/dase7503_nav/
+校验清单：Software/dase7503-robot/lidar/upstream_manifest.json
+共 9 个上游原始文件，逐文件 Git blob SHA-1 校验通过。
+保留本地原有修改；没有执行 git pull、覆盖新车配置、推送 GitHub 或操作树莓派。
+
+与当前项目的关系
+新同步的 navigation/dase7503_nav 中 8 个文件与
+Deployment/RaspberryPi/Archive/设备盘点_20261120/dase7503_nav 完全相同
+（比较时允许 CRLF/LF 差异）。因此这不是比今天新车配置更新的实现。
+
+实车继续以这个版本为准：
+Deployment/RaspberryPi/导航配置_新车_20261120/dase7503_nav
+不要把两个同名 dase7503_nav 包放进同一 colcon 源码搜索路径。
+团队仓库新同步的 navigation/ 目录用于上游参考；构建团队扫码工作区时在 ros_ws 中构建。
+
+关键差异
+1. 上游 AMCL 用 DifferentialMotionModel；当前新车用 OmniMotionModel。
+   上游 DWB max_vel_y=0、acc_lim_y=0，平滑器 y 限速也是 0，不能实现当前麦轮横移。
+2. 上游雷达 TF 为 (0,0,0.15) m；新车为 (0.1209,0,0.03875) m，相对四轮轴心中点。
+   雷达扫描平面距地约 0.07125 m，取自 CAD；真实光学平面、朝向仍需核对。
+3. 上游轮廓是 0.30×0.30 m 方形；当前使用新车空载多边形及承载轮廓。
+4. 上游要求底盘直接收 /cmd_vel；当前运控 v2 是 USB 串口文本协议。
+   应继续用现有链路：
+   Nav2 → velocity_smoother → velocity_guard → collision_monitor
+        → /navigation/cmd_vel_candidate → dase7503_chassis_bridge → ESP32。
+5. 上游 navigation.launch.py 只包含 Nav2 的 navigation_launch.py，
+   没有包含 localization_launch.py，也没有自行启动 map_server/AMCL；
+   单独按上游说明启动，不能完成其宣称的地图定位链路。
+   当前新车版已显式启动 map_server、AMCL 及对应 lifecycle manager。
+6. 上游 map/ 只有说明，没有实际地图；SLAM 配置含 /home/ubuntu/... 的占位路径。
+   上游 SLAM 直接启动节点，没有显式管理生命周期；需在目标 Jazzy 版本核对激活状态。
+   当前新车版使用 slam_toolbox 官方 online_async_launch.py。
+7. 上游没有进出货架精确对准、轮速里程计或举升联动实现。
+
+驱动依赖核对
+上游声明引用：https://github.com/YahboomTechnology/MS200Lidar
+本次 GitHub 插件和网页读取均返回 404；不能把此地址当成已可下载的驱动。
+厂商资料入口：https://www.yahboom.net/study/MS200
+厂商准备教程：
+https://www.yahboom.net/public/upload/upload-html/1701163653/1.Preparation.html
+厂商教程提及源码目录 oradar_ros-dev-ros2，ROS 包启动名为 oradar_lidar。
+应取得与实物版本匹配的 ROS2 源码包，检查 package.xml、launch、串口参数及许可，
+再在树莓派 Jazzy 工作区实际编译。不要仅凭目录名猜包名或声称兼容已验证。
+本次未下载未经确认的第三方驱动替代品。
+
+真实效果如何验收
+先让传感器链路独立工作，再接当前导航配置：
+- 用实际驱动发布 /scan，核对 sensor_msgs/msg/LaserScan、frame_id=laser、
+  时间戳、QoS、range_min/range_max、扫描频率与无效点比例。
+- RViz 中用已知距离的前/左障碍检查距离、朝向、镜像和车体遮挡。
+- 全链 TF 应为 map→odom→base_link→laser；静态雷达 TF 只保留一个发布者。
+- 必须有真实 /odom 和 odom→base_link，当前 v2 串口 STATE 不是完整里程计。
+- 以当前新车配置验证建图、初始位姿与定位，再验证墙边、窄通道、
+  空载/载货和进架时的扫描遮挡。用真实扫描估计对准误差和停车距离。
+- 仿真 89.736 s 记录不能替代实车雷达验收；当前上传文件不足以证明能满足 90 s。
+
+验证范围
+通过：9 个原始文件内容校验、2 个 Python launch 语法检查、package.xml 解析、
+与旧归档的逐文件对比、与当前新车参数和 launch 的静态审查。
+本机未找到 ros2/colcon，未做 ROS 构建、节点启动或硬件测试。
+没有实际雷达扫描数据，故不对定位精度、可用距离、扫描频率或整车完成时间作实测结论。
+
+Nav2 launch 核对来源：
+https://raw.githubusercontent.com/ros-navigation/navigation2/jazzy/nav2_bringup/launch/navigation_launch.py

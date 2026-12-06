@@ -1,0 +1,33 @@
+[INFO] [1795659085.001488768] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795659085.005656046] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1795659085.747310582] [rosbag2_recorder]: Starting recording to '/home/ray/dase7503_data/full_mission/run_20261126T021058_809019Z/telemetry'
+[INFO] [1795659085.955509730] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1795659085.963664193] [rosbag2_recorder]: Subscribed to topic '/scan'
+[INFO] [1795659085.977044341] [rosbag2_recorder]: Subscribed to topic '/perception/qr_status'
+[INFO] [1795659085.985898175] [rosbag2_recorder]: Subscribed to topic '/plan'
+[INFO] [1795659086.010432138] [rosbag2_recorder]: Subscribed to topic '/perception/qr'
+[INFO] [1795659086.033034897] [rosbag2_recorder]: Subscribed to topic '/global_costmap/published_footprint'
+[INFO] [1795659086.044526304] [rosbag2_recorder]: Subscribed to topic '/global_costmap/costmap'
+[INFO] [1795659086.112544249] [rosbag2_recorder]: Subscribed to topic '/amcl_pose'
+[INFO] [1795659086.112895434] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795659086.121345397] [rosbag2_recorder]: Recording...
+[INFO] [1795659086.122143693] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1795659086.705292989] [rosbag2_recorder]: Subscribed to topic '/mission/cmd_vel'
+[INFO] [1795659086.751116304] [rosbag2_recorder]: Subscribed to topic '/local_costmap/costmap'
+[INFO] [1795659086.760290434] [rosbag2_recorder]: Subscribed to topic '/local_costmap/published_footprint'
+[INFO] [1795659087.794016840] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1795659088.454635507] [rosbag2_recorder]: Subscribed to topic '/chassis/status'
+[INFO] [1795659088.508058099] [rosbag2_recorder]: Subscribed to topic '/chassis/command_sent'
+[INFO] [1795659088.517331784] [rosbag2_recorder]: Subscribed to topic '/chassis/state'
+[INFO] [1795659088.550958303] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1795659088.782330062] [rosbag2_recorder]: Subscribed to topic '/scan_navigation'
+[INFO] [1795659088.945714895] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1795659089.270847247] [rosbag2_recorder]: Subscribed to topic '/navigation_map'
+[INFO] [1795659089.274869173] [rosbag2_recorder]: Subscribed to topic '/mission/cargo_state'
+[INFO] [1795659089.300237988] [rosbag2_recorder]: Subscribed to topic '/localization_map'
+[INFO] [1795659089.300342543] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1795659089.300361543] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1795659275.941512339] [rosbag2_recorder]: Pausing recording.
+[INFO] [1795659275.941635136] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795659275.987982284] [rosbag2_recorder]: Recording stopped
+[INFO] [1795659276.270479617] [rosbag2_recorder]: Event publisher thread: Exited

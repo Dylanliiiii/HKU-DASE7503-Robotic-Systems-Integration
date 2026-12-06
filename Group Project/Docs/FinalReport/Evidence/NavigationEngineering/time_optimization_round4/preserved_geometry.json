@@ -1,0 +1,12 @@
+{
+  "abc_plan_unchanged": true,
+  "scene_and_start_end_unchanged": true,
+  "d_reference_poses_unchanged": true,
+  "files_unchanged": [
+    "tools/full_mission/maps/localization.pgm",
+    "tools/full_mission/maps/localization.yaml",
+    "navigation/dase7503_nav/config/speed_profiles.yaml",
+    "ros_ws/src/camera_scan/camera_scan/decoder.py",
+    "ros_ws/src/camera_scan/camera_scan/image_scanner.py"
+  ]
+}

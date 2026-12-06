@@ -1,0 +1,35 @@
+# /etc/systemd/system/dase7503-camera.service
+[Unit]
+Description=DASE7503 real camera + QR scan
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ray
+WorkingDirectory=/home/ray
+Environment=HOME=/home/ray
+ExecStart=/home/ray/start_camera.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/dase7503-foxglove.service
+[Unit]
+Description=DASE7503 Foxglove WebSocket bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ray
+WorkingDirectory=/home/ray
+Environment=HOME=/home/ray
+ExecStart=/home/ray/start_foxglove.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

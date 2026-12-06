@@ -1,0 +1,465 @@
+diff --git a/docs/full_mission.md b/docs/full_mission.md
+index da7b9a6..e90ab8d 100644
+--- a/docs/full_mission.md
++++ b/docs/full_mission.md
+@@ -2,6 +2,19 @@
+ 
+ 此入口用于 START → A → B → C → D → END 的完整任务：在每架前读取实际二维码，对准并直线进架，抬升，搬运到交付位，下降，直线离架。无需提前知道四架二维码的后四位。每架按字母匹配并保存现场完整码值。
+ 
++## 2026-11-26 第五轮实测后的参数微调
++
++本轮依据 `run_20261126T010039_245259Z` 完成记录和操作者反馈，保持第五轮动作顺序，调整以下参数：
++
++- A 横移/扫码线从 map x=1.103 移至 1.123 m，再向 A 靠近 2 cm；名义车头距架面由 26 cm 变为 24 cm。实际进架仍依据雷达架腿对位，取架中心保持。
++- D 放置参考点从 `[2.13,.25,0]` 移至 `[2.16,.25,0]`，再向绿色终点区域内部移动 3 cm；预备点和名义退出点同步内移。保留实际载荷偏置补偿和下降后沿实际朝向退出 36 cm。
++- efficient 空载侧移上限 `.55→.65 m/s`，其他空载局部短移 `.30→.40 m/s`，D 扫码前开阔处转向 `1.60→1.80 rad/s`。普通局部转向 `.90`、END 转向 `1.40`、全局导航 `.70 m/s / 1.60 rad/s` 保持；进架、载货对位、退架和扫码搜索保留各自限值。
++- `commissioning.d_scan_angular` 经运行入口单独传给 D 前转向，避免被普通导航的 1.60 上限截断。v5 串口发送及反馈解析上限同步为 1.80；配套底盘固件需要支持 1800 mrad/s。低速 validation 未配置该覆盖项，继续使用自身的 0.40 rad/s 上限。
++
++本轮生成新候选目录并保留第五轮实测版本，完整运行仍由操作者执行 `prepare` / `run`。新参数的实际效果需要下一次现场确认。
++
++验证边界：206 项决策和 79 项桥接测试、40 段名义路径检查通过。D 内移 3 cm 后，最近三轮货架布局在 ±2 cm 地图偏差场景下通过放置、退出、END 精调及搜索检查；扩展到向内 +3 cm 偏差并叠加较大载荷偏置时，有 27/216 个放置场景碰到占据栅格的外扩轮廓。保留用户要求的内移量及原碰撞余量，没有把该偏差检查记作全通过。下次实测重点观察 D 放置时与已交付 C 架的间距。
++
+ ## 2026-11-26 第五轮时间与间隙优化（本工作副本）
+ 
+ 当前独立副本是 `mission-under-180s`。以下各节保留早期版本记录；第五轮以生成的 `tools/full_mission/plan.json` 和 `evidence/time_optimization_round5/` 为准。
+diff --git a/navigation/dase7503_nav/config/speed_profiles.yaml b/navigation/dase7503_nav/config/speed_profiles.yaml
+index ae2b2f1..53bc3cc 100644
+--- a/navigation/dase7503_nav/config/speed_profiles.yaml
++++ b/navigation/dase7503_nav/config/speed_profiles.yaml
+@@ -2,6 +2,7 @@
+ commissioning:
+   linear: 0.70
+   angular: 1.60
++  d_scan_angular: 1.80  # Empty D scan turn only; ordinary Nav2 stays at 1.60
+   linear_accel: 0.60
+   angular_accel: 0.80
+   trajectory_time: 1.0  # Real DWB replay: avoid early slowing on 0.4–0.8 m legs
+diff --git a/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py b/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
+index b15d5eb..d50f89a 100644
+--- a/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
++++ b/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
+@@ -5,7 +5,7 @@ import math
+ IDENTITY='DASE7503-PI-KEYS-2 READY'
+ AXIS_LIMIT=0.120
+ YAW_LIMIT=0.700
+-YAW_LIMITS={2:0.700,4:0.700,5:1.600}
++YAW_LIMITS={2:0.700,4:0.700,5:1.800}
+ WHEEL_LIMIT_MM_S=125.0
+ TURN_ARM_M=0.165
+ 
+@@ -80,7 +80,7 @@ def parse_state(line,firmware_version=2):
+         raise ValueError('invalid_state_flags')
+     command=vector('cmd',3,int)
+     limit={4: 250, 5: 700}.get(firmware_version, 120)
+-    yaw_limit={4: 700, 5: 1600}.get(firmware_version, 700)
++    yaw_limit={4: 700, 5: 1800}.get(firmware_version, 700)
+     if (abs(command[0])>limit or abs(command[1])>limit or abs(command[2])>yaw_limit
+             or (firmware_version in (4,5) and math.hypot(*command[:2])>limit+1e-9)):
+         raise ValueError('unexpected_v2_command_feedback')
+diff --git a/ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py b/ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py
+index 4170cff..aa75bbf 100644
+--- a/ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py
++++ b/ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py
+@@ -6,10 +6,10 @@ class SpeedLimitsTest(unittest.TestCase):
+         for sign in (-1,1):
+             self.assertEqual(encode_velocity(sign*.70, 0, 0, 5), ((sign*700, 0, 0),1.))
+             self.assertEqual(encode_velocity(0, sign*.70, 0, 5), ((0, sign*700, 0),1.))
+-            self.assertEqual(encode_velocity(0, 0, sign*1.6, 5), ((0, 0, sign*1600),1.))
++            self.assertEqual(encode_velocity(0, 0, sign*1.8, 5), ((0, 0, sign*1800),1.))
+ 
+     def test_v5_rejects_above_manual_limits(self):
+-        for values in ((.701, 0, 0, 5), (0, 0, 1.701, 5), (.50, .50, 0, 5)):
++        for values in ((.701, 0, 0, 5), (0, 0, 1.801, 5), (.50, .50, 0, 5)):
+             with self.assertRaises(ValueError):
+                 encode_velocity(*values)
+ 
+@@ -29,10 +29,10 @@ class SpeedLimitsTest(unittest.TestCase):
+             self.assertLessEqual(max(map(abs,wheels_mm_s(wire))),1000.)
+ 
+     def test_feedback_accepts_new_boundaries_but_rejects_excess(self):
+-        for command in ('700,0,0','0,-700,0','0,0,1600','0,0,-1600'):
++        for command in ('700,0,0','0,-700,0','0,0,1800','0,0,-1800'):
+             state=parse_state(f'STATE mv=7400 active=1 fault=0 cmd={command} t=0,0,0,0 speed=0,0,0,0 s1=0',5)
+             self.assertEqual(state.command,tuple(map(int,command.split(','))))
+-        for command in ('701,0,0','0,0,1601','500,500,0'):
++        for command in ('701,0,0','0,0,1801','500,500,0'):
+             with self.assertRaises(ValueError):
+                 parse_state(f'STATE mv=7400 active=1 fault=0 cmd={command} t=0,0,0,0 speed=0,0,0,0 s1=0',5)
+ 
+diff --git a/ros_ws/src/decision/decision/mission.py b/ros_ws/src/decision/decision/mission.py
+index 4e08465..07427a5 100644
+--- a/ros_ws/src/decision/decision/mission.py
++++ b/ros_ws/src/decision/decision/mission.py
+@@ -1290,13 +1290,16 @@ class Mission(Node):
+             faster_empty = empty and motion_profile == 'efficient'
+             # Higher limits only for empty local travel. Rack pickup, loaded docking,
+             # straight rack exits and QR adjustment retain their own limits.
+-            linear = ((.55 if faster_empty else .35) if lateral_transit else
+-                      .30 if faster_empty else .22)
+-            angular = ((1.60 if leg=='scan' else 1.40) if open_space else .90) if faster_empty else .55
++            linear = ((.65 if faster_empty else .35) if lateral_transit else
++                      .40 if faster_empty else .22)
++            angular = ((1.80 if leg=='scan' else 1.40) if open_space else .90) if faster_empty else .55
++            angular_limit = self.args.angular_speed
++            if faster_empty and open_space and leg == 'scan':
++                angular_limit = getattr(self.args, 'd_scan_angular_speed', None) or angular_limit
+             controller_type = (OpenSpaceDock if open_space and faster_empty else
+                                SidewaysDock if sideways else StraightDock)
+             controller = controller_type(target,min(self.args.linear_speed,linear),
+-                                         min(self.args.angular_speed,angular),motion_profile=motion_profile)
++                                         min(angular_limit,angular),motion_profile=motion_profile)
+         self.event('DOCK_BEGIN', leg=leg, target_map=waypoint, target_odom=target,
+                    source='actual_drop_heading' if leg=='exit' else 'wheel_odometry',
+                    linear=controller.linear, angular=0. if leg=='exit' else controller.angular,
+@@ -1600,6 +1603,8 @@ def main():
+     parser.add_argument('--feedback-retries', type=int, default=2, help='Stopped recovery attempts per navigation or QR stage.')
+     parser.add_argument('--linear-speed', type=float, default=.30, help='Current profile translation speed for docking.')
+     parser.add_argument('--angular-speed', type=float, default=1.20, help='Current profile yaw speed for docking.')
++    parser.add_argument('--d-scan-angular-speed', type=float, default=None,
++                        help='Empty D scan turn ceiling; defaults to --angular-speed. Other turns keep their existing limits.')
+     parser.add_argument('--motion-profile', choices=['baseline', 'efficient'], default='baseline',
+                         help='Short-move approach curve; efficient retains baseline braking limits and arrival checks.')
+     parser.add_argument('--laser-x', type=float, default=.1209)
+@@ -1613,6 +1618,9 @@ def main():
+     parser.add_argument('--position-tolerance', type=float, default=.04)
+     parser.add_argument('--yaw-tolerance', type=float, default=.12)
+     args = parser.parse_args()
++    if args.d_scan_angular_speed is not None and not (
++            math.isfinite(args.d_scan_angular_speed) and 0 < args.d_scan_angular_speed <= 1.8):
++        parser.error('D scan angular speed must be positive, finite and at most 1.8 rad/s.')
+     if args.scan_time_order is None:
+         args.scan_time_order = 'forward' if args.rehearsal else 'reverse'
+     if args.nav_timeout is None:args.nav_timeout = 0. if args.operator_control else 180.
+diff --git a/ros_ws/src/decision/test/test_navigation_recovery.py b/ros_ws/src/decision/test/test_navigation_recovery.py
+index 4950e29..3378b8b 100644
+--- a/ros_ws/src/decision/test/test_navigation_recovery.py
++++ b/ros_ws/src/decision/test/test_navigation_recovery.py
+@@ -142,7 +142,7 @@ class EscapeGeometryTests(unittest.TestCase):
+         self.assertEqual(plan['scene']['transit_rack_margin_m'],.01)
+         for rack in plan['racks']:
+             self.assertAlmostEqual(relative_pose(rack['scan'],rack['pickup'])[0]-.075-.14,
+-                                   {'A':.26,'B':.34,'C':.31,'D':.31}[rack['rack']])
++                                   {'A':.24,'B':.34,'C':.31,'D':.31}[rack['rack']])
+ 
+ 
+ class MissionEscapeTests(unittest.TestCase):
+diff --git a/ros_ws/src/decision/test/test_reverse_delivery.py b/ros_ws/src/decision/test/test_reverse_delivery.py
+index 976917f..1a095b7 100644
+--- a/ros_ws/src/decision/test/test_reverse_delivery.py
++++ b/ros_ws/src/decision/test/test_reverse_delivery.py
+@@ -38,9 +38,12 @@ class ReverseDeliveryTests(unittest.TestCase):
+         tail=calls[dscan:]
+         self.assertFalse(any(c[0]=='align_heading' for c in tail))
+         nav=[c.args for c in tail if c[0]=='navigate']
+-        self.assertEqual(nav,[('transit',[1.2,.1,math.pi]),('drop_approach',[1.85,.25,math.pi])])
++        self.assertEqual(nav[0],('transit',[1.2,.1,math.pi]))
++        self.assertEqual(nav[1][0],'drop_approach')
++        self.assertAlmostEqual(nav[1][1][0],1.88)
++        self.assertEqual(nav[1][1][1:],[.25,math.pi])
+         drop=next(c for c in tail if c[0]=='dock' and c.args[0]=='drop')
+-        self.assertAlmostEqual(drop.args[1][0],2.15)
++        self.assertAlmostEqual(drop.args[1][0],2.18)
+         self.assertEqual(drop.args[1][1:],[.25,math.pi])
+         down=next(i for i,c in enumerate(tail) if c[0]=='run_lift' and c.args[0]=='DOWN')
+         self.assertEqual([(c[0],c.args[0]) for c in tail[down:]],
+@@ -109,14 +112,14 @@ class OpenPoseTests(unittest.TestCase):
+ 
+     def test_recorded_d_and_changed_end_heading_converge_with_delay_and_coasting(self):
+         plan=json.loads((ROOT/'tools/full_mission/plan.json').read_text())
+-        cases=[([1.3368030631,.5633548105,-.0026865365],plan['racks'][-1]['scan'],1.6),
+-               ([1.3368030631,.5633548105,.0026865365],[1.297,.605,-math.pi],1.6),
++        cases=[([1.3368030631,.5633548105,-.0026865365],plan['racks'][-1]['scan'],1.8),
++               ([1.3368030631,.5633548105,.0026865365],[1.297,.605,-math.pi],1.8),
+                ([1.7980941734,.2466990619,math.pi],plan['end'],1.4)]
+         for start,end,angular in cases:
+             target=relative_pose(start,end)
+             for plant in (dict(acceleration=.6),dict(acceleration=.3,response_time=.16),
+                           dict(acceleration=.6,tracking_gain=.65,deadband=.01)):
+-                result=simulate(OpenSpaceDock(target,.30,angular,motion_profile='efficient'),**plant)
++                result=simulate(OpenSpaceDock(target,.40,angular,motion_profile='efficient'),**plant)
+                 self.assertTrue(result['done'])
+                 self.assertLessEqual(math.dist(result['pose'][:2],target[:2]),.012)
+                 self.assertLessEqual(abs(math.remainder(result['pose'][2]-target[2],math.tau)),.04)
+@@ -132,16 +135,18 @@ class OpenPoseTests(unittest.TestCase):
+         with self.assertRaisesRegex(RuntimeError,'empty open'):n.dock('end_scan',[0.,0.,0.],open_space=True)
+ 
+     def test_open_turn_cap_is_scoped_to_efficient_empty_scan_refinement(self):
+-        for profile,open_space,leg,kind,linear,angular in [
+-                ('efficient',True,'scan','open',.30,1.6),
+-                ('efficient',True,'end_scan','open',.30,1.4),
+-                ('baseline',True,'end_scan','straight',.22,.55),
+-                ('efficient',False,'end_scan','straight',.30,.9)]:
++        for profile,open_space,leg,kind,linear,angular,scan_limit,profile_limit in [
++                ('efficient',True,'scan','open',.40,1.8,1.8,1.6),
++                ('efficient',True,'scan','open',.40,1.6,None,1.6),
++                ('efficient',True,'scan','open',.40,.4,None,.4),
++                ('efficient',True,'end_scan','open',.40,1.4,1.8,1.6),
++                ('baseline',True,'end_scan','straight',.22,.55,1.8,1.6),
++                ('efficient',False,'end_scan','straight',.40,.9,1.8,1.6)]:
+             cls,env=mission_class();n=cls.__new__(cls)
+             factories={'open':Mock(side_effect=OpenSpaceDock),'straight':Mock(side_effect=StraightDock)}
+             env.update(OpenSpaceDock=factories['open'],StraightDock=factories['straight'],anchor_target=anchor_target,
+                        Twist=lambda:NS(linear=NS(x=0.,y=0.),angular=NS(z=0.)))
+-            n.args=NS(operator_control=True,linear_speed=.7,angular_speed=1.6,motion_profile=profile)
++            n.args=NS(operator_control=True,linear_speed=.7,angular_speed=profile_limit,d_scan_angular_speed=scan_limit,motion_profile=profile)
+             n.scene=NS(attached=None);n.goal=n.goal_request=None;n.pose=lambda:(0.,0.,0.)
+             n.odom_pose=(0.,0.,0.);n.odom_velocity=(0.,0.,0.);n.odom_sequence=0
+             n.wait_for=Mock();n.health_problem=lambda:None;n.set_enabled=Mock();n.settle=Mock()
+diff --git a/ros_ws/src/decision/test/test_scan_routes.py b/ros_ws/src/decision/test/test_scan_routes.py
+index 5967d42..4a321fb 100644
+--- a/ros_ws/src/decision/test/test_scan_routes.py
++++ b/ros_ws/src/decision/test/test_scan_routes.py
+@@ -39,7 +39,9 @@ class ScanRouteTests(unittest.TestCase):
+         carry=next(i for i,c in enumerate(calls[last_scan:],last_scan)
+                    if c[0]=='navigate' and c.args[0]=='transit')
+         self.assertEqual(calls[carry].args,('transit',[1.2,.1,math.pi]))
+-        self.assertEqual(calls[carry+1].args,('drop_approach',[1.85,.25,math.pi]))
++        self.assertEqual(calls[carry+1].args[0],'drop_approach')
++        self.assertAlmostEqual(calls[carry+1].args[1][0],1.88)
++        self.assertEqual(calls[carry+1].args[1][1:],[.25,math.pi])
+         self.assertTrue(any(c[0]=='run_lift' and c.args[0]=='UP' for c in calls[last_scan:carry]))
+ 
+     def test_failed_loaded_transit_cannot_start_turn_or_delivery(self):
+@@ -75,7 +77,7 @@ class ScanRouteTests(unittest.TestCase):
+             target=relative_pose(start,rack['scan'])
+             for plant in (dict(acceleration=.6),dict(acceleration=.3,response_time=.16),
+                           dict(acceleration=.6,tracking_gain=.65,deadband=.01)):
+-                c=SidewaysDock(target,.55,.9,motion_profile='efficient')
++                c=SidewaysDock(target,.65,.9,motion_profile='efficient')
+                 result=simulate(c,**plant)
+                 self.assertTrue(result['done'],(rack['rack'],plant))
+                 self.assertLessEqual(math.dist(result['pose'][:2],target[:2]),.012)
+@@ -99,7 +101,7 @@ class ScanRouteTests(unittest.TestCase):
+ 
+     def test_half_turns_converge_with_drive_delay_at_empty_and_loaded_limits(self):
+         for angle in (math.pi,-math.pi):
+-            for speed in (.55,.90,1.60):
++            for speed in (.55,.90,1.80):
+                 c=StraightDock((0.,0.,angle),.22,speed,motion_profile='efficient')
+                 result=simulate(c,acceleration=.6)
+                 self.assertTrue(result['done'])
+@@ -108,8 +110,8 @@ class ScanRouteTests(unittest.TestCase):
+ 
+     def test_faster_sideways_and_turn_caps_apply_only_to_empty_efficient_motion(self):
+         for attached,profile,sideways,expected in (
+-                (None,'efficient',True,(.55,.90)),(None,'baseline',True,(.35,.55)),
+-                (None,'efficient',False,(.30,.90)),
++                (None,'efficient',True,(.65,.90)),(None,'baseline',True,(.35,.55)),
++                (None,'efficient',False,(.40,.90)),
+                 ({'rack':'D'},'efficient',False,(.22,.55))):
+             cls,env=mission_class();n=cls.__new__(cls)
+             straight=Mock(side_effect=StraightDock);side=Mock(side_effect=SidewaysDock)
+diff --git a/scripts/install_full_mission.sh b/scripts/install_full_mission.sh
+index 5edbfdc..641c8a1 100644
+--- a/scripts/install_full_mission.sh
++++ b/scripts/install_full_mission.sh
+@@ -27,6 +27,7 @@ assert encode_velocity(.35, 0, 0, 5)[0] == (350, 0, 0)
+ assert encode_velocity(0, 0, 1.2, 5)[0] == (0, 0, 1200)
+ assert encode_velocity(.7, 0, 0, 5)[0] == (700, 0, 0)
+ assert encode_velocity(0, 0, 1.6, 5)[0] == (0, 0, 1600)
++assert encode_velocity(0, 0, 1.8, 5)[0] == (0, 0, 1800)
+ QrDecoder()
+ print('完整流程 ROS 模块与离线二维码模型已加载。')
+ PY
+diff --git a/tools/full_mission/check_reverse_delivery.py b/tools/full_mission/check_reverse_delivery.py
+index 793f27a..d9b0ec9 100644
+--- a/tools/full_mission/check_reverse_delivery.py
++++ b/tools/full_mission/check_reverse_delivery.py
+@@ -52,7 +52,7 @@ def check(observed_runs=()):
+                 start=[d['scan_approach'][0]+dx,d['scan_approach'][1]+dy,yaw]
+                 target=relative_pose(start,d['scan'])
+                 for plant in models:
+-                    result=simulate(OpenSpaceDock(target,.30,1.6,motion_profile='efficient'),**plant)
++                    result=simulate(OpenSpaceDock(target,.40,1.8,motion_profile='efficient'),**plant)
+                     assert result['done'] and math.dist(result['pose'][:2],target[:2])<=.012
+                     assert abs(math.remainder(result['pose'][2]-target[2],math.tau))<=.04
+                     assert all(grid.free(compose(start,p)) for p in result['trace']),('D scan',label,start)
+@@ -89,7 +89,7 @@ def check(observed_runs=()):
+                         exit_pose=compose(placed,exit_result['pose'])
+                         grid.scene(empty.snapshot(),planner=False)
+                         target=relative_pose(exit_pose,shifted(plan['end']))
+-                        result=simulate(OpenSpaceDock(target,.30,1.4,motion_profile='efficient'),**plant)
++                        result=simulate(OpenSpaceDock(target,.40,1.4,motion_profile='efficient'),**plant)
+                         assert result['done'] and math.dist(result['pose'][:2],target[:2])<=.012
+                         assert abs(math.remainder(result['pose'][2]-target[2],math.tau))<=.04
+                         assert all(grid.free(compose(exit_pose,p)) for p in result['trace']),('END',label,attachment,mx,my)
+@@ -106,7 +106,7 @@ def check(observed_runs=()):
+                                               compose(scan_stop,[envelope,lateral,yaw]))
+                                 counts['end_qr_envelope']+=1
+     return dict(passed=True,counts=counts,models=models,scene_sources=[name for name,_ in scenes],
+-                local_empty_linear_mps=.30,d_scan_angular_radps=1.6,end_scan_angular_radps=1.4,
++                local_empty_linear_mps=.40,d_scan_angular_radps=1.8,end_scan_angular_radps=1.4,
+                 end_search_offsets_m=plan['end_qr_search']['offsets_m'],
+                 end_search_guard_envelope_m=envelope,
+                 map_offsets_m=[-.03,0.,.03],nav_longitudinal_offsets_m=[-.06,0.,.06],
+diff --git a/tools/full_mission/check_scan_routes.py b/tools/full_mission/check_scan_routes.py
+index 5196095..3375411 100644
+--- a/tools/full_mission/check_scan_routes.py
++++ b/tools/full_mission/check_scan_routes.py
+@@ -46,12 +46,12 @@ def check():
+                     trace=[]
+                     if rack.get('scan_stage_required',False):
+                         goal=relative_pose(start,rack['scan_approach'])
+-                        stage=simulate(StraightDock(goal,.30,.9,motion_profile='efficient'),**plant)
++                        stage=simulate(StraightDock(goal,.40,.9,motion_profile='efficient'),**plant)
+                         assert stage['done'],('stage',rack['rack'],start,plant)
+                         trace.extend(compose(start,p) for p in stage['trace'])
+                         start=compose(start,stage['pose'])
+                     goal=relative_pose(start,rack['scan'])
+-                    result=simulate(SidewaysDock(goal,.55,.9,motion_profile='efficient'),**plant)
++                    result=simulate(SidewaysDock(goal,.65,.9,motion_profile='efficient'),**plant)
+                     assert result['done'] and math.dist(result['pose'][:2],goal[:2])<=.012
+                     assert abs(math.remainder(result['pose'][2]-goal[2],math.tau))<=.04
+                     trace.extend(compose(start,p) for p in result['trace'])
+@@ -93,8 +93,8 @@ def check():
+                         grid.straight(a,[a[0],a[1],0.])
+     return dict(passed=True,abc_approach_cases=len(cases),abc_cases=cases,
+         abc_local_motion_cases=motion_cases,abc_search_envelope_cases=search_cases,
+-        models=models,local_sideways_linear_mps=.55,local_angular_radps=.9,
+-        local_stage_linear_mps=.30,model_scan_seconds_range=[min(motion_seconds),max(motion_seconds)],
++        models=models,local_sideways_linear_mps=.65,local_angular_radps=.9,
++        local_stage_linear_mps=.40,model_scan_seconds_range=[min(motion_seconds),max(motion_seconds)],
+         rejected_c_opposite_face=c_opposite,d_empty_turn_offsets_m=[-.09,0.,.09],
+         loaded_turn_present=loaded_turn,
+         d_loaded_turn_base_offsets_m=[-.12,0.,.12] if loaded_turn else [],
+diff --git a/tools/full_mission/generate_plan.py b/tools/full_mission/generate_plan.py
+index 85c85c2..0bc44f7 100644
+--- a/tools/full_mission/generate_plan.py
++++ b/tools/full_mission/generate_plan.py
+@@ -22,9 +22,9 @@ DROP_ALIGN_DISTANCE = {'A': .30, 'B': .30, 'C': .15, 'D': .30}
+ QR_FRONT_GAP = .31
+ # Round4 field photos: move A's crossing away from standing D, while keeping
+ # C/D's camera standoff. Dimensions below are adjustments, not measured gaps.
+-A_SCAN_FORWARD_M = .05
++A_SCAN_FORWARD_M = .07  # another 2 cm toward A after the round5 field run
+ B_SCAN_REARWARD_M = .03
+-D_DROP_INWARD_M = .03  # +map X: away from the aisle edge of the green zone
++D_DROP_INWARD_M = .06  # another 3 cm along +map X into the green zone
+ # Move the END QR goal along its final camera-facing heading. Rack scan poses
+ # remain independent of this field adjustment.
+ END_SCAN_FORWARD_M = .085  # +5cm from round4, at the same camera-facing yaw
+@@ -204,10 +204,10 @@ def build_plan(root=ROOT):
+             scan_standoff=dict(robot_front_to_rack_face_m=QR_FRONT_GAP,
+                 per_rack_front_gap_m={k:round(QR_FRONT_GAP-(A_SCAN_FORWARD_M if k=='A' else 0.)
+                     +(B_SCAN_REARWARD_M if k=='B' else 0.),3) for k in 'ABCD'},
+-                requested_front_gap_range_m=[.26,.34], base_to_rack_center_m=scan_offset,
++                requested_front_gap_range_m=[.24,.34], base_to_rack_center_m=scan_offset,
+                 robot_front_x_m=max(p[0] for p in EMPTY_FOOTPRINT), rack_half_depth_m=RACK_HALF_SIZE[0],
+                 basis='Nominal geometry; head-on pose. Actual distance depends on field layout and localization.',
+-                selection='A crossing advances 5cm away from D; B crossing backs up 3cm based on field clearance; C/D retain their 31cm nominal nose gap'),
++                selection='A crossing advances 7cm in total toward A, away from D; B crossing backs up 3cm based on field clearance; C/D retain their 31cm nominal nose gap'),
+             transit_route=dict(
+                 rack_exterior_margin_m=TRANSIT_RACK_MARGIN,
+                 center=TRANSIT_CENTER,
+@@ -230,11 +230,17 @@ def build_plan(root=ROOT):
+             round5_field_adjustments=dict(
+                 source_run='run_20261126T002012_008216Z',
+                 source='Operator clearance observations and photos IMG_6943 through IMG_6946',
+-                a_scan_forward_m=A_SCAN_FORWARD_M,b_scan_rearward_m=B_SCAN_REARWARD_M,
++                a_scan_forward_m=.05,b_scan_rearward_m=B_SCAN_REARWARD_M,
+                 b_stage_previous_pose=[.45,.10,0.],
+                 b_stage_selection='Back staging up 8.9cm and shift aisle Y by -6cm to clear START; then align another 5cm rearward before crossing. Retain precise local staging.',
+-                d_drop_inward_map_x_m=D_DROP_INWARD_M,end_additional_forward_m=.05,
++                d_drop_inward_map_x_m=.03,end_additional_forward_m=.05,
+                 limitation='Photos establish direction only. Coordinate shifts and nominal clearances require a new full field test.'),
++            round6_field_adjustments=dict(
++                source_run='run_20261126T010039_245259Z',
++                source='Operator reports completed navigation and requests A crossing 2cm closer and D placement another 3cm inward',
++                a_scan_additional_forward_m=.02,a_scan_total_forward_m=A_SCAN_FORWARD_M,
++                d_drop_additional_inward_m=.03,d_drop_total_inward_map_x_m=D_DROP_INWARD_M,
++                limitation='Coordinate changes still require field confirmation; pickup centres and END are unchanged.'),
+             limitation='Nominal simulation geometry. No real lift, camera or driving result is inferred. '
+                        'No old measured-map goal coordinates are reused.'))
+ 
+diff --git a/tools/full_mission/plan.json b/tools/full_mission/plan.json
+index b905fe6..5254716 100644
+--- a/tools/full_mission/plan.json
++++ b/tools/full_mission/plan.json
+@@ -73,7 +73,7 @@
+         0.0
+       ],
+       "scan": [
+-        1.103,
++        1.123,
+         0.465,
+         0.0
+       ],
+@@ -222,22 +222,22 @@
+         3.141592653589793
+       ],
+       "drop_approach": [
+-        1.83,
++        1.86,
+         0.25,
+         0.0
+       ],
+       "drop": [
+-        2.13,
++        2.16,
+         0.25,
+         0.0
+       ],
+       "exit": [
+-        1.77,
++        1.8,
+         0.25,
+         0.0
+       ],
+       "exit_clear": [
+-        1.77,
++        1.8,
+         0.1,
+         0.0
+       ],
+@@ -382,20 +382,20 @@
+     "scan_standoff": {
+       "robot_front_to_rack_face_m": 0.31,
+       "per_rack_front_gap_m": {
+-        "A": 0.26,
++        "A": 0.24,
+         "B": 0.34,
+         "C": 0.31,
+         "D": 0.31
+       },
+       "requested_front_gap_range_m": [
+-        0.26,
++        0.24,
+         0.34
+       ],
+       "base_to_rack_center_m": 0.525,
+       "robot_front_x_m": 0.14,
+       "rack_half_depth_m": 0.075,
+       "basis": "Nominal geometry; head-on pose. Actual distance depends on field layout and localization.",
+-      "selection": "A crossing advances 5cm away from D; B crossing backs up 3cm based on field clearance; C/D retain their 31cm nominal nose gap"
++      "selection": "A crossing advances 7cm in total toward A, away from D; B crossing backs up 3cm based on field clearance; C/D retain their 31cm nominal nose gap"
+     },
+     "transit_route": {
+       "rack_exterior_margin_m": 0.01,
+@@ -443,6 +443,15 @@
+       "end_additional_forward_m": 0.05,
+       "limitation": "Photos establish direction only. Coordinate shifts and nominal clearances require a new full field test."
+     },
++    "round6_field_adjustments": {
++      "source_run": "run_20261126T010039_245259Z",
++      "source": "Operator reports completed navigation and requests A crossing 2cm closer and D placement another 3cm inward",
++      "a_scan_additional_forward_m": 0.02,
++      "a_scan_total_forward_m": 0.07,
++      "d_drop_additional_inward_m": 0.03,
++      "d_drop_total_inward_map_x_m": 0.06,
++      "limitation": "Coordinate changes still require field confirmation; pickup centres and END are unchanged."
++    },
+     "limitation": "Nominal simulation geometry. No real lift, camera or driving result is inferred. No old measured-map goal coordinates are reused."
+   }
+ }
+diff --git a/tools/full_mission/runtime.py b/tools/full_mission/runtime.py
+index e255da9..c102836 100644
+--- a/tools/full_mission/runtime.py
++++ b/tools/full_mission/runtime.py
+@@ -321,6 +321,7 @@ def run(mode='full', resume_rack=None, skip_qr=False):
+                '--execute', '--platform-manually-low', '--operator-control',
+                '--nav-timeout', '0', '--qr-timeout', '0', '--log-dir', str(output),
+                '--linear-speed', str(profile['linear']), '--angular-speed', str(profile['angular']),
++               '--d-scan-angular-speed', str(profile.get('d_scan_angular', profile['angular'])),
+                '--motion-profile', motion_profile,
+                '--laser-x', str(geometry['laser_xyz'][0]), '--laser-y', str(geometry['laser_xyz'][1]),
+                '--laser-yaw', str(geometry['laser_rpy'][2])]

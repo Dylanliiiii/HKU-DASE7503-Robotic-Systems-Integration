@@ -1,0 +1,22 @@
+{
+  "exit_code": 0,
+  "operation": "compile only; committed firmware snapshot excludes concurrent working-tree lift edits",
+  "source_commit": "2b5d8f726de81eeb973e478427927e7d9b73a38a",
+  "source_sha256": {
+    "firmware/chassis_lift/chassis_lift.ino": "fb378eac2490479748e8820d127c6d56368c76a2bd155df27528661cd19508d8",
+    "firmware/chassis_lift/config.h": "527038a8189ebad8ad187c11275271c7e855a117e06ef35ed1d66b4868481b00",
+    "firmware/chassis_lift/encoders.cpp": "9636519446ebc3831be667b250a7c2587003105794c0af54bf2b1ec8514ee87e",
+    "firmware/chassis_lift/encoders.h": "9c3409006844351bc624e8567dde276027615abced28111288b93354435e0a45",
+    "firmware/chassis_lift/lift.cpp": "df157d52cae5b3712c7c12c0a9dc3e749388dcf3d97c7ba2ccd592c16be61206",
+    "firmware/chassis_lift/lift.h": "ea2275b85b96c1cfcbdf31c1a66b05a81ac901e38934cd12a01887662bde8b65",
+    "firmware/chassis_lift/lift_config.h": "9cfdaea67bf13afb156fbae65e7211b4aefe3e39df0c8e512502ee8836a0c214",
+    "firmware/chassis_lift/lift_pulse.cpp": "ea8b5a7a4d9e7a1c78b02f49d8b2bce9b4457857fab36d2fecaaaf8a792bfe58",
+    "firmware/chassis_lift/lift_pulse.h": "8caf80276c57135b4e6b4318e48badd2ff81c848f0a91c60e92441119bbd8de0",
+    "firmware/chassis_lift/motors.cpp": "b437c79d56833224f8d08c667d730085c9b1e2599bdb776a7cf9c489a476f954",
+    "firmware/chassis_lift/motors.h": "ad9785ccb16db9d5afc5b4c612b63ce4f62d0c51fa46512f5ce40dc3824c180f",
+    "firmware/chassis_lift/pid.cpp": "962e7c28d9acea993be7a44060810f02539d3414ddfc3b8dd46004b61fd8c916",
+    "firmware/chassis_lift/pid.h": "180ebf76e064c4c3de3395698f1862fa22ec3218c757bac4ffb30d5a4527d0f8",
+    "firmware/chassis_lift/velocity.h": "5705f5b39793b7250c2650e49baacd93e322b77bb9c3bae783c1cf904a75ed4a"
+  },
+  "uploaded": false
+}

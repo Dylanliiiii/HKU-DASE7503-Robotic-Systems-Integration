@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "B_empty",
+      "status": 4,
+      "error_code": 0,
+      "min_via_distance_m": 0.003975753328935516,
+      "final_error_m": 0.051410140593420584,
+      "via_feedback_seen": true,
+      "elapsed_s": 4.354977534
+    },
+    {
+      "case": "C_empty",
+      "status": 4,
+      "error_code": 0,
+      "min_via_distance_m": 0.0029398655847479027,
+      "final_error_m": 0.051072428326076724,
+      "via_feedback_seen": true,
+      "elapsed_s": 3.1672996279999097
+    }
+  ],
+  "hardware_opened": false,
+  "native_controller": "DWB",
+  "native_bt": true,
+  "map": "synthetic free map",
+  "planner": "straight-segment fixture",
+  "limitation": "Checks checkpoint tracking, not field clearance or mission time."
+}

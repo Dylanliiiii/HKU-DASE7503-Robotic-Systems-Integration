@@ -1,0 +1,46 @@
+ M docs/camera.md
+ M docs/field_operator.md
+ M docs/lift.md
+ M docs/status.md
+ M firmware/README.md
+ M firmware/chassis_lift/chassis_lift.ino
+ M firmware/chassis_lift/lift_config.h
+ M firmware/chassis_lift/lift_pulse.cpp
+ M firmware/chassis_lift/velocity.h
+ M firmware/test/lift_scenarios.cpp
+ M navigation/dase7503_nav/config/nav2_params.yaml
+ M navigation/dase7503_nav/config/speed_profiles.yaml
+ M navigation/dase7503_nav/launch/navigation.launch.py
+ M navigation/dase7503_nav/scripts/navigation_scan.py
+ M ros_ws/src/dase7503_chassis_bridge/README.md
+ M ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift.py
+ M ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py
+ M ros_ws/src/decision/decision/mission.py
+ M ros_ws/src/robot_bringup/launch/camera.launch.py
+ M scripts/field_remote.py
+ M scripts/field_test.sh
+ M scripts/install_field_test.sh
+ M tools/field_test/plan.json
+ M tools/field_test/plan_four_racks.json
+ M tools/field_test/runtime.py
+ M tools/keyboard_teleop/README.md
+ M tools/keyboard_teleop/handoff_keyboard.py
+ M tools/keyboard_teleop/keyboard.py
+ M tools/keyboard_teleop/pi/bridge.py
+ M tools/keyboard_teleop/pi/pi_diagnostic_bridge.py
+ M tools/keyboard_teleop/tests/check_diagnostic_relay.py
+ M tools/keyboard_teleop/tests/test_keyboard.py
+?? docs/manual_teleop.md
+?? navigation/field_mapping/maps/competition_car1.pgm
+?? navigation/field_mapping/maps/competition_car1.yaml
+?? navigation/field_mapping/maps/field_clean_sim_20261124.pgm
+?? navigation/field_mapping/maps/field_clean_sim_20261124.yaml
+?? ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py
+?? tools/keyboard_teleop/foxglove/
+?? tools/keyboard_teleop/pi/camera_jpeg_node.py
+?? tools/keyboard_teleop/pi/run_teleop_display.sh
+?? tools/keyboard_teleop/pi/teleop_keys_node.py
+?? tools/keyboard_teleop/tests/check_gui_flow.py
+?? tools/keyboard_teleop/tests/check_lift_relay.py
+?? tools/keyboard_teleop/tests/test_lift_relay.py
+?? tools/keyboard_teleop/tests/test_velocity.py

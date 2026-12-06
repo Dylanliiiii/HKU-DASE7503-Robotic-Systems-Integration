@@ -1,0 +1,70 @@
+{
+  "recorded_run": "run_20261125T142212_784205Z",
+  "old_goal": [
+    -0.04,
+    0.1,
+    0.0
+  ],
+  "new_goal": [
+    -0.04,
+    0.1,
+    0.0
+  ],
+  "trigger": {
+    "dt": 1.6381962299346924,
+    "pose": [
+      0.7330565210253653,
+      0.09100501032304542,
+      0.03861471480259032
+    ],
+    "speed": 0.4401036809662014
+  },
+  "trigger_distance_m": 0.7731088503820983,
+  "conservative_remaining_after_slowing_m": 0.19447450989899762,
+  "local_tests": 214,
+  "geometry_segments": 48,
+  "real_dwb_replay": {
+    "recorded_060": [
+      -0.6,
+      0,
+      0.266667
+    ],
+    "new_070_braking": [
+      -0.12,
+      -0.12,
+      0
+    ]
+  },
+  "new_settings": {
+    "cruise_mps": 0.7,
+    "yaw_rad_s": 1.6,
+    "empty_sideways_mps": 0.35,
+    "edge_minimum_slowdown_m": 0.8,
+    "wheel_mm_s": 1000
+  },
+  "new_physical_run_completed": false,
+  "limitation": "Recorded-input replay and conservative braking calculation, not a calibrated closed-loop vehicle simulation or new physical stop.",
+  "delayed_empty_sideways_checks": [
+    {
+      "distance_m": 0.365,
+      "complete": true,
+      "elapsed_s": 2.3000000000000003,
+      "overshoot_m": 0.005554191088751659,
+      "final_error_m": 0.005554191088751659
+    },
+    {
+      "distance_m": 0.505,
+      "complete": true,
+      "elapsed_s": 2.7,
+      "overshoot_m": 0.0059151254091764915,
+      "final_error_m": 0.0059151254091764915
+    },
+    {
+      "distance_m": -0.785,
+      "complete": true,
+      "elapsed_s": 3.5,
+      "overshoot_m": 0.005924993390136524,
+      "final_error_m": 0.005924993390136524
+    }
+  ]
+}

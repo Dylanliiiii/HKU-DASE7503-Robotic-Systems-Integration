@@ -1,0 +1,3 @@
+[INFO] [1794989292.450294259] [basic_navigator]: Nav2 is ready for use!
+[INFO] [1794989292.451285643] [basic_navigator]: Navigating to goal: 1.898 -0.465...
+STALLED_GOAL_RETEST TaskResult.SUCCEEDED seconds 22.929379771999265

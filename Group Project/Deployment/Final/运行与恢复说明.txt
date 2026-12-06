@@ -1,0 +1,83 @@
+DASE7503 最终运行与恢复说明
+2026-11-26 香港时间
+
+一、唯一默认自主版本
+Pi workspace: /home/ray/dase7503_offline_timing/round5-t3c0p2kx
+最后成功轮: run_20261126T021058_809019Z，179.296867 秒。
+此前同版本成功轮: run_20261126T010039_245259Z，172.115185 秒。
+来源提交 55b18fd，但提交号本身不足以定位现场系统：同时使用最终固件、相机服务与部署依赖。
+最终固件应用 SHA256: 9091f8f3dfe50a0663b84e8591502ca6267616fed7988f7966a5136777ea10c0
+板端偏航上限 1800 mrad/s；遥控请求仍为 1700；第五轮导航请求最多 1600。
+第六轮运行中止，正式最后一轮已回退第五轮。不要运行历史 pending patch。
+
+二、电脑连接（课程目录下执行）
+ssh -i Environment/raspberry-pi/.ssh/dase7503_pi_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o HostKeyAlias=10.12.194.1 ray@10.12.194.1
+无线先连接 dase7503-pi AP，再把主机地址换成 10.42.0.1。
+凭据仍在原 Environment 目录；交付 ZIP 不含私钥。
+
+三、遥控（电脑，课程目录）
+bash Environment/raspberry-pi/键盘遥控.command --host 10.12.194.1
+正常静止反馈后启用键盘。W/S 前后，A/D 横移，Q/E 转向。
+1 人工低位初始化；2 抬升；3 下降；4 停止升降；5 故障复位。
+空格停车保位；失焦/松键停车；重新启用前先松开原按键。
+新电脑可以从 Software/dase7503-robot 运行：
+python3 tools/keyboard_teleop/keyboard.py --host 10.12.194.1 --user ray --identity-file /自己的密钥路径 --host-key-alias 10.12.194.1
+Mac 专用入口依赖系统 Python 3.15 与 Tk；通用入口需要 Python 3.10+、Tk 和 OpenSSH。
+
+四、自主（Pi 终端）
+export DASE_FULL_WORKSPACE="$HOME/dase7503_offline_timing/round5-t3c0p2kx"
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+停止：Ctrl-C，或另一个设置了同样 DASE_FULL_WORKSPACE 的终端执行：
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" stop
+退出导航并释放串口：
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" shutdown
+查看状态：
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" status
+从其他旧工作区切换前先停止其完整任务与导航栈；prepare 发现已有 full-stack 会直接返回，不会自动换成新源码。
+不要同时打开遥控与 ROS 底盘桥；正常验收不要使用跳码和续跑入口。
+
+五、界面与扫码
+Foxglove USB: ws://10.12.194.1:8765；AP: ws://10.42.0.1:8765。
+导入 Software/dase7503-robot/tools/keyboard_teleop/foxglove 中的实车手动台或实车导航台 JSON。
+相机 /camera/image_raw/compressed；真实码 /perception/qr；已落盘 /dashboard/qr_last；保存灯 /dashboard/qr_saved。
+导航页的左侧显示地图/雷达/路线/局部代价地图，右侧显示指令、底盘状态与 AMCL 位姿。
+Pi 独立扫码文件 ~/.local/share/dase7503/qr_log/observations.jsonl。
+自主记录 ~/dase7503_data/full_mission/run_*；六码、四升四降和 MISSION_COMPLETE 才是完整成功。
+
+六、当前仿真（Ubuntu 24.04 + ROS2 Jazzy + Gazebo Harmonic）
+cd /自己的路径/Software/dase7503-robot
+bash simulation/navigation/run_simulation.sh
+或：
+xvfb-run -a bash simulation/foxglove/start-dashboard.sh simulation/navigation demo
+依赖 Nav2、ros_gz、Cyclone DDS、Foxglove bridge、xvfb、xauth，详情见 simulation 内 README。
+仿真 domain 77；实车 domain 75。仿真二维码不作为真实扫码验收。
+
+七、恢复到匹配的 Pi 系统
+这些归档保留的是 Linux ARM64 的项目运行层，不是完整 SD 卡镜像。
+目标用户必须为 ray、HOME 为 /home/ray；Ubuntu/ROS Jazzy 系统包需要匹配 raspberrypi_dpkg_packages.tsv。
+现有 Pi 没有被本次整理修改，无需恢复。以下命令只用于空白或明确需要恢复的匹配环境，不在现车上盲目覆盖。
+将 Deployment/Final 复制到 Pi 后，在该目录运行：
+tar -xzf Pi_dependencies.tar.gz -C "$HOME"
+tar -xzf Pi_final_navigation.tar.gz -C "$HOME"
+tar -xzf Pi_camera_runtime.tar.gz -C "$HOME"
+tar -xzf Pi_services_teleop.tar.gz -C "$HOME"
+前三个归档包含 source/build/install 与原位置的符号链接。不要只搬 install，也不要改源目录名。
+系统相机及 Foxglove 服务的定义见 system_services.txt，需要分别保存回对应的 /etc/systemd/system/*.service 后 daemon-reload；用户服务定义随服务包保存。确认依赖与串口存在后再由操作者启动。
+系统包清单用于核对环境，不要把整份清单直接作为跨版本升级命令。
+相机服务使用 .local/share/dase7503/current/source/ros_ws/install；导航使用独立 round5 install，二者都已保存。
+
+若在新路径重建而非精确恢复，保留源码目录后设置新的 DASE_FULL_WORKSPACE，并执行：
+export DASE_FULL_WORKSPACE="$HOME/dase7503_final_rebuild"
+bash /源码目录/scripts/install_full_mission.sh
+之后所有 prepare/run/stop 必须沿用同一个变量，重新验证 build 与 source 引用及相机启动路径。
+
+八、固件与机械提交
+最终 Arduino 源码：Software/dase7503-robot/firmware/chassis_lift。
+FQBN: esp32:esp32:esp32s3:CDCOnBoot=default,PartitionScheme=default,FlashSize=4M。
+编译参数来源 ESP32/build.options.json；其中 sketchLocation 是历史编译路径，当前使用上述最终源码路径。
+固件应用 chassis_lift.ino.bin 用于已核实匹配分区表的应用分区 0x10000；本次未重刷。不要将它误当完整 Flash 镜像。
+机械 car2025_lift_design_variant 全目录原样保留。打开 car.SLDASM 检查引用，再按课程要求用 SolidWorks Pack and Go；普通压缩归档不等于软件执行过 Pack and Go。

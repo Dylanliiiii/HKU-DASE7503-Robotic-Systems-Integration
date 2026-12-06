@@ -1,0 +1,4 @@
+等候 AMCL 确认起点：已发送 1 次，接收端 1；保持车身静止，Ctrl-C 可结束。
+已收到本次 AMCL 更新（起点发送 2 次）。
+等候服务回复: /fake_manager/manage_nodes（请求只发送一次）；Ctrl-C 可结束。
+ROS_STARTUP_TEST_PASS {"domain": 176, "isolated_no_robot": true, "dropped_first_seed_recovered": true, "seed_seconds": 1.113356758000009, "slow_rpc_seconds": 7.209478663000027, "initial_pose_received": 2, "no_motion_requests": 2, "lifecycle_requests": 1}

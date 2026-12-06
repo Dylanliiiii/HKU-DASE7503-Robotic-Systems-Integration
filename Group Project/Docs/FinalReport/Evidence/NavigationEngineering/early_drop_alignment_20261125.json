@@ -1,0 +1,277 @@
+{
+  "calculation_date_local": "2026-11-25",
+  "timezone": "Asia/Hong_Kong",
+  "status": "read_only_offline_geometry_calculation_completed; evidence_saved_without_rerunning",
+  "selection": {
+    "approach_distance_m": {
+      "A": 0.3,
+      "B": 0.3,
+      "C": 0.15,
+      "D": 0.3
+    },
+    "drop_approach": {
+      "A": [
+        2.15,
+        -0.4,
+        0.0
+      ],
+      "B": [
+        1.8,
+        -0.4,
+        0.0
+      ],
+      "C": [
+        2.3,
+        0.4,
+        0.0
+      ],
+      "D": [
+        1.8,
+        0.25,
+        0.0
+      ]
+    },
+    "drop_and_exit": "unchanged",
+    "sequence": "Nav2 arrives at inner approach; StraightDock aligns lateral position/yaw there before forward translation"
+  },
+  "inputs": {
+    "map": "simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.yaml",
+    "pgm_sha256": "3680b99ca2979314f36dcbfc728c3ee0b2b44909c0a9b766ec060f2888384641",
+    "scene_source": "tools/full_mission/plan.json scene; standing rack updates via decision.cargo_scene",
+    "nominal_case": "Centred rack; original full plan scene geometry and empty footprint",
+    "measured_case": {
+      "source_diagnostic": "/private/tmp/dase_drop_diagnostic.txt",
+      "source_event": "CARGO_SCENE revision 1, timestamp 2026-11-24T21:59:26.177147+00:00",
+      "observed_rack": "A",
+      "relative_pose_m_m_rad": [
+        -0.002398177646762391,
+        -0.027016532654225007,
+        -0.007819358740431806
+      ],
+      "interpretation": "Observed A offset applied to each carried rack and resulting drop as a sensitivity case. B/C/D offsets are NOT field measurements."
+    }
+  },
+  "method": {
+    "segments": "5 per rack: approach to scan, straight pickup entry, carry to drop approach, straight placement, reverse exit; 20 total. START turn and END approach were not part of this drop-change comparison.",
+    "navigation": "Existing audit_geometry.Grid A* checks full occupied cells; this is not Nav2/DWB execution.",
+    "straight_step_m": 0.005,
+    "footprint_padding_m": 0.01,
+    "padding_note": "Existing operational padding, not a new runtime restriction",
+    "rotation_samples": {
+      "yaw_degrees": "-180 through 178, step 2",
+      "nominal_centres": 1,
+      "position_error_samples": 16,
+      "position_error_radius_m": 0.06,
+      "note": "Existing Nav2 arrival tolerance used as analysis uncertainty, not a new abort threshold"
+    },
+    "all_yaw_bound": "For selected case, min Euclidean distance to occupied grid rectangles minus circumradius of the padded measured payload hull minus 0.06m position error. Positive values bound all yaw angles and all position errors in this disk."
+  },
+  "candidate_results": [
+    {
+      "candidate": "all_30cm",
+      "drop_approach_distance_m": {
+        "A": 0.3,
+        "B": 0.3,
+        "C": 0.3,
+        "D": 0.3
+      },
+      "cases": {
+        "nominal": {
+          "segments_passed": 20,
+          "segment_failures": [],
+          "rotation": {
+            "A": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "B": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "C": {
+              "colliding_center_angles": 19,
+              "colliding_offset_angle_pairs": 658
+            },
+            "D": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            }
+          }
+        },
+        "observed_A_offset_sensitivity": {
+          "segments_passed": 20,
+          "segment_failures": [],
+          "rotation": {
+            "A": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "B": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "C": {
+              "colliding_center_angles": 32,
+              "colliding_offset_angle_pairs": 658
+            },
+            "D": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "candidate": "C_20cm",
+      "drop_approach_distance_m": {
+        "A": 0.3,
+        "B": 0.3,
+        "C": 0.2,
+        "D": 0.3
+      },
+      "cases": {
+        "nominal": {
+          "segments_passed": 20,
+          "segment_failures": [],
+          "rotation": {
+            "A": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "B": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "C": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "D": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            }
+          }
+        },
+        "observed_A_offset_sensitivity": {
+          "segments_passed": 20,
+          "segment_failures": [],
+          "rotation": {
+            "A": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "B": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "C": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 80
+            },
+            "D": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "candidate": "selected_C_15cm",
+      "drop_approach_distance_m": {
+        "A": 0.3,
+        "B": 0.3,
+        "C": 0.15,
+        "D": 0.3
+      },
+      "cases": {
+        "nominal": {
+          "segments_passed": 20,
+          "segment_failures": [],
+          "rotation": {
+            "A": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "B": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "C": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "D": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            }
+          }
+        },
+        "observed_A_offset_sensitivity": {
+          "segments_passed": 20,
+          "segment_failures": [],
+          "rotation": {
+            "A": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "B": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "C": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            },
+            "D": {
+              "colliding_center_angles": 0,
+              "colliding_offset_angle_pairs": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "selected_measured_case_clearance_m": {
+    "A": {
+      "padded_payload_radius": 0.2582,
+      "nearest_cell_distance": 0.53,
+      "remaining_with_6cm_pose_error": 0.2118
+    },
+    "B": {
+      "padded_payload_radius": 0.2582,
+      "nearest_cell_distance": 0.3493,
+      "remaining_with_6cm_pose_error": 0.0311
+    },
+    "C": {
+      "padded_payload_radius": 0.2582,
+      "nearest_cell_distance": 0.3329,
+      "remaining_with_6cm_pose_error": 0.0147
+    },
+    "D": {
+      "padded_payload_radius": 0.2582,
+      "nearest_cell_distance": 0.3448,
+      "remaining_with_6cm_pose_error": 0.0267
+    }
+  },
+  "rejected_candidates": {
+    "C_30cm": "C approach [2.15,0.40] lies close to END base [1.96,0.64]. Rotation intersects occupied base cells even at the nominal centre; 32 centre yaw samples collide with the measured A-offset hull.",
+    "C_20cm": "Nominal case passes, but measured-A-offset sensitivity plus the existing 6cm arrival error produces 80 colliding offset/yaw samples.",
+    "C_15cm": "Selected [2.30,0.40] preserves earlier heading adjustment while retaining positive all-yaw clearance in the sensitivity calculation."
+  },
+  "rack_interaction": "Previous A did not block B and previous C did not block D in the sequential static scene calculations; original drop spacing is preserved.",
+  "limitations": [
+    "Static 2D occupancy geometry; no live obstacles or 3D/height clearance model.",
+    "Standing racks are represented by mapped legs, as in the existing navigation map.",
+    "Actual map/localization error and later rack slip are not measured here; only the stated pose-error disk and measured-A-offset sensitivity are analyzed.",
+    "No Nav2/AMCL execution, simulator rerun, Raspberry Pi access, code/plan change or hardware motion was performed by this calculation."
+  ],
+  "reproduction": {
+    "script": "tools/full_mission/evidence/early_drop_alignment_20261125.py",
+    "script_sha256": "9111262b9617e2f69ab5f533cecdd39a584d8d43583fae62dd9ec26cc6901c2e",
+    "temporary_script": "/private/tmp/early_drop_alignment_20261125.py",
+    "command_from_repository_root": "PYTHONDONTWRITEBYTECODE=1 python3 tools/full_mission/evidence/early_drop_alignment_20261125.py --output /tmp/early_drop_alignment_recomputed.json",
+    "note": "Reproduction script contains both already completed calculations. It was saved but not rerun while recording this evidence."
+  }
+}

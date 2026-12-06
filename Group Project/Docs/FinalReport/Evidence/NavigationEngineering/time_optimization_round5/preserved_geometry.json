@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "baseline_commit": "8a7c7548f5a0f801530a91dc715f776e0fdcb32a",
+  "unchanged_plan_fields": [
+    "scene",
+    "markers",
+    "start_pose",
+    "transit_center",
+    "rack_qr_search",
+    "exit_distance_m",
+    "continuous_transit"
+  ],
+  "all_pickup_centres_preserved": true,
+  "abc_delivery_preserved": true,
+  "c_route_preserved": true,
+  "end_yaw_preserved": true,
+  "unchanged_source_sha256": {
+    "tools/full_mission/maps/localization.pgm": "a00ecaf6bddb9dda52f687f63dd6f5ee27dbe33892c3fa5d769a1c06643e3b8d",
+    "tools/full_mission/maps/localization.yaml": "6a634ce19be171168780fc078c06e53ca9a7b18cf0c5c0718fdb11aa35e81dc3",
+    "navigation/dase7503_nav/config/speed_profiles.yaml": "e38f82e62c596e1513e0dd57858f634b787890d5df05422c34b30e8727ade9b9",
+    "ros_ws/src/decision/decision/cargo_scene.py": "b6cde46cc1508e09064d1da7e7e3a437a6d9c87275314e1b6fa0b9d9464e495e",
+    "ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py": "39ce3db0bb293743c1897e1668152f2308cdfec53bd660ac96f3400c31207a48",
+    "ros_ws/src/camera_scan/camera_scan/decoder.py": "69fe9193dacb0f37ef55ed3c4a52087bb968974c13c5b16fcb42851bd40245c2",
+    "ros_ws/src/camera_scan/camera_scan/image_scanner.py": "8f345215aeec20434ba8395862032a247e7cc35028a374172d8a5c89bd2c197c"
+  }
+}

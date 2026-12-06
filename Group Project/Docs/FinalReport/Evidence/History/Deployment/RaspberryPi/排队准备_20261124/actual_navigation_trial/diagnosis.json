@@ -1,0 +1,44 @@
+{
+  "recorded_at": "2026-11-24T12:42:48.918597+00:00",
+  "trial": "Physical domain 75 navigation-only START -> D scan -> START",
+  "result": "aborted_before_D_scan",
+  "operator_observation": "有正常移动，随后停下",
+  "confirmed_events": [
+    "Fresh START QR decoded",
+    "NAV_START to D scan",
+    "FAULT wheel=1 latched",
+    "Mission cancelled, motors disabled",
+    "Post-abort four wheel speeds zero and lift PWM zero",
+    "Navigation service confirmed inactive"
+  ],
+  "lift_operations": [
+    "INIT"
+  ],
+  "completed_rack_scan": false,
+  "completed_return": false,
+  "fault_source": "firmware/chassis_lift/chassis_lift.ino control()",
+  "fault_conditions": {
+    "minimum_goal_mm_s": 25,
+    "no_forward_progress_ms": 950,
+    "checkpoint_progress_counts": 3,
+    "reverse_progress_counts_less_than": -32
+  },
+  "fault_branch_known": false,
+  "sensor_timeout_stops_during_motion": 43,
+  "reported_scan_age_range_s": [
+    0.300233,
+    0.384483
+  ],
+  "scan_timeout_change": {
+    "from_s": 0.3,
+    "to_s": 0.5,
+    "physical_retest_completed": false
+  },
+  "motor_fault_protection_changed": false,
+  "automatic_restart_performed": false,
+  "next_diagnostics": "Capture wheel targets, measured speeds and cumulative counts with sent commands before any subsequent trial; distinguish stalled/no-progress from reverse-progress fault. Reinitialize odometry and localization before navigation.",
+  "limitations": [
+    "No pre-fault wheel time series was recorded in this run; do not infer a damaged motor or exact fault branch.",
+    "Laser timeout tuning addresses repeated source-staleness pauses; wheel fault remains unresolved."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "result": {
+    "case": "A_loaded",
+    "status": 4,
+    "error_code": 0,
+    "min_via_distance_m": 0.5254607501992895,
+    "final_error_m": 0.05292496493938044,
+    "via_feedback_seen": false,
+    "elapsed_s": 3.7451703129997895
+  },
+  "explanation": "The native controller reached the final goal while bypassing the via point in a free-map folding route. The production change therefore retains separate navigation actions for all loaded routes."
+}

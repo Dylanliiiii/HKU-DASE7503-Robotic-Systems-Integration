@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-25",
+  "host_release": "643f0cae9ff512e7",
+  "host_packages_built": 6,
+  "firmware_application": {
+    "file": "chassis_lift.ino.bin",
+    "bytes": 350112,
+    "sha256": "2f8d4acd03e92ee6cfae6ee06734b27486441ae5b730e58828ca7675d82049e5",
+    "flash_offset": "0x10000"
+  },
+  "firmware_readback_sha256": "2f8d4acd03e92ee6cfae6ee06734b27486441ae5b730e58828ca7675d82049e5",
+  "firmware_readback_byte_comparison": "identical",
+  "device_mac": "74:4d:bd:3f:4d:a4",
+  "backup_directory": "/home/ray/dase7503_data/full_mission/firmware_20261125_operator",
+  "removed_firmware_conditions": [
+    "500 ms stationary dwell",
+    "filtered encoder-speed stationary gate",
+    "1.8 s no-wheel-progress fault",
+    "reverse encoder count fault",
+    "dt_ms > 100 stop",
+    "lift KEEP deadline",
+    "lift early-completion timing fault",
+    "lift output deadline"
+  ],
+  "retained_firmware_behavior": [
+    "300 ms velocity-stream loss stops wheels without fault latch; fresh velocity resumes",
+    "2000 ms finite PWM action definition",
+    "350 mm/s translation and 1200 mrad/s yaw limits",
+    "explicit STOP and actual output API failure",
+    "protocol validation and request idempotence"
+  ],
+  "local_validation": {
+    "bridge_tests": 76,
+    "decision_tests": 29,
+    "nav_launch_tests": 4,
+    "native_firmware_scenario_suite": "passed",
+    "esp32s3_compile": "passed"
+  },
+  "after_prepare": {
+    "wheels": {
+      "battery_mv": 6757,
+      "active": false,
+      "fault": false,
+      "command": [
+        0,
+        0,
+        0
+      ],
+      "target_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "speed_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s1_gpio_level": 0,
+      "encoder_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boot_id": 2726691654,
+      "drive_fault": false,
+      "received_ros_ns": 1795556995618627675,
+      "received_monotonic_ns": 12111069029243,
+      "wheel_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "wheel_speed_mps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physical_wheel_mapping_verified": false,
+      "board_sample_timestamp_available": false
+    },
+    "odom": true,
+    "chassis_bridge_parameter": true,
+    "dase7503_wheel_odometry_parameter": true,
+    "bridge": {
+      "operator_control": true,
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "ready_disabled",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.001,
+      "command_age_s": null,
+      "last_wheel_scaling": 1.0,
+      "rejected_commands": 0,
+      "fault_events": 0,
+      "odometry_published": false,
+      "lift_supported": true
+    },
+    "lift": {
+      "session_id": "72cdee49a56c43249c925b639a28d5df",
+      "fresh": true,
+      "operator_control": true,
+      "state_age_s": 0.1000577600007091,
+      "initialized": false,
+      "busy": false,
+      "estimated_position": "unknown",
+      "position_verified": false,
+      "reason": "waiting_lift_state",
+      "board": {
+        "boot": 2726691654,
+        "id": 0,
+        "phase": "idle",
+        "target": "none",
+        "estimate": "unknown",
+        "source": "unknown",
+        "complete": false,
+        "verified": false,
+        "fault": false,
+        "pulse_us": 0,
+        "duration_ms": 2000,
+        "error": "none"
+      },
+      "pending": null,
+      "last_result": null,
+      "results": []
+    },
+    "scan": 450,
+    "bt_navigator_parameter": "/home/ray/dase7503_full_mission/install/dase7503_nav/share/dase7503_nav/config/full_mission_no_recovery.xml",
+    "source": "/home/ray/dase7503_full_mission/releases/643f0cae9ff512e7/source"
+  },
+  "full_run_state": "inactive",
+  "full_stack_state": "active",
+  "motion_or_lift_started_after_update": false,
+  "full_hardware_mission_validated": false
+}

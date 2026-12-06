@@ -1,0 +1,16 @@
+{
+  "baseline_release": "3c245b2f7775e427",
+  "baseline_commit": "69ecf6e",
+  "baseline_seconds": 259.043694,
+  "decision_tests_mac": 173,
+  "decision_tests_pi": 173,
+  "ros_packages_built": 6,
+  "real_ros_parameter_roundtrip": "passed including partial rejection and restore",
+  "candidate_source_files_verified": 127,
+  "bash_syntax": "passed",
+  "hardware_started": false,
+  "active_release_changed": false,
+  "firmware_changed": false,
+  "physical_under_180_verified": false,
+  "backup_archive_sha256": "127bd86de40227af189b0c62c766255abffb183013b51085ccaa67373895c19b"
+}

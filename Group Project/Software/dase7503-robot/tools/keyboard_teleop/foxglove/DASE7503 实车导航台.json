@@ -1,0 +1,248 @@
+{
+  "configById": {
+    "3D!nav": {
+      "followTf": "base_link",
+      "cameraState": {
+        "distance": 3.7,
+        "perspective": false,
+        "phi": 0,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          1.16,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 0,
+        "fovy": 45,
+        "near": 0.01,
+        "far": 100
+      },
+      "scene": {
+        "transforms": {
+          "showLabel": false,
+          "visible": false
+        }
+      },
+      "transforms": {},
+      "layers": {},
+      "topics": {
+        "/map": {
+          "visible": true
+        },
+        "/scan": {
+          "visible": true,
+          "pointSize": 2,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo"
+        },
+        "/plan": {
+          "visible": true,
+          "lineWidth": 0.03
+        },
+        "/local_costmap/costmap": {
+          "visible": true
+        },
+        "/global_costmap/costmap": {
+          "visible": false
+        },
+        "/navigation_map": {
+          "visible": false
+        },
+        "/robot_description": {
+          "visible": false
+        }
+      },
+      "followMode": "follow-pose",
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {},
+      "foxglovePanelTitle": "二维导航图"
+    },
+    "RawMessages!cmd": {
+      "topicPath": "/mission/cmd_vel",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!state": {
+      "topicPath": "/chassis/state",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!pose": {
+      "topicPath": "/amcl_pose",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!status": {
+      "topicPath": "/chassis/status",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!qr": {
+      "topicPath": "/perception/qr",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "RawMessages!qrlast": {
+      "topicPath": "/dashboard/qr_last.data",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false,
+      "defaultExpanded": false
+    },
+    "Image!camera": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 60,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {},
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {
+        "imageTopic": "/camera/image_raw/compressed",
+        "rotation": 0,
+        "annotations": {}
+      }
+    },
+    "Indicator!qr-saved": {
+      "topic": "/dashboard/qr_saved",
+      "topicPath": "/dashboard/qr_saved",
+      "rules": [
+        {
+          "operator": "=",
+          "comparison": "=",
+          "rawValue": true,
+          "value": true,
+          "color": "#24a148",
+          "label": "已保存"
+        }
+      ],
+      "fallbackColor": "#343a40",
+      "fallbackLabel": "已保存",
+      "fontSize": 16
+    },
+    "Tab!main": {
+      "activeTabIdx": 0,
+      "tabs": [
+        {
+          "title": "导航",
+          "layout": {
+            "direction": "row",
+            "splitPercentage": 72,
+            "first": "3D!nav",
+            "second": {
+              "direction": "column",
+              "splitPercentage": 50,
+              "first": "RawMessages!cmd",
+              "second": {
+                "direction": "row",
+                "splitPercentage": 50,
+                "first": "RawMessages!state",
+                "second": "RawMessages!pose"
+              }
+            }
+          }
+        },
+        {
+          "title": "相机与扫码",
+          "layout": {
+            "direction": "column",
+            "splitPercentage": 64,
+            "first": "Image!camera",
+            "second": {
+              "direction": "row",
+              "splitPercentage": 50,
+              "first": "RawMessages!qr",
+              "second": {
+                "direction": "row",
+                "splitPercentage": 55,
+                "first": "RawMessages!qrlast",
+                "second": "Indicator!qr-saved"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "linkedGlobalVariables": [],
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "direction": "row",
+    "first": "Tab!main",
+    "second": "RawMessages!status",
+    "splitPercentage": 82
+  }
+}

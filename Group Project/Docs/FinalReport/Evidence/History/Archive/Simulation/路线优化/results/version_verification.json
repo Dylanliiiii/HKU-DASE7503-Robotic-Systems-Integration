@@ -1,0 +1,19 @@
+{
+  "original_changed_files": [],
+  "baseline_files_checked": 27,
+  "instrumentation_only_adds_contact_observation": true,
+  "physical_and_navigation_settings_unchanged": {
+    "mission_robot.urdf": true,
+    "mission_world.sdf": true,
+    "mission_nav2.yaml": true,
+    "mission_support.py": true
+  },
+  "candidate_modified_existing_files": [
+    "VALIDATION_zh.md",
+    "sim_rack_mission.py",
+    "README_zh.md",
+    "start_simulation.sh",
+    "mission.launch.py"
+  ],
+  "final_recheck": true
+}

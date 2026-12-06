@@ -1,0 +1,6 @@
+navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+navigation 1 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+localization ready True
+localization 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+localization 1 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)

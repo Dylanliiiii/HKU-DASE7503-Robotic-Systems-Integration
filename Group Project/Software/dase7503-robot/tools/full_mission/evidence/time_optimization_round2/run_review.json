@@ -1,0 +1,465 @@
+{
+  "run": "run_20261125T224550_025856Z",
+  "mission_log": "mission_20261125T224620_615931Z.jsonl",
+  "mission_log_sha256": "6653e657aa6fccf2b2808ceb33cbedbbbc61ec9c557ca28e26488b3b2b6a055c",
+  "successful_source_commit": "b2428f64cd266b72931377e01325616467eeeb1f",
+  "backup_sha256": "4741faf385b48e985cbb0a7978245368544b1418b26ba880d673a350da108c0c",
+  "total_change_s": -41.83248782157898,
+  "group_change_s": {
+    "heading": -0.1647500991821289,
+    "navigation": 2.029228687286377,
+    "short_moves": -24.097921133041382,
+    "qr": -9.654499769210815,
+    "lift": -0.036641836166381836
+  },
+  "interstage_change_s": -9.907903671264648,
+  "stages": [
+    {
+      "kind": "NAV",
+      "leg": "scan_approach",
+      "timestamp": "2026-11-25T22:46:31.196318+00:00",
+      "duration_s": 2.7148020267486572,
+      "odom_yaw_change_deg": 3.06818181818181,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_stage",
+      "timestamp": "2026-11-25T22:46:33.931124+00:00",
+      "duration_s": 4.015389919281006,
+      "odom_yaw_change_deg": -3.0852272727272902,
+      "initial_map": [
+        1.137590225857984,
+        0.10875822017743048,
+        0.05485367588933438
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_shift",
+      "timestamp": "2026-11-25T22:46:37.959169+00:00",
+      "duration_s": 4.607089042663574,
+      "odom_yaw_change_deg": -0.1704545454545464,
+      "initial_map": [
+        1.1214110412924667,
+        0.1100963795600702,
+        0.0019317927609671618
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan",
+      "timestamp": "2026-11-25T22:46:42.571980+00:00",
+      "duration_s": 2.0026419162750244,
+      "odom_yaw_change_deg": 0.0,
+      "initial_map": [
+        1.1453891969634942,
+        0.46551038092873515,
+        0.03579159232817283
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "pickup",
+      "timestamp": "2026-11-25T22:46:45.185762+00:00",
+      "duration_s": 6.797975063323975,
+      "odom_yaw_change_deg": -2.1136363636363757,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:46:54.128636+00:00",
+      "duration_s": 2.303640127182007,
+      "odom_yaw_change_deg": 5.982954545454554,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "drop_approach",
+      "timestamp": "2026-11-25T22:46:56.556266+00:00",
+      "duration_s": 3.8592050075531006,
+      "odom_yaw_change_deg": 3.392045454545461,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "drop",
+      "timestamp": "2026-11-25T22:47:00.489297+00:00",
+      "duration_s": 4.972701072692871,
+      "odom_yaw_change_deg": -7.193181818181833,
+      "initial_map": [
+        2.1147733188666504,
+        -0.3488256172101389,
+        0.13816606297036774
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit",
+      "timestamp": "2026-11-25T22:47:07.550072+00:00",
+      "duration_s": 3.386186122894287,
+      "odom_yaw_change_deg": -0.051136363636363924,
+      "initial_map": [
+        2.4154344519857744,
+        -0.36705032985560315,
+        -0.011029684290259193
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit_clear",
+      "timestamp": "2026-11-25T22:47:10.943330+00:00",
+      "duration_s": 4.668160915374756,
+      "odom_yaw_change_deg": 0.3920454545454504,
+      "initial_map": [
+        2.049446859028639,
+        -0.3463239475789723,
+        -0.005648467641826744
+      ]
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:47:15.632370+00:00",
+      "duration_s": 2.4132919311523438,
+      "odom_yaw_change_deg": -2.7784090909091,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "scan_approach",
+      "timestamp": "2026-11-25T22:47:18.073249+00:00",
+      "duration_s": 2.342007875442505,
+      "odom_yaw_change_deg": 12.494318181818189,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_stage",
+      "timestamp": "2026-11-25T22:47:20.433672+00:00",
+      "duration_s": 3.0779049396514893,
+      "odom_yaw_change_deg": -6.357954545454569,
+      "initial_map": [
+        0.461242485735935,
+        0.1281509708876511,
+        0.10490802070189853
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_shift",
+      "timestamp": "2026-11-25T22:47:23.515771+00:00",
+      "duration_s": 3.4417831897735596,
+      "odom_yaw_change_deg": -0.08522727272726685,
+      "initial_map": [
+        0.457595773574028,
+        0.131668662494363,
+        -0.021090950532199917
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan",
+      "timestamp": "2026-11-25T22:47:26.962865+00:00",
+      "duration_s": 4.204259872436523,
+      "odom_yaw_change_deg": 4.892045454545469,
+      "initial_map": [
+        0.4696523167468607,
+        -0.3224664276527513,
+        -0.09876233448952865
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "pickup",
+      "timestamp": "2026-11-25T22:47:31.300298+00:00",
+      "duration_s": 5.293993949890137,
+      "odom_yaw_change_deg": -1.8750000000000169,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:47:38.717793+00:00",
+      "duration_s": 2.5460729598999023,
+      "odom_yaw_change_deg": -1.5681818181818208,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "drop_approach",
+      "timestamp": "2026-11-25T22:47:41.337344+00:00",
+      "duration_s": 2.9558231830596924,
+      "odom_yaw_change_deg": 3.630681818181826,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "drop",
+      "timestamp": "2026-11-25T22:47:44.330558+00:00",
+      "duration_s": 4.6763458251953125,
+      "odom_yaw_change_deg": -0.20454545454546205,
+      "initial_map": [
+        1.7712911322746225,
+        -0.34878284283605215,
+        0.035897249977309795
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit",
+      "timestamp": "2026-11-25T22:47:51.111598+00:00",
+      "duration_s": 4.322161912918091,
+      "odom_yaw_change_deg": 0.20454545454546205,
+      "initial_map": [
+        2.056733531886887,
+        -0.37923944203002774,
+        0.014125047817563904
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit_clear",
+      "timestamp": "2026-11-25T22:47:55.461568+00:00",
+      "duration_s": 5.295623779296875,
+      "odom_yaw_change_deg": 0.3750000000000021,
+      "initial_map": [
+        1.679520707286845,
+        -0.3883291900701542,
+        0.005849963789877548
+      ]
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:48:00.781220+00:00",
+      "duration_s": 2.028773069381714,
+      "odom_yaw_change_deg": -8.710227272727277,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "scan_approach",
+      "timestamp": "2026-11-25T22:48:02.840225+00:00",
+      "duration_s": 1.6818420886993408,
+      "odom_yaw_change_deg": 1.380681818181826,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_stage",
+      "timestamp": "2026-11-25T22:48:04.577331+00:00",
+      "duration_s": 4.3820109367370605,
+      "odom_yaw_change_deg": 8.744318181818192,
+      "initial_map": [
+        0.9319854015102096,
+        0.09482372095380576,
+        -0.1240557163934373
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_shift",
+      "timestamp": "2026-11-25T22:48:08.964695+00:00",
+      "duration_s": 5.413023948669434,
+      "odom_yaw_change_deg": 1.0568181818181879,
+      "initial_map": [
+        0.9097384444792581,
+        0.1075800191362637,
+        0.00677575142067552
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan",
+      "timestamp": "2026-11-25T22:48:14.384687+00:00",
+      "duration_s": 2.9244790077209473,
+      "odom_yaw_change_deg": 0.051136363636363924,
+      "initial_map": [
+        0.9099989275559717,
+        -0.6320800252970696,
+        -0.02164505034332496
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "pickup",
+      "timestamp": "2026-11-25T22:48:17.451712+00:00",
+      "duration_s": 3.97799015045166,
+      "odom_yaw_change_deg": -0.35795454545454114,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:48:23.577307+00:00",
+      "duration_s": 3.10404109954834,
+      "odom_yaw_change_deg": 2.0625000000000115,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "drop_approach",
+      "timestamp": "2026-11-25T22:48:26.748175+00:00",
+      "duration_s": 4.027070045471191,
+      "odom_yaw_change_deg": -2.880681818181822,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "drop",
+      "timestamp": "2026-11-25T22:48:30.819444+00:00",
+      "duration_s": 4.804963111877441,
+      "odom_yaw_change_deg": -1.7045454545454515,
+      "initial_map": [
+        2.2839355017806438,
+        0.3494166478819081,
+        0.03866625918110495
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit",
+      "timestamp": "2026-11-25T22:48:37.746401+00:00",
+      "duration_s": 3.2753820419311523,
+      "odom_yaw_change_deg": 0.017045454545461004,
+      "initial_map": [
+        2.4247714263532187,
+        0.3894032840323188,
+        0.04366246477808745
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit_clear",
+      "timestamp": "2026-11-25T22:48:41.032179+00:00",
+      "duration_s": 3.8243308067321777,
+      "odom_yaw_change_deg": -1.7215909090909125,
+      "initial_map": [
+        2.0612137676585083,
+        0.35095018791110577,
+        0.06113094262266122
+      ]
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:48:44.880674+00:00",
+      "duration_s": 2.4078991413116455,
+      "odom_yaw_change_deg": -1.3465909090909103,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "scan_approach",
+      "timestamp": "2026-11-25T22:48:47.344043+00:00",
+      "duration_s": 5.46575403213501,
+      "odom_yaw_change_deg": -33.613636363636374,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_stage",
+      "timestamp": "2026-11-25T22:48:52.844337+00:00",
+      "duration_s": 12.268029928207397,
+      "odom_yaw_change_deg": 40.00568181818186,
+      "initial_map": [
+        0.48947134763536515,
+        0.09530335771269971,
+        -0.6736680915691495
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan_shift",
+      "timestamp": "2026-11-25T22:49:05.119262+00:00",
+      "duration_s": 9.68247103691101,
+      "odom_yaw_change_deg": -0.9886363636363756,
+      "initial_map": [
+        0.4864954914821912,
+        0.08622817535716137,
+        0.030203944134942307
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "scan",
+      "timestamp": "2026-11-25T22:49:14.811785+00:00",
+      "duration_s": 6.421237945556641,
+      "odom_yaw_change_deg": -0.903409090909096,
+      "initial_map": [
+        0.4509986586086815,
+        0.5494116819103037,
+        0.012770876163773657
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "pickup",
+      "timestamp": "2026-11-25T22:49:21.553831+00:00",
+      "duration_s": 7.21254301071167,
+      "odom_yaw_change_deg": 1.8579545454545559,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "transit",
+      "timestamp": "2026-11-25T22:49:30.895048+00:00",
+      "duration_s": 3.292894124984741,
+      "odom_yaw_change_deg": 2.0113636363636416,
+      "initial_map": null
+    },
+    {
+      "kind": "NAV",
+      "leg": "drop_approach",
+      "timestamp": "2026-11-25T22:49:34.280172+00:00",
+      "duration_s": 3.2544260025024414,
+      "odom_yaw_change_deg": 0.051136363636363924,
+      "initial_map": null
+    },
+    {
+      "kind": "DOCK",
+      "leg": "drop",
+      "timestamp": "2026-11-25T22:49:37.588037+00:00",
+      "duration_s": 5.884748935699463,
+      "odom_yaw_change_deg": -4.142045454545465,
+      "initial_map": [
+        1.757468086988413,
+        0.22113007024194795,
+        0.06528672639725985
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "exit",
+      "timestamp": "2026-11-25T22:49:45.691970+00:00",
+      "duration_s": 4.072012901306152,
+      "odom_yaw_change_deg": 0.32386363636363186,
+      "initial_map": [
+        2.067090860476847,
+        0.2582613763140721,
+        -0.02286219199101497
+      ]
+    },
+    {
+      "kind": "DOCK",
+      "leg": "end_scan",
+      "timestamp": "2026-11-25T22:49:49.775260+00:00",
+      "duration_s": 6.050631046295166,
+      "odom_yaw_change_deg": 57.59659090909091,
+      "initial_map": [
+        1.6888787968139194,
+        0.2637423180809516,
+        -0.018608379899554713
+      ]
+    }
+  ],
+  "end": {
+    "qr_wait_s": 8.457589149475098,
+    "operator_report": "No one moved the QR, camera or vehicle during the wait; image looked clear.",
+    "raw_images_recorded": false,
+    "root_cause": "Not determined. Bag first sees an END decode near the end of this stationary wait.",
+    "requested_change": "Add bounded fore/aft search like rack QR searches."
+  }
+}

@@ -1,0 +1,60 @@
+--- a/src/oradar_scan_node.cpp
++++ b/src/oradar_scan_node.cpp
+@@ -22,7 +22,7 @@
+ 
+   scan_pub_ = this->create_publisher<sensor_msgs::msg::LaserScan>(scan_topic_, 10);
+ 
+-  timer_ = this->create_wall_timer(std::chrono::seconds(1), [this]() {});
++  timer_ = this->create_wall_timer(std::chrono::milliseconds(1), [this]() { scanAndPublish(); });
+ }
+ 
+ void OradarScanNode::declareParameters()
+@@ -83,20 +83,17 @@
+ 
+ void OradarScanNode::scanAndPublish()
+ {
+-
+-  full_scan_data_st scan_data;
+-  rclcpp::Time start_scan_time;
+-  rclcpp::Time end_scan_time;
+-  double scan_duration;
+-  bool grab;
+-
+-  while (rclcpp::ok()) {
+-    start_scan_time = this->now();
+-    grab = device_.grabFullScanBlocking(scan_data, 1000);
+-    scan_duration = (end_scan_time.seconds() - start_scan_time.seconds());
+-    if (grab) { publishScan(&scan_data, start_scan_time, scan_duration); }
++  full_scan_data_st scan_data{};
++  const auto start_scan_time = this->now();
++  if (!device_.grabFullScanBlocking(scan_data, 200) || scan_data.vailtidy_point_num < 2) {
++    return;
++  }
++  const double scan_duration = (this->now() - start_scan_time).seconds();
++  if (scan_duration > 0) {
++    publishScan(&scan_data, start_scan_time, scan_duration);
+   }
+ }
++
+ double OradarScanNode::degToRad(const double deg) { return deg * M_PI / 180.0; }
+ 
+ void OradarScanNode::publishScan(full_scan_data_st *scan_frame, rclcpp::Time start_time, double scan_time)
+--- a/sdk/src/ord_lidar_driver.cpp
++++ b/sdk/src/ord_lidar_driver.cpp
+@@ -373,14 +373,12 @@
+ void OrdlidarDriver::disconnect()
+ {
+   rx_thread_exit_flag_ = true;
+-  if (serial_) {
+-    if (serial_->isOpen()) { serial_->closePort(); }
+-  }
+-
+   if (rx_thread_ && rx_thread_->joinable()) {
+     rx_thread_->join();
+     rx_thread_.reset();
+   }
++
++  if (serial_ && serial_->isOpen()) { serial_->closePort(); }
+ 
+   resetFullScanReady();
+   resetOneScanReady();

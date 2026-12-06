@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "checks": {
+    "delivery_and_collision": true,
+    "six_stationary_scans": true,
+    "end_after_delivery": true,
+    "scan_before_dock": true,
+    "choice_matches_cost": true,
+    "wheel_limits": true,
+    "mode_limits": true,
+    "start_rotation_in_place": true
+  },
+  "scans": {
+    "START": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5240000000000009
+    },
+    "RACKD_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5159999999999982
+    },
+    "RACKB_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5120000000000005
+    },
+    "RACKA_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5079999999999956
+    },
+    "RACKC_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5040000000000049
+    },
+    "END": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5120000000000005
+    }
+  },
+  "chosen_faces": {
+    "D": "east",
+    "B": "east",
+    "A": "east",
+    "C": "east"
+  },
+  "start_max_displacement_m": 0.0007489192428229738,
+  "command_peak_wheel_rad_s": 9.500000000000004,
+  "mode_limit_violations": 0,
+  "delivery_sim_s": 111.556,
+  "start_to_end_sim_s": 116.57199999999999,
+  "under_180_sim_s": true,
+  "timing_note": "Simulation only; END stop-clock rule unconfirmed; 100s is not an acceptance condition."
+}

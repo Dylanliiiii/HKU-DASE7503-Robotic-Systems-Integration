@@ -1,0 +1,9 @@
+{
+  "release": "3c245b2f7775e427",
+  "run": "run_20261125T215512_859114Z",
+  "duration_seconds": 259.043694,
+  "source_files_copied_and_verified": 182,
+  "backup": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/完整任务可恢复备份_20261126",
+  "baseline_src": "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/完整任务可恢复备份_20261126/verified_restore/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source",
+  "physical_testing": "Not ready; user requested offline optimization/validation first"
+}

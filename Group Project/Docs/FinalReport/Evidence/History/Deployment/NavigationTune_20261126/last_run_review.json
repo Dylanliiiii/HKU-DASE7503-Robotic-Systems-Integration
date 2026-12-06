@@ -1,0 +1,132 @@
+{
+  "run": "run_20261126T010039_245259Z",
+  "completed": true,
+  "start_to_complete_s": 172.115185,
+  "qr": [
+    "START",
+    "RACKA",
+    "RACKB",
+    "RACKC",
+    "RACKD",
+    "END"
+  ],
+  "lift_counts": {
+    "INIT": 1,
+    "UP": 4,
+    "DOWN": 4
+  },
+  "scene_before_d_scan": {
+    "event": "CARGO_SCENE",
+    "timestamp": "2026-11-26T01:03:13.808108+00:00",
+    "rehearsal": false,
+    "revision": 9,
+    "standing": {
+      "D": [
+        0.772,
+        0.605,
+        -3.14159265359
+      ],
+      "A": [
+        2.4293834404381687,
+        -0.3678737236818807,
+        0.013981329193920724
+      ],
+      "B": [
+        2.0753689603334693,
+        -0.36238860340938,
+        0.014202330562821414
+      ],
+      "C": [
+        2.431314810835783,
+        0.391431728682704,
+        0.056706546269360905
+      ]
+    },
+    "moved": [
+      "A",
+      "B",
+      "C"
+    ],
+    "attached": null,
+    "footprint": [
+      [
+        0.14,
+        0.095
+      ],
+      [
+        0.14,
+        -0.095
+      ],
+      [
+        -0.115,
+        -0.095
+      ],
+      [
+        -0.115,
+        0.095
+      ]
+    ],
+    "leg_half_spacing": [
+      0.06125,
+      0.17125
+    ],
+    "rack_geometries": {
+      "A": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19827576219561066
+        ]
+      },
+      "B": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19664611287842804
+        ]
+      },
+      "C": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20492250969401754
+        ]
+      }
+    },
+    "leg_width": 0.027499999999999997,
+    "carried_leg_radius": 0.0275,
+    "rack_half_size": [
+      0.075,
+      0.185
+    ],
+    "transit_rack_margin_m": 0.01,
+    "transit_map_policy": "whole_standing_rack_envelopes",
+    "pose_source": "measured rack layout and AMCL base pose; load slip is not measured"
+  },
+  "d_attachment": [
+    0.004022741205042662,
+    0.0026534353456736308,
+    0.010174517688989138
+  ]
+}

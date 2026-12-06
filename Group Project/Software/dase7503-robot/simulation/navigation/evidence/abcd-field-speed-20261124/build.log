@@ -1,0 +1,361 @@
+Starting >>> robot_interfaces
+Starting >>> dase7503_chassis_bridge
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+running develop
+running egg_info
+creating dase7503_chassis_bridge.egg-info
+writing dase7503_chassis_bridge.egg-info/PKG-INFO
+writing dependency_links to dase7503_chassis_bridge.egg-info/dependency_links.txt
+writing entry points to dase7503_chassis_bridge.egg-info/entry_points.txt
+writing requirements to dase7503_chassis_bridge.egg-info/requires.txt
+writing top-level names to dase7503_chassis_bridge.egg-info/top_level.txt
+writing manifest file 'dase7503_chassis_bridge.egg-info/SOURCES.txt'
+reading manifest file 'dase7503_chassis_bridge.egg-info/SOURCES.txt'
+writing manifest file 'dase7503_chassis_bridge.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/lib/python3.12/site-packages/dase7503-chassis-bridge.egg-link (link to .)
+Installing serial_bridge script to /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/lib/dase7503_chassis_bridge
+Installing wheel_odometry script to /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/lib/dase7503_chassis_bridge
+
+Installed /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge
+running symlink_data
+creating /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/ament_index
+creating /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/ament_index/resource_index
+creating /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/ament_index/resource_index/packages
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/resource/dase7503_chassis_bridge -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/ament_index/resource_index/packages
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/package.xml -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/README.md -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge
+creating /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/config
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/config/simulation_target.yaml -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/config
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/config/bridge_lift.yaml -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/config
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/config/bridge.yaml -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/config
+creating /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/launch
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/launch/lift.launch.py -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/launch
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/dase7503_chassis_bridge/launch/serial.launch.py -> /home/ros/abcd_check_20261124/build_ws/install/dase7503_chassis_bridge/share/dase7503_chassis_bridge/launch
+Finished <<< dase7503_chassis_bridge [0.93s]
+-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+-- Configuring done (2.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ros/abcd_check_20261124/build_ws/build/robot_interfaces
+[  2%] Generating Rust code for ROS interfaces
+[  2%] Built target robot_interfaces__rs
+[  2%] Built target ament_cmake_python_symlink_robot_interfaces
+[  5%] Generating type hashes for ROS interfaces
+[  5%] Built target robot_interfaces__rosidl_generator_type_description
+running egg_info
+creating robot_interfaces.egg-info
+writing robot_interfaces.egg-info/PKG-INFO
+writing dependency_links to robot_interfaces.egg-info/dependency_links.txt
+writing top-level names to robot_interfaces.egg-info/top_level.txt
+writing manifest file 'robot_interfaces.egg-info/SOURCES.txt'
+reading manifest file 'robot_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'robot_interfaces.egg-info/SOURCES.txt'
+[  5%] Built target ament_cmake_python_build_robot_interfaces_egg
+[  8%] Generating C++ code for ROS interfaces
+[  8%] Built target robot_interfaces__cpp
+[ 11%] Generating C code for ROS interfaces
+[ 14%] Building C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/qr_observation__description.c.o
+[ 17%] Building C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/qr_observation__type_support.c.o
+[ 20%] Building C object CMakeFiles/robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_interfaces/msg/detail/qr_observation__functions.c.o
+[ 22%] Linking C shared library librobot_interfaces__rosidl_generator_c.so
+[ 22%] Built target robot_interfaces__rosidl_generator_c
+[ 25%] Generating C type support for eProsima Fast-RTPS
+[ 28%] Building CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_interfaces/msg/detail/qr_observation__type_support_c.cpp.o
+[ 31%] Linking CXX shared library librobot_interfaces__rosidl_typesupport_fastrtps_c.so
+[ 31%] Built target robot_interfaces__rosidl_typesupport_fastrtps_c
+[ 34%] Generating C type support dispatch for ROS interfaces
+[ 37%] Building CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_interfaces/msg/qr_observation__type_support.cpp.o
+[ 40%] Linking CXX shared library librobot_interfaces__rosidl_typesupport_c.so
+[ 40%] Built target robot_interfaces__rosidl_typesupport_c
+[ 42%] Generating C++ introspection for ROS interfaces
+[ 45%] Building CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_interfaces/msg/detail/qr_observation__type_support.cpp.o
+[ 48%] Linking CXX shared library librobot_interfaces__rosidl_typesupport_introspection_cpp.so
+[ 48%] Built target robot_interfaces__rosidl_typesupport_introspection_cpp
+[ 51%] Generating C++ type support dispatch for ROS interfaces
+[ 54%] Building CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_interfaces/msg/qr_observation__type_support.cpp.o
+[ 57%] Linking CXX shared library librobot_interfaces__rosidl_typesupport_cpp.so
+[ 57%] Built target robot_interfaces__rosidl_typesupport_cpp
+[ 60%] Generating C introspection for ROS interfaces
+[ 62%] Building C object CMakeFiles/robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_interfaces/msg/detail/qr_observation__type_support.c.o
+[ 65%] Linking C shared library librobot_interfaces__rosidl_typesupport_introspection_c.so
+[ 65%] Built target robot_interfaces__rosidl_typesupport_introspection_c
+[ 68%] Generating C++ type support for eProsima Fast-RTPS
+[ 71%] Building CXX object CMakeFiles/robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_interfaces/msg/detail/dds_fastrtps/qr_observation__type_support.cpp.o
+[ 74%] Linking CXX shared library librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[ 74%] Built target robot_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 74%] Built target robot_interfaces
+[ 77%] Generating Python code for ROS interfaces
+[ 77%] Built target robot_interfaces__py
+[ 80%] Building C object CMakeFiles/robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robot_interfaces/msg/_qr_observation_s.c.o
+[ 82%] Linking C shared library librobot_interfaces__rosidl_generator_py.so
+[ 82%] Built target robot_interfaces__rosidl_generator_py
+[ 85%] Building C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 88%] Linking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[ 88%] Built target robot_interfaces_s__rosidl_typesupport_fastrtps_c
+[ 91%] Building C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_c.c.o
+[ 94%] Linking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so
+[ 94%] Built target robot_interfaces_s__rosidl_typesupport_c
+[ 97%] Building C object CMakeFiles/robot_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[100%] Linking C shared module rosidl_generator_py/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so
+[100%] Built target robot_interfaces_s__rosidl_typesupport_introspection_c
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/ament_index/resource_index/rosidl_interfaces/robot_interfaces
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/msg/QrObservation.json
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__functions.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__struct.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__type_support.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/qr_observation.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/library_path.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/library_path.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__builder.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__struct.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__traits.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__type_support.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/qr_observation.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/include/robot_interfaces/robot_interfaces/msg/detail/qr_observation__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/pythonpath.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/pythonpath.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.1.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces-0.1.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/__init__.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/__init__.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_qr_observation.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_qr_observation_s.c
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/robot_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/rust/Cargo.toml
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/rust/build.rs
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/rust/src/lib.rs
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/rust/src/msg.rs
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/rust/src/msg/rmw.rs
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/msg/QrObservation.idl
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/msg/QrObservation.msg
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/ament_index/resource_index/package_run_dependencies/robot_interfaces
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/ament_index/resource_index/parent_prefix_path/robot_interfaces
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/path.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/environment/path.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/local_setup.bash
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/local_setup.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/local_setup.zsh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/local_setup.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/package.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/ament_index/resource_index/packages/robot_interfaces
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfacesConfig-version.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/package.xml
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_c.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_c.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_typesupport_cpp.so" to ""
+Listing '/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces'...
+Compiling '/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/__init__.py'...
+Listing '/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg'...
+Compiling '/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/__init__.py'...
+Compiling '/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/python3.12/site-packages/robot_interfaces/msg/_qr_observation.py'...
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/lib/librobot_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/robot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /home/ros/abcd_check_20261124/build_ws/install/robot_interfaces/share/robot_interfaces/cmake/export_robot_interfaces__rosidl_generator_pyExport-noconfig.cmake
+Finished <<< robot_interfaces [5.62s]
+Starting >>> camera_scan
+running develop
+running egg_info
+creating camera_scan.egg-info
+writing camera_scan.egg-info/PKG-INFO
+writing dependency_links to camera_scan.egg-info/dependency_links.txt
+writing entry points to camera_scan.egg-info/entry_points.txt
+writing requirements to camera_scan.egg-info/requires.txt
+writing top-level names to camera_scan.egg-info/top_level.txt
+writing manifest file 'camera_scan.egg-info/SOURCES.txt'
+reading manifest file 'camera_scan.egg-info/SOURCES.txt'
+writing manifest file 'camera_scan.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ros/abcd_check_20261124/build_ws/install/camera_scan/lib/python3.12/site-packages/camera-scan.egg-link (link to .)
+Installing image_scanner script to /home/ros/abcd_check_20261124/build_ws/install/camera_scan/lib/camera_scan
+Installing mock_scanner script to /home/ros/abcd_check_20261124/build_ws/install/camera_scan/lib/camera_scan
+Installing qr_logger script to /home/ros/abcd_check_20261124/build_ws/install/camera_scan/lib/camera_scan
+
+Installed /home/ros/abcd_check_20261124/build_ws/build/camera_scan
+running symlink_data
+creating /home/ros/abcd_check_20261124/build_ws/install/camera_scan/share/ament_index
+creating /home/ros/abcd_check_20261124/build_ws/install/camera_scan/share/ament_index/resource_index
+creating /home/ros/abcd_check_20261124/build_ws/install/camera_scan/share/ament_index/resource_index/packages
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/camera_scan/resource/camera_scan -> /home/ros/abcd_check_20261124/build_ws/install/camera_scan/share/ament_index/resource_index/packages
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/camera_scan/package.xml -> /home/ros/abcd_check_20261124/build_ws/install/camera_scan/share/camera_scan
+Finished <<< camera_scan [0.72s]
+Starting >>> decision
+running develop
+running egg_info
+creating decision.egg-info
+writing decision.egg-info/PKG-INFO
+writing dependency_links to decision.egg-info/dependency_links.txt
+writing entry points to decision.egg-info/entry_points.txt
+writing requirements to decision.egg-info/requires.txt
+writing top-level names to decision.egg-info/top_level.txt
+writing manifest file 'decision.egg-info/SOURCES.txt'
+reading manifest file 'decision.egg-info/SOURCES.txt'
+writing manifest file 'decision.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ros/abcd_check_20261124/build_ws/install/decision/lib/python3.12/site-packages/decision.egg-link (link to .)
+Installing cargo_support script to /home/ros/abcd_check_20261124/build_ws/install/decision/lib/decision
+Installing observation_monitor script to /home/ros/abcd_check_20261124/build_ws/install/decision/lib/decision
+Installing run_mission script to /home/ros/abcd_check_20261124/build_ws/install/decision/lib/decision
+
+Installed /home/ros/abcd_check_20261124/build_ws/build/decision
+running symlink_data
+creating /home/ros/abcd_check_20261124/build_ws/install/decision/share/ament_index
+creating /home/ros/abcd_check_20261124/build_ws/install/decision/share/ament_index/resource_index
+creating /home/ros/abcd_check_20261124/build_ws/install/decision/share/ament_index/resource_index/packages
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/decision/resource/decision -> /home/ros/abcd_check_20261124/build_ws/install/decision/share/ament_index/resource_index/packages
+symbolically linking /home/ros/abcd_check_20261124/build_ws/build/decision/package.xml -> /home/ros/abcd_check_20261124/build_ws/install/decision/share/decision
+Finished <<< decision [0.73s]
+Starting >>> dase7503_nav
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found nav2_core: 1.3.14 (/opt/ros/jazzy/share/nav2_core/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0")
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Configuring done (1.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ros/abcd_check_20261124/build_ws/build/dase7503_nav
+[ 50%] Building CXX object CMakeFiles/operator_progress_checker.dir/src/operator_progress_checker.cpp.o
+[100%] Linking CXX shared library liboperator_progress_checker.so
+[100%] Built target operator_progress_checker
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav//progress_plugins.xml
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/lib/liboperator_progress_checker.so
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/config/mapper_params_online_async.yaml
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/config/nav2_params.yaml
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/config/robot_geometry.yaml
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/config/speed_profiles.yaml
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/launch/navigation.launch.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/launch/operator_profile.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/launch/robot_setup.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/launch/slam.launch.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/map/README.md
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/README.md
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/lib/dase7503_nav/velocity_guard.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/lib/dase7503_nav/navigation_scan.py
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/ament_index/resource_index/package_run_dependencies/dase7503_nav
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/ament_index/resource_index/parent_prefix_path/dase7503_nav
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/environment/ament_prefix_path.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/environment/path.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/environment/path.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/local_setup.bash
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/local_setup.sh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/local_setup.zsh
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/local_setup.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/package.dsv
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/ament_index/resource_index/packages/dase7503_nav
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/ament_index/resource_index/nav2_core__pluginlib__plugin/dase7503_nav
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/cmake/dase7503_navConfig.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/cmake/dase7503_navConfig-version.cmake
+-- Symlinking: /home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav/package.xml
+Finished <<< dase7503_nav [3.20s]
+
+Summary: 5 packages finished [10.4s]

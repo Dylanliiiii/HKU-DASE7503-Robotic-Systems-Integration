@@ -1,0 +1,39 @@
+组合键松开停车修复 — 2026-11-20
+
+问题与处置
+用户确认单方向前后/左右平移正常，但斜向组合全松开后有时仍沿一个方向继续运动。
+旧日志 keyboard_20261120_155856.events.jsonl 可见 A 的松键处理完成后，内部仍残留 W；
+直到用户按空格才清掉该方向。此前 25 ms 去重复处理未覆盖丢失 KeyRelease 的情况。
+立即关闭旧遥控链路，并通过 ID/STOP/STATUS 验证 active=0、四轮目标与反馈均为零。
+
+修复范围
+只修改 MacTeleop，ESP32 固件、限速和起步控制保持不变；起步顿挫按用户要求暂缓处理。
+hardware_keys.py 用 CGEventSourceKeyState 的 HIDSystemState=1 核对十个驾驶按键。
+避免使用 CombinedSessionState=0：排查时它仍显示 W/D 按下，HID 硬件状态已全部松开。
+每轮 GUI 检查及每次 V 指令发送前，清除已经物理松开的键，并重新计算指令。
+硬件查询只移除残留方向，不会凭轮询结果自动添加运动方向。
+硬件状态不可读时禁用并停车；启用/重连后仍要求释放旧键再重新按。
+真正仍按着一个键时，只保留该方向；两个键全松开时全部归零。
+保留 25 ms 自动重复处理、失焦停车、故障/断线禁用。
+启用按钮获得焦点时，空格也只执行停车，避免按钮默认空格行为重新启用。
+
+验证
+20 项测试通过，覆盖：双松键事件都丢失、漏一个松键、延迟到达的旧 KeyPress、
+单键真正保持、发送瞬间再次核对、硬件读取失败、停机后必须松开重按、断线和故障。
+输入检查模式 --keyboard-check 不启动 SSH/串口；用户确认四种斜向全松后显示“输出为零”。
+输入证据：keyboard_input_check_20261120_161233.jsonl。
+恢复新版实车遥控后，用户确认 W+A、W+D、S+A、S+D 四种组合全松均停车。
+实车证据：keyboard_20261120_161346.events.jsonl。
+STATE 覆盖 cmd=42,42,0 / 42,-42,0 / -42,42,0 / -42,-42,0，未见 fault=1。
+8 次最终硬件松键到收到 active=0、四轮目标为零的反馈约 0.048–0.176 s；
+这是日志中的通信/反馈确认间隔，不能当作机械制动时间保证。
+复测最后四轮目标和实际轮速均为零。
+
+入口
+Environment/raspberry-pi/键盘遥控.command
+Environment/raspberry-pi/组合键输入检查.command（仅键盘检查，不连接小车）
+
+API 与本机常量依据
+https://developer.apple.com/documentation/coregraphics/cgeventsource/keystate(_:key:)
+https://developer.apple.com/documentation/coregraphics/cgeventsourcestateid
+本机 macOS SDK CGEventTypes.h 确认 HIDSystemState=1；Events.h 确认所用虚拟键码。

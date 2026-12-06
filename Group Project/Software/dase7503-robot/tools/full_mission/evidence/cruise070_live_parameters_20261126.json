@@ -1,0 +1,116 @@
+{
+  "controller_limits": {
+    "FollowPath.max_vel_x": 0.7,
+    "FollowPath.min_vel_x": -0.7,
+    "FollowPath.max_vel_y": 0.7,
+    "FollowPath.min_vel_y": -0.7,
+    "FollowPath.max_speed_xy": 0.7,
+    "FollowPath.max_vel_theta": 1.6,
+    "FollowPath.min_speed_theta": 0.05,
+    "FollowPath.acc_lim_x": 0.6,
+    "FollowPath.acc_lim_y": 0.6,
+    "FollowPath.decel_lim_x": -0.6,
+    "FollowPath.decel_lim_y": -0.6,
+    "FollowPath.sim_time": 1.0
+  },
+  "temporary_loaded_and_fine_limits": {
+    "FollowPath.max_vel_theta": 0.0,
+    "FollowPath.min_speed_theta": 0.0,
+    "FollowPath.min_vel_x": -0.12,
+    "FollowPath.max_vel_x": 0.12,
+    "FollowPath.min_vel_y": -0.12,
+    "FollowPath.max_vel_y": 0.12
+  },
+  "restored": true,
+  "smoother": {
+    "max_velocity": [
+      0.7,
+      0.7,
+      1.6
+    ],
+    "min_velocity": [
+      -0.7,
+      -0.7,
+      -1.6
+    ],
+    "max_accel": [
+      0.6,
+      0.6,
+      0.8
+    ],
+    "max_decel": [
+      -0.6,
+      -0.6,
+      -0.8
+    ]
+  },
+  "sensors": {
+    "wheels": {
+      "battery_mv": 3714,
+      "active": false,
+      "fault": false,
+      "command": [
+        0,
+        0,
+        0
+      ],
+      "target_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "speed_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s1_gpio_level": 0,
+      "encoder_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boot_id": 1245174709,
+      "drive_fault": false,
+      "received_ros_ns": 1795617525220756802,
+      "received_monotonic_ns": 588867661609,
+      "wheel_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "wheel_speed_mps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physical_wheel_mapping_verified": false,
+      "board_sample_timestamp_available": false
+    },
+    "bridge": {
+      "operator_control": true,
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "ready_disabled",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.052,
+      "command_age_s": null,
+      "last_wheel_scaling": 1.0,
+      "rejected_commands": 0,
+      "fault_events": 0,
+      "odometry_published": false,
+      "lift_supported": true
+    },
+    "scan_beams": 449,
+    "odom_received": true
+  },
+  "no_navigation_goal_or_lift_sent": true,
+  "controller_final_state": 1
+}

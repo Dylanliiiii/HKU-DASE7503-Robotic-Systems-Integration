@@ -1,0 +1,38 @@
+{
+  "01_Folded": {
+    "slide_x_mm": 50.2185,
+    "shaft_y_mm": 48.0,
+    "maximum_tested_overlap_mm3": 0,
+    "checks": 28
+  },
+  "02_Shelf_Contact": {
+    "slide_x_mm": 38.467,
+    "shaft_y_mm": 104.25,
+    "maximum_tested_overlap_mm3": 0,
+    "checks": 28
+  },
+  "03_Lift_15mm": {
+    "slide_x_mm": 32.8857,
+    "shaft_y_mm": 119.25,
+    "maximum_tested_overlap_mm3": 0,
+    "checks": 28
+  },
+  "04_Maximum_Travel": {
+    "slide_x_mm": 17.2758,
+    "shaft_y_mm": 148.0,
+    "maximum_tested_overlap_mm3": 0,
+    "checks": 28
+  },
+  "05_Drag_Lift": {
+    "slide_x_mm": 38.4682,
+    "shaft_y_mm": 104.2465,
+    "maximum_tested_overlap_mm3": 0,
+    "checks": 28
+  },
+  "默认": {
+    "slide_x_mm": 50.2185,
+    "shaft_y_mm": 48.0,
+    "maximum_tested_overlap_mm3": 0,
+    "checks": 28
+  }
+}

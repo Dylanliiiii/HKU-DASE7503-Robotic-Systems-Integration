@@ -1,0 +1,16 @@
+{
+  "first_navigation_error": "ControllerTFError: map->odom age 0.749429832 s exceeded local_costmap default 0.3 s, although FollowPath was configured 0.8 s",
+  "secondary_error": "unexpected_active_while_disabled latched during STOP acknowledgement; recorded chassis states had fault=false",
+  "changes": [
+    "Remove active-after-disable fault latching; continue waiting for actual idle feedback",
+    "Expose actual fault details and capture pre-stop diagnostics",
+    "Set both costmap transform tolerances to existing FollowPath value 0.8 s"
+  ],
+  "verification": "49 targeted regressions passed by full_flow_audit; actual next motion not yet run",
+  "sha256": {
+    "ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/control.py": "2d88e79d27177c9a0a6a40a03b4bf2951f3d4a96bc879c1fce22b1e5423b12e3",
+    "ros_ws/src/decision/decision/mission.py": "345f788a595f5af84cb0b388ce6f22d72731898d6eccec43693477b864ffd39f",
+    "navigation/dase7503_nav/config/nav2_params.yaml": "e329c7f4d5ca705c66ffcb509099bc846f4f6e7e630cac82bd612269ba7968b9"
+  },
+  "no_firmware_flash": true
+}

@@ -1,0 +1,2 @@
+{"operator_mission": "/home/ros/abcd_check_20261124/build_ws/build/decision/decision/mission.py", "navigation_share": "/home/ros/abcd_check_20261124/build_ws/install/dase7503_nav/share/dase7503_nav", "progress_plugin_loadable": true, "robot_motion_started": false}
+PASS Nav2 operator progress plugin configured in isolated domain 94; no drive or goals.

@@ -1,0 +1,72 @@
+2026-11-20：取得运控代码前的准备结果
+
+一、已经放到树莓派的内容
+
+1. 实车导航配置（上次已完成）
+   /home/ray/dase7503_ws/src/dase7503_nav
+   新车轮廓、前置雷达、全向模型、Nav2 启动、速度限制及建图入口。
+
+2. 本次补充的路线参考包
+   /home/ray/dase7503_assets/route_reference_20261120
+   - mission_plan_reference.json：D→A→B→C、起终点、双面扫码候选位置、投放/退出目标。
+   - maps：当前仿真的 2 cm 地图（YAML + PGM）。
+   - algorithms：原全向跟随、制动、速度包络、路线策略、雷达几何纯函数。
+   - evidence：89.736 s 仿真版本的事件和验收摘要。
+   - simulation_only：Gazebo 真值/理想挂接相关代码的非执行参考副本。
+   所有坐标标明为仿真参考；未自动载入实车导航，未假定已经与现场地图配准。
+   仅加载静态地图不等于运行完整任务：仿真还动态维护货架障碍和承载状态。
+   原全向跟随算法已同步，但实车默认控制器仍是上次配置的 DWB，尚未切换。
+
+3. 本次新增的扫码内容落盘包
+   /home/ray/dase7503_ws/src/dase7503_qr_log
+   已在 Pi 构建安装，复用已有相机消息接口，不改动原扫码代码。
+   默认记录目录：/home/ray/dase7503_data/qr（SD 卡 /dev/mmcblk0p2 上）。
+   JSONL 保存原文、时间、类型、货架和格式标记；每条 flush/fsync 后才通知保存成功。
+   同一结果 2 秒内去重；simulated=true 的消息不保存；不同运行生成不同文件。
+   真实相机与记录组合入口：ros2 launch dase7503_qr_log camera_record.launch.py
+   仅运行记录器的入口：ros2 launch dase7503_qr_log logger.launch.py
+   环境准备命令见 dase7503_qr_log/README.md。
+
+二、相机代码确实已经存在
+
+摄像头驱动和 libcamera：/home/ray/camera_ws/src
+二维码识别：/home/ray/.local/share/dase7503/current/source/ros_ws/src/camera_scan
+真实相机入口：同一源码目录下 robot_bringup/launch/camera.launch.py
+消息定义：同一源码目录下 robot_interfaces/msg/QrObservation.msg
+解码器实测加载成功：wechat_qrcode，OpenCV 4.6.0。
+当前后台 dase7503-robot.service 仍运行 mock.launch.py（模拟扫码），不是实际摄像头采集。
+本次使用构建好的 libcamera cam -l 枚举，输出 Available cameras:，列表为空。
+这说明该 libcamera 环境本次没有识别到相机，不能据此宣称摄像头已连通。
+
+三、本次验证
+
+- 新落盘包 colcon 构建和组合启动参数解析通过。
+- ROS domain 90、本机发现范围，使用生成的测试二维码图片，不接电机。
+- 图片经过树莓派已有 image_scanner 解码，原文成功写入 SD 卡。
+- 模拟消息拒绝、重复结果去重、中文/换行/引号原文保留、格式不合法文本记录通过。
+- 重启记录器后旧文件不变，新结果写入新文件，进程退出后文件仍可读。
+- 路线相关 16 项纯函数测试通过。
+- 地图可读；路线坐标转换、边界和双面扫码候选数据检查通过。
+- 上传文件与 Mac 源码 SHA256 一致。
+- 测试进程已停止；原有后台服务保持 active。
+- SD 卡约 48 GiB 可用；未重刷系统、写入 ESP32 或发送实车运动指令。
+
+本次源码、测试程序、测试日志和结果在 Mac 本目录保存。
+树莓派原始检查记录：/home/ray/dase7503_preparation_checks/20261120
+安装前备份：/home/ray/dase7503-backups/qr_prepare_20261120/workspace_install_before.tar.gz
+
+四、在运控代码到手前还能独立验证的内容
+
+接好摄像头后，可直接做真实二维码扫码与 SD 卡文件核对，无需等待电机代码。
+接好雷达并确认驱动后，可先查看真实扫描、方向和坐标变换。
+同时可以核对场地尺寸、现有地图与现场原点/朝向以及实际二维码全文。
+以上设备未接通时，不能将离线测试当作实物验收。
+
+五、拿到运控代码后再接的部分
+
+ESP32 通信协议、轮速方向/单位、编码器里程计、odom→base_link TF、升降请求/反馈。
+然后验证低速实车运动、雷达/里程计对准、承载轮廓切换和一架完整搬运。
+现有地图先核对和尝试定位，效果不足再实地扫描建图。
+最后重新验证四架全流程是否能在 90 s 内完成；仿真 89.736 s 不是实车保证。
+
+相机职责保持：只识别和保存二维码内容；不提供视觉位姿，不参与精确位置/角度定位。

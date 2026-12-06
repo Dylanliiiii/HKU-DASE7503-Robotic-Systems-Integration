@@ -1,0 +1,101 @@
+2026-11-26：任务计时优化候选版，尚未实车验收
+
+已在独立副本完成软件改动与离线验证。保底来源是刚跑完的实车版本 3c245b2f7775e427，
+对应 run_20261125T215512_859114Z；从读取 START 到 MISSION_COMPLETE 实测 259.043694 秒。
+三分钟目标仍未达成验证；不能把模型耗时或减少的指令条数当作实车节省的秒数。
+
+本轮改动
+
+1. 停止已合格方向上的微调。
+   efficient 档中，角度已经在允许范围内时，位置继续对中也不再追求角度误差为零。
+   超出原范围立即恢复纠偏；正在纠偏时进入范围内侧再停止，减少阈值附近来回开关。
+   单个平移方向也可提前安静下来，两轴允许值各为原径向位置阈值 / sqrt(2)，
+   因而不会出现“两轴都不动了，但合成位置误差仍超标”的盲区。
+   原有到位与停车条件保留：普通短动作 0.012 m / 0.04 rad，架内精对中 0.007 m / 0.025 rad。
+   这些是控制程序的判定值，不代表外部测量确认过的真实绝对精度。
+   不对各车轮单独删除小速度：麦克纳姆轮完成有效平移时，本来就可能有某个轮子转得很慢。
+
+2. 对持续运动不足的末端动作提供受制动距离限制的补偿。
+   仅在小误差区持续 0.5 秒实际速度不足原指令的一半时启用。
+   速度仍不超过原来的巡航上限、0.25 秒延迟假设及制动距离包络，不强设全程最低速度。
+   停车、方向变化、失去新架腿观测或切换粗/精控制时清除旧的补偿状态。
+   停止速度阈值和新鲜架腿观测要求不变。无法运动时仍不会谎报已经到位。
+   这只是有边界的候选补偿；没有修改或刷写电机固件，也没有确认实际低速不足的唯一原因。
+
+3. 减少导航交接开销。
+   参数和场景服务的客户端只创建一次；同一服务的多参数批量读写并逐项验证响应。
+   四个 XY 限制的“读取、修改、恢复”由 12 次请求减为 3 次；恢复值来自服务器的真实原值。
+   部分写入失败必须停车并恢复整批原值；转向限制恢复失败时仍尝试恢复角度容差。
+   合并 A 的完全相同 transit_center / scan_approach 目标，保留 scan_approach 动作及其制动策略。
+   不合并只是相近的点，也没有改变 B/C/D 的通道坐标或引入连续穿越导航。
+   普通跟踪诊断不再每条同步 fsync；扫码、升降、到位、终止等关键事件仍立即同步。
+
+4. 增加对照与计时证据。
+   每段结束记录各方向省去的小指令次数、持续低响应补偿次数。
+   execution.json 记录 motion_profile，便于区分 baseline 与 efficient。
+   summarize_timing.py 读取任务日志，统计 START 到完成时间及各段耗时。
+   它要求完整 A/B/C/D 顺序、真实图像二维码、四升四降和进/落架完成记录，
+   不把跳过二维码、续跑、仿真、只导航或中途退出当作三分钟达标。
+   重复 WAIT_QR 的微调时间计入同一扫码阶段；正好 180 秒不算“180 秒以内”。
+
+D 窄缝的 scan_stage / scan_shift 继续使用保底控制曲线、速度与精度；没有扩大通过速度。
+货架场景、载荷轮廓、地图更新、升降时长、倒退出架的侧滑限制和原路线均保留。
+现场尚未就位，本轮没有启动实车控制、切换实车 source/install 或刷写固件。
+
+验证与已知边界
+
+Mac 的 173 项回归测试通过，包括服务批量拒绝后的恢复、取消/失败处理、延迟与惯性模型、
+原录制架腿观测、合格角度抑制、越界纠偏以及计时工具拒绝不完整任务。
+树莓派独立目录内的 6 个 ROS 包构建成功，真实 ROS 服务接口对照测试通过。
+接口测试只使用自建的假参数服务器，domain 93、LOCALHOST，未打开硬件接口。
+最终树莓派复验及源文件哈希结果见 pi_final_checks.log；构建日志见 pi_build.log。
+
+short_motion_models.json 使用最新版 24 个固定目标的初始几何，比较延迟控制模型。
+常规模型两版同为 78.4 秒，优化版减少 148 次不必要的轴向指令；这些指令与有效移动并行，
+不能换算为节省 14.8 秒。另两种模型总时间差约正负 0.1 秒，没有证明明显的总耗时收益。
+一个细对中低速死区示例中，原版在模型 30 秒观察窗内未完成，新版 2.3 秒完成；
+这说明边界逻辑能处理该测试条件，不能外推到实际四个货架或整轮时间。
+模型未校准真实静摩擦、负载、电池、编码器量化、打滑和定位漂移，也不包含实时变化的 pickup 轨迹。
+在较迟缓的模型里，原有窄缝/单向倒退也会出现停车后的余移；本轮保持原行为，未把它隐藏为零。
+
+基线短动作 165.05 秒，普通导航 42.37 秒，扫码及扫码微调 19.23 秒，升降 16.47 秒，
+起点转正 4.02 秒，其余交接 11.90 秒。要进三分钟仍需实测证明至少减少 79.04 秒。
+目前完成的是减少多余指令和交接开销的候选版；下一阶段需要空车、载货和架内短段对照，
+再验证完整任务是否低于 180 秒并可重复。已知 D 间距问题仍需现场观察。
+
+可复现的离线命令（在本工作副本根目录运行，不会驱动小车）
+
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=ros_ws/src/dase7503_chassis_bridge:ros_ws/src/decision:ros_ws/src/camera_scan python3 -m unittest discover -s ros_ws/src/decision/test -q
+PYTHONDONTWRITEBYTECODE=1 python3 tools/full_mission/check_short_motion.py --output /tmp/dase-short-motion.json
+python3 tools/full_mission/summarize_timing.py <某轮任务的 mission_*.jsonl> --require-under-180
+
+版本和恢复
+
+本地独立工作副本：
+/Users/dylanli/.codex/worktrees/mission-under-180s/dase7503-robot
+本地保底快照提交：69ecf6e（精确复制部署版本的源文件后建立）。
+另一聊天的 full-mission-sim-map 工作副本没有被本轮修改。
+
+本地完整备份：
+/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/Backups/完整任务可恢复备份_20261126
+树莓派独立备份：
+/home/ray/dase7503_backups/complete_20261126_3c245b2f7775e427
+备份含匹配 source/install、依赖工作区、运行日志、已经核对过的固件及构建产物。
+备份校验和恢复演练已经完成；操作方法见备份目录的“先读我_备份与恢复.txt”。
+restore_on_pi.py 默认仅检查，--activate 要求相关服务停止，只切换成对的 source/install，不启动和不刷写。
+
+当前实车仍指向：
+/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source
+/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install
+候选版只在独立离线目录构建：
+/home/ray/dase7503_offline_timing/microtrim-dVX33mgp
+
+候选 runtime 默认 efficient，直接 mission 命令默认 baseline。
+DASE_MOTION_PROFILE=baseline 可供候选 runtime 选择旧短距控制和旧重复点行为；
+直接调用 run_mission 时使用 --motion-profile baseline。
+Mac 运行入口支持 run --motion-profile baseline（或 efficient），会把选项传递到 systemd 用户服务。
+该开关不撤销服务复用和日志改动，因此它是局部 A/B 对照开关，不等于恢复完整保底版本。
+完整恢复应使用已校验的匹配版本及备份恢复工具。当前保底仍在使用，不需要执行恢复。
+
+完整候选源文件包（未部署）与校验值另存于：
+/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Deployment/TimeOptimization_20261126

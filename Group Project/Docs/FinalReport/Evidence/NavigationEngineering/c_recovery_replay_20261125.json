@@ -1,0 +1,412 @@
+{
+  "run": "run_20261125T114613_621524Z",
+  "bag_sha256": "b78ca402b13adf5e774d0a885baadb016de9da11ea0f134c21ccf9838618fcec",
+  "original_reason": "Nav2 failed drop_approach: status=6, error=208, stalled=False; no verified free retreat, stopped",
+  "frames": [
+    {
+      "scan_stamp_ns": 1795607437318287979,
+      "previous_self_blockers": 12,
+      "previous_choice": null,
+      "new_choice": null,
+      "diagnostic": {
+        "carried_leg_returns_excluded": 26,
+        "external_points": 287,
+        "scan_valid": true,
+        "candidates": [
+          {
+            "delta_base": [
+              -0.08,
+              0.0
+            ],
+            "initial_clearance_m": 0.2998563718012808,
+            "endpoint_clearance_m": 0.3468599798411761,
+            "clear": false,
+            "rejection": {
+              "reason": "unobserved_swept_edge",
+              "step": 1,
+              "point_base": [
+                -0.135,
+                -0.11
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              0.08
+            ],
+            "initial_clearance_m": 0.2998563718012808,
+            "endpoint_clearance_m": 0.3370336700245898,
+            "clear": false,
+            "rejection": {
+              "reason": "unobserved_swept_edge",
+              "step": 1,
+              "point_base": [
+                0.14412371896386328,
+                0.13171061673925144
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              -0.08
+            ],
+            "initial_clearance_m": 0.2998563718012808,
+            "endpoint_clearance_m": 0.2340299292463544,
+            "clear": false,
+            "rejection": {
+              "reason": "clearance_not_improved"
+            }
+          }
+        ],
+        "last_rejection": {
+          "reason": "unobserved_swept_edge",
+          "step": 1,
+          "point_base": [
+            0.14412371896386328,
+            0.13171061673925144
+          ]
+        }
+      }
+    },
+    {
+      "scan_stamp_ns": 1795607437420029238,
+      "previous_self_blockers": 14,
+      "previous_choice": null,
+      "new_choice": null,
+      "diagnostic": {
+        "carried_leg_returns_excluded": 24,
+        "external_points": 288,
+        "scan_valid": true,
+        "candidates": [
+          {
+            "delta_base": [
+              0.0,
+              0.08
+            ],
+            "initial_clearance_m": 0.006446385631419981,
+            "endpoint_clearance_m": 0.07520731371580452,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.09126676336693708,
+                -0.18159810411525765
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              -0.08,
+              0.0
+            ],
+            "initial_clearance_m": 0.006446385631419981,
+            "endpoint_clearance_m": 0.07347280980490788,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.09126676336693708,
+                -0.18159810411525765
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              -0.08
+            ],
+            "initial_clearance_m": 0.006446385631419981,
+            "endpoint_clearance_m": 0.0,
+            "clear": false,
+            "rejection": {
+              "reason": "clearance_not_improved"
+            }
+          }
+        ],
+        "last_rejection": {
+          "reason": "observed_obstacle",
+          "step": 0,
+          "point_base": [
+            0.09126676336693708,
+            -0.18159810411525765
+          ]
+        }
+      }
+    },
+    {
+      "scan_stamp_ns": 1795607437516726905,
+      "previous_self_blockers": 12,
+      "previous_choice": null,
+      "new_choice": null,
+      "diagnostic": {
+        "carried_leg_returns_excluded": 22,
+        "external_points": 291,
+        "scan_valid": true,
+        "candidates": [
+          {
+            "delta_base": [
+              0.0,
+              0.08
+            ],
+            "initial_clearance_m": 0.00750375142643922,
+            "endpoint_clearance_m": 0.07719458878960657,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.09121408477182245,
+                -0.18361576206268931
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              -0.08,
+              0.0
+            ],
+            "initial_clearance_m": 0.00750375142643922,
+            "endpoint_clearance_m": 0.07453017559992711,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.09121408477182245,
+                -0.18361576206268931
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              -0.08
+            ],
+            "initial_clearance_m": 0.00750375142643922,
+            "endpoint_clearance_m": 0.0,
+            "clear": false,
+            "rejection": {
+              "reason": "clearance_not_improved"
+            }
+          }
+        ],
+        "last_rejection": {
+          "reason": "observed_obstacle",
+          "step": 0,
+          "point_base": [
+            0.09121408477182245,
+            -0.18361576206268931
+          ]
+        }
+      }
+    },
+    {
+      "scan_stamp_ns": 1795607437614368756,
+      "previous_self_blockers": 12,
+      "previous_choice": null,
+      "new_choice": null,
+      "diagnostic": {
+        "carried_leg_returns_excluded": 22,
+        "external_points": 291,
+        "scan_valid": true,
+        "candidates": [
+          {
+            "delta_base": [
+              0.0,
+              0.08
+            ],
+            "initial_clearance_m": 0.005941098428718122,
+            "endpoint_clearance_m": 0.0766878881888706,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.08953139531721746,
+                -0.18333579105306197
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              -0.08,
+              0.0
+            ],
+            "initial_clearance_m": 0.005941098428718122,
+            "endpoint_clearance_m": 0.07296752260220601,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.08953139531721746,
+                -0.18333579105306197
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              -0.08
+            ],
+            "initial_clearance_m": 0.005941098428718122,
+            "endpoint_clearance_m": 0.0,
+            "clear": false,
+            "rejection": {
+              "reason": "clearance_not_improved"
+            }
+          }
+        ],
+        "last_rejection": {
+          "reason": "observed_obstacle",
+          "step": 0,
+          "point_base": [
+            0.08953139531721746,
+            -0.18333579105306197
+          ]
+        }
+      }
+    },
+    {
+      "scan_stamp_ns": 1795607437722739145,
+      "previous_self_blockers": 12,
+      "previous_choice": null,
+      "new_choice": null,
+      "diagnostic": {
+        "carried_leg_returns_excluded": 22,
+        "external_points": 288,
+        "scan_valid": true,
+        "candidates": [
+          {
+            "delta_base": [
+              -0.08,
+              0.0
+            ],
+            "initial_clearance_m": 0.003900092696199936,
+            "endpoint_clearance_m": 0.07092651686968783,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.09027757589544536,
+                -0.18244798717472754
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              0.08
+            ],
+            "initial_clearance_m": 0.003900092696199936,
+            "endpoint_clearance_m": 0.06635499177079662,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.09027757589544536,
+                -0.18244798717472754
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              -0.08
+            ],
+            "initial_clearance_m": 0.003900092696199936,
+            "endpoint_clearance_m": 0.0,
+            "clear": false,
+            "rejection": {
+              "reason": "clearance_not_improved"
+            }
+          }
+        ],
+        "last_rejection": {
+          "reason": "observed_obstacle",
+          "step": 0,
+          "point_base": [
+            0.09027757589544536,
+            -0.18244798717472754
+          ]
+        }
+      }
+    },
+    {
+      "scan_stamp_ns": 1795607437817490553,
+      "previous_self_blockers": 12,
+      "previous_choice": null,
+      "new_choice": null,
+      "diagnostic": {
+        "carried_leg_returns_excluded": 23,
+        "external_points": 290,
+        "scan_valid": true,
+        "candidates": [
+          {
+            "delta_base": [
+              0.0,
+              0.08
+            ],
+            "initial_clearance_m": 0.006558823784822693,
+            "endpoint_clearance_m": 0.07771452522026501,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.08960006290661382,
+                -0.18436191674394395
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              -0.08,
+              0.0
+            ],
+            "initial_clearance_m": 0.006558823784822693,
+            "endpoint_clearance_m": 0.07358524795831059,
+            "clear": false,
+            "rejection": {
+              "reason": "observed_obstacle",
+              "step": 0,
+              "point_base": [
+                0.08960006290661382,
+                -0.18436191674394395
+              ]
+            }
+          },
+          {
+            "delta_base": [
+              0.0,
+              -0.08
+            ],
+            "initial_clearance_m": 0.006558823784822693,
+            "endpoint_clearance_m": 0.0,
+            "clear": false,
+            "rejection": {
+              "reason": "clearance_not_improved"
+            }
+          }
+        ],
+        "last_rejection": {
+          "reason": "observed_obstacle",
+          "step": 0,
+          "point_base": [
+            0.08960006290661382,
+            -0.18436191674394395
+          ]
+        }
+      }
+    }
+  ],
+  "self_endpoint_conflict_removed_in_all_frames": true,
+  "authorized_retreat_frames": 0,
+  "limitation": "Offline endpoint/visibility replay without a static-map veto. This is not NavFn execution or proof of a safe real retreat. Self-mask matches remain occluded in visibility checks; unknown space and external boundary returns can still reject movement. The original exact selected scan stamp was not logged."
+}

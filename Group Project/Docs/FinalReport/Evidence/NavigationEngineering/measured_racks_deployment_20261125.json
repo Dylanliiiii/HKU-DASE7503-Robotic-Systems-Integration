@@ -1,0 +1,28 @@
+{
+  "release": "/home/ray/dase7503_full_mission/releases/e88a71794e7c2ec8/source",
+  "sha256": {
+    "ros_ws/src/decision/decision/mission.py": "f7dc6168c51f37a9ab962d8a5d30b03ba126e68a4141fde93ac2001d00d6e5ec",
+    "ros_ws/src/decision/decision/cargo_scene.py": "9603d90911de3e7336f34aa731deadf8bd14932025406dafef8adba51dea7fa9",
+    "ros_ws/src/decision/decision/navigation_recovery.py": "b554a3f28bcf2186ddb56149820576dc6a076340a40c04f55dce111949fb7c0c",
+    "tools/full_mission/plan.json": "c17d611fc3289cc8f504b370c631501647e56e42bcda8a0f425a8f716a40ff2b",
+    "navigation/dase7503_nav/launch/navigation.launch.py": "5a4bfd0f765f1bacf0ddd9f161dd92c19d07574aac89f4a973e0b0dade2a83f7"
+  },
+  "services": {
+    "dase7503-full-stack.service": "inactive",
+    "dase7503-full-run.service": "inactive"
+  },
+  "local_matches": {
+    "ros_ws/src/decision/decision/mission.py": true,
+    "ros_ws/src/decision/decision/cargo_scene.py": true,
+    "ros_ws/src/decision/decision/navigation_recovery.py": true,
+    "tools/full_mission/plan.json": true,
+    "navigation/dase7503_nav/launch/navigation.launch.py": true
+  },
+  "verification": {
+    "decision_tests": 94,
+    "navigation_tests": 16,
+    "static_segments": 48,
+    "field_motion_tested": false,
+    "firmware_changed": false
+  }
+}

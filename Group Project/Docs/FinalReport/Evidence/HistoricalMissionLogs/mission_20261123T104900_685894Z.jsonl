@@ -1,0 +1,11 @@
+{"event": "PREFLIGHT", "timestamp": "2026-11-23T10:49:01.110669+00:00", "rehearsal": true}
+{"event": "LIFT_REQUEST", "timestamp": "2026-11-23T10:49:01.871789+00:00", "rehearsal": true, "operation": "INIT"}
+{"event": "LIFT_CONFIRMED", "timestamp": "2026-11-23T10:49:01.922044+00:00", "rehearsal": true, "operation": "INIT", "request_id": 1, "command_completed": false, "estimated_position": "down", "position_verified": false}
+{"event": "WAIT_QR", "timestamp": "2026-11-23T10:49:01.926312+00:00", "rehearsal": true, "expected": "START"}
+{"event": "QR_SAVED", "timestamp": "2026-11-23T10:49:02.116332+00:00", "rehearsal": true, "raw_text": "START", "kind": "start", "rack": "", "team_token": "", "image_stamp_ns": 1795430942072486149, "simulated": true}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:49:02.120561+00:00", "rehearsal": true, "leg": "scan", "pose": [0.1, 0.0, 0.0]}
+{"event": "NAV_ARRIVED_STOPPED", "timestamp": "2026-11-23T10:49:03.472121+00:00", "rehearsal": true, "leg": "scan"}
+{"event": "WAIT_QR", "timestamp": "2026-11-23T10:49:03.479120+00:00", "rehearsal": true, "expected": "RACKA_T3S7"}
+{"event": "QR_SAVED", "timestamp": "2026-11-23T10:49:04.099317+00:00", "rehearsal": true, "raw_text": "RACKA_T3S7", "kind": "rack", "rack": "A", "team_token": "T3S7", "image_stamp_ns": 1795430944072577518, "simulated": true}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:49:04.105326+00:00", "rehearsal": true, "leg": "pickup", "pose": [0.2, 0.0, 0.0]}
+{"event": "MISSION_ABORTED", "timestamp": "2026-11-23T10:49:05.082450+00:00", "rehearsal": true, "reason": "Nav2 failed pickup: status=6, error=1"}

@@ -1,0 +1,117 @@
+{
+  "trial": "optimized_20261122_155403",
+  "implementation": "final_car_urdf_vmware",
+  "passed": true,
+  "all_four_delivered": true,
+  "contact_detection_received_all_models": true,
+  "no_unexpected_contact_observed": true,
+  "transport_clearance_passed": true,
+  "elapsed_sim_s": 79.536,
+  "prestart_sim_s": 1.304,
+  "total_motion_sim_s": 80.84,
+  "elapsed_wall_s": 113.97,
+  "drops_elapsed_sim_s": {
+    "D": 18.38,
+    "A": 33.78,
+    "B": 55.08,
+    "C": 73.98
+  },
+  "path_m": 14.4736,
+  "total_path_m": 14.518,
+  "rotation_deg": 124.92,
+  "distance_by_phase_m": {
+    "prestart": 0.04432464649561367,
+    "D_approach": 1.141166428278381,
+    "D_loaded": 2.2298879275002164,
+    "D_exit": 0.2815768311438354,
+    "A_approach": 1.9060155548622963,
+    "A_loaded": 0.5249648020100057,
+    "A_exit": 0.27145728177000084,
+    "B_approach": 2.200568476038984,
+    "B_loaded": 1.8322007582613982,
+    "B_exit": 0.2680038251005699,
+    "C_approach": 2.2934987787848162,
+    "C_loaded": 1.0275057465411754,
+    "C_exit": 0.27082251583977474,
+    "end_scan": 0.22597228273957862
+  },
+  "rotation_by_phase_deg": {
+    "prestart": 0.0,
+    "D_approach": 58.5,
+    "D_loaded": 2.22,
+    "D_exit": 0.0,
+    "A_approach": 0.74,
+    "A_loaded": 0.49,
+    "A_exit": 0.01,
+    "B_approach": 0.78,
+    "B_loaded": 1.54,
+    "B_exit": 0.05,
+    "C_approach": 1.44,
+    "C_loaded": 0.94,
+    "C_exit": 0.0,
+    "end_scan": 58.21
+  },
+  "minimum_transport_clearance_m": {
+    "D": 0.031235337377887175,
+    "A": 0.03178328228367268,
+    "B": 0.03181400420047184,
+    "C": 0.03179096241792927
+  },
+  "unexpected_contact_pairs": {},
+  "raw_contacts_checked": 1215789,
+  "timestamped_unexpected_contacts": {},
+  "final_racks": {
+    "rack_A": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.6032682381075913,
+        1.4000863751960901,
+        -2.3226440062135612e-07,
+        8.952383462695697e-05,
+        -3.776168907994663e-07
+      ]
+    },
+    "rack_D": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.2454226289962708,
+        1.3999186118014826,
+        -7.331011659309446e-07,
+        8.933630002464715e-05,
+        -1.045137418743183e-06
+      ]
+    },
+    "rack_C": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.6037809764350481,
+        0.7498337400284183,
+        -2.8196487883421213e-07,
+        -9.957154585989511e-05,
+        -5.586708300657037e-07
+      ]
+    },
+    "rack_B": {
+      "entire_rack_in_green": true,
+      "on_floor": true,
+      "pose": [
+        0.2517326482432768,
+        0.600304361563236,
+        -8.751761296151057e-07,
+        0.00086161729426986,
+        -8.751831800486108e-07
+      ]
+    }
+  },
+  "contact_messages": {
+    "rack_B": 24632,
+    "rack_C": 24632,
+    "rack_D": 24631,
+    "rack_A": 24632,
+    "field": 24635
+  },
+  "limits": "Current simulation collision geometry only. QR/alignment use simulated inputs; rack rides the driven platform via Gazebo contact. No hardware performance guarantee."
+}

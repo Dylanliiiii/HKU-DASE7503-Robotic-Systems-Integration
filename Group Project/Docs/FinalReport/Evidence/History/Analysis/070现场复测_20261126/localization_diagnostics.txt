@@ -1,0 +1,19 @@
+TOPIC /amcl_pose
+publishers amcl QoSProfile(history=3, depth=0, reliability=1, durability=1, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers codex_localization_diagnostics QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers field_operator_localize QoSProfile(history=3, depth=0, reliability=1, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+TOPIC /initialpose
+publishers field_operator_localize QoSProfile(history=3, depth=0, reliability=1, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+publishers foxglove_bridge QoSProfile(history=3, depth=0, reliability=1, durability=1, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+publishers foxglove_bridge QoSProfile(history=3, depth=0, reliability=1, durability=1, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers codex_localization_diagnostics QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers amcl QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+TOPIC /scan
+publishers oradar_ros QoSProfile(history=3, depth=0, reliability=1, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers codex_cruise_run_observer QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers field_operator_localize QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers navigation_scan QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+TOPIC /scan_navigation
+publishers navigation_scan QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+subscribers amcl QoSProfile(history=3, depth=0, reliability=2, durability=2, lifespan=Infinite, deadline=Infinite, liveliness=1, liveliness_lease_duration=Infinite, avoid_ros_namespace_conventions=False)
+RECEIVED {}

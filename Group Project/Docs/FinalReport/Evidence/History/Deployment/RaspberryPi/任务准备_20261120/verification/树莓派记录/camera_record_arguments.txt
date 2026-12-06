@@ -1,0 +1,17 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'orientation':
+        no description given
+        (default: '0')
+
+    'output_dir':
+        no description given
+        (default: '/home/ray/dase7503_data/qr')
+
+    'duplicate_window_sec':
+        no description given
+        (default: '2.0')
+
+    'qr_topic':
+        no description given
+        (default: '/perception/qr')

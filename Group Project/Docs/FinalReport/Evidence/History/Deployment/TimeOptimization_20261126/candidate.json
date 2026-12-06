@@ -1,0 +1,11 @@
+{
+  "archive": "offline_timing_candidate.tar.gz",
+  "sha256": "1f5681dbbcf6a0922514b65e85152b0cf9921c03b1aefe1719782b91374df9c2",
+  "candidate_commit": "b2428f64cd266b72931377e01325616467eeeb1f",
+  "baseline_release": "3c245b2f7775e427",
+  "offline_tests_mac": 173,
+  "offline_tests_pi": 173,
+  "physical_under_180_verified": false,
+  "pi_workspace": "/home/ray/dase7503_offline_timing/microtrim-dVX33mgp",
+  "source_files_verified": 127
+}

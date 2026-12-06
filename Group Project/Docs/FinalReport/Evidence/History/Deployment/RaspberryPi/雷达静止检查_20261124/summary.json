@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5A6C035055-if00",
+  "ros_domain_id": 84,
+  "topic": "/scan",
+  "scans_received": 82,
+  "capture_directory": "/home/ray/dase7503_lab_20261124/results/lidar_read_20261124_055547",
+  "driver_stopped": true,
+  "measurement_duration_s": 8.070411070999967,
+  "observed_hz": 10.03666347195914,
+  "points_per_scan_min": 446,
+  "points_per_scan_max": 454,
+  "valid_points_per_scan_min": 412,
+  "valid_points_per_scan_max": 432,
+  "frame_ids": [
+    "laser"
+  ],
+  "nearest_m": 0.05000000074505806,
+  "farthest_m": 9.947999954223633,
+  "scan_time_mean_s": 0.09928114993906603,
+  "stamps_increasing": true
+}

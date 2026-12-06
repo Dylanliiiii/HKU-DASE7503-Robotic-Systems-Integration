@@ -1,0 +1,61 @@
+2026-11-24 现场网络交接（Pi AP 模式，22:10 验证通过）
+
+一、当前固定方式
+- 树莓派开机自动开 AP：SSID dase7503-pi，密码 dase7503pi，5 GHz ch36，Pi 地址 10.42.0.1/24。
+- 手机热点 DylanLI-onboard 已设为 autoconnect=no，不再自动抢连。
+- Mac 同时用两条链路：
+  en0  Wi-Fi -> dase7503-pi（访问 Pi 10.42.0.1）
+  en8  iPhone USB 共享 -> 172.20.10.3，默认路由 172.20.10.1（供 DSH/上网）
+  系统设置 -> 网络 -> 设定服务顺序：iPhone USB 排在 Wi-Fi 之前。
+- SSH 命令：
+  ssh -i '/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/raspberry-pi/.ssh/dase7503_pi_ed25519' \
+      -o IdentitiesOnly=yes -o HostKeyAlias=10.12.194.1 ray@10.42.0.1
+
+二、对其他 agent 的硬性注意
+- 旧地址 172.20.10.2 在 AP 模式下不可用。写死该地址的脚本会连不上：
+  * Software/dase7503-robot/scripts/field_remote.py 默认 --host=172.20.10.2
+  * Environment/raspberry-pi/连接热点SSH.command 默认 172.20.10.2
+  在 AP 模式下请改用 10.42.0.1，或先切回热点模式。
+- Pi 在 AP 模式下没有互联网：apt / NTP 需要先切热点（sudo bash /home/ray/field_ap.sh disable），
+  完成后执行 enable 回到 AP。
+- Mac 的云端工具（DSH 等）需要 iPhone USB 提供外网；Mac 只连 Pi AP 时没有互联网，
+  表现为 DeepSeek Messages transport failed，属预期。
+- 兜底通道：USB 直连 10.12.194.1；或直接在 Pi 显示器终端操作。
+
+三、Pi 上的脚本
+- /home/ray/field_ap.sh  enable | disable | start | stop | status
+- /home/ray/fix_pi_wifi.sh  热点模式加固（尚未执行；AP 模式下不需要）
+
+四、本地文档与验收
+- Deployment/RaspberryPi/现场网络_20261124/README.md
+- Deployment/RaspberryPi/现场网络_20261124/field_ap.sh
+- 实测 2026-11-24 22:01：
+  手机热点 2.4 GHz ch6: RTT 100–500 ms，20 MB SSH 105 s（约 1.9 Mbps）
+  Pi AP 5 GHz ch36:      RTT 8.9–16 ms，20 MB SSH 9.5 s（约 17 Mbps），0% 丢包
+- 开机自动 AP：2026-11-24 22:09 重启后 NetworkManager 自动激活 dase7503-ap，
+  autoconnect=yes / priority=300，无需人工操作。
+
+五、切换流程
+- 需要 Pi 上网（apt/更新）：sudo bash /home/ray/field_ap.sh disable  -> 切回 DylanLI 热点
+- 恢复现场默认：            sudo bash /home/ray/field_ap.sh enable   -> 回到 dase7503-pi AP
+- 只临时开关、不改开机默认：start / stop
+
+六、待同步项
+- Software/dase7503-robot/docs/lab_mission.md 里仍按手机热点描述连接方式；
+  后续改文档时可改为 AP 地址 10.42.0.1，并保留“切热点更新”的说明。
+- 旧的热点恢复记录（Deployment/RaspberryPi/实车联调_20261120/热点恢复记录.txt）是历史，仍有效，但仅适用于热点模式。
+
+七、Mac 代理与 Codex 403（2026-11-24 22:15 修复）
+- 现象：Codex 报 403 Forbidden（Cloudflare），直连 egress IP 182.239.87.74 / loc=HK。
+- 原因：服务顺序改为 iPhone USB 优先后，PioneerVPN 的系统代理只开在 Wi-Fi 服务上；
+  iPhone USB 服务没有代理，Codex 流量直连香港出口，ChatGPT/Codex 在 HK 被 Cloudflare 403。
+  VPN 本身正常（tun.enable=false，mixed-port 127.0.0.1:7891；经该端口访问 chatgpt 返回 200）。
+- 修复：给 iPhone USB 服务补上同样的系统代理（写入系统配置，重启后保留）：
+  networksetup -setwebproxy "iPhone USB" 127.0.0.1 7891
+  networksetup -setsecurewebproxy "iPhone USB" 127.0.0.1 7891
+  networksetup -setwebproxystate "iPhone USB" on
+  networksetup -setsecurewebproxystate "iPhone USB" on
+  networksetup -setproxybypassdomains "iPhone USB" "*.local" "169.254/16" "127.0.0.1" "localhost" "10.42.0.0/24" "172.20.10.0/28"
+- 验证：nscurl https://chatgpt.com/cdn-cgi/trace -> ip=208.87.242.63, colo=LAX, loc=US；scutil --proxy 显示 HTTPEnable/HTTPSEnable=1。
+- 注意：换网络/换 VPN 节点后若 Codex 再 403，先用 scutil --proxy 看当前主服务是否还有代理；
+  必要时重跑上面命令，并完全退出再重开 Codex。

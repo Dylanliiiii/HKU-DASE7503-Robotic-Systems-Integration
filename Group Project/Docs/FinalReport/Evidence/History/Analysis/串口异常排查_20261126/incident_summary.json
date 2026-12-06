@@ -1,0 +1,21 @@
+{
+  "run": "run_20261125T171605_328132Z",
+  "root_exception": "serial_read_failed: ASCII decode rejected byte 0xd1 at position 0",
+  "bridge_start_to_fault_seconds": 0.3934593200683594,
+  "findings": [
+    "One serial_read_failed event after this bridge startup; failed attempts reuse its latched fault.",
+    "Mission stopped during startup localization; no mission stages or telemetry recording started.",
+    "Before reset 104 stationary wheel states and 40 bridge states were received; READY with old latch, drive_fault false.",
+    "No chassis USB disconnect appears in the inspected current-boot kernel log."
+  ],
+  "uncertainty": "Raw erroneous frame was not retained. Startup serial noise/reset bytes are plausible, but the physical source is not established.",
+  "action": "After confirming current stationary fresh feedback and inactive run service, explicitly called chassis/reset_fault once. No lift request, motion enable, navigation start or firmware/software modification.",
+  "after_reset": {
+    "seconds": 10,
+    "wheel_states": 130,
+    "status_samples": 50,
+    "latched_fault": "",
+    "motion_disabled": true,
+    "boot_unchanged": true
+  }
+}

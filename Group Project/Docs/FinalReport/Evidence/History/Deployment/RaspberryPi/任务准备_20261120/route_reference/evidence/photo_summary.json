@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "checks": {
+    "delivery_and_collision": true,
+    "six_stationary_scans": true,
+    "end_after_delivery": true,
+    "scan_before_dock": true,
+    "choice_matches_cost": true,
+    "wheel_limits": true,
+    "mode_limits": true,
+    "start_rotation_in_place": true
+  },
+  "scans": {
+    "START": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5040000000000013
+    },
+    "RACKD_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5120000000000005
+    },
+    "RACKA_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5160000000000053
+    },
+    "RACKB_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5240000000000009
+    },
+    "RACKC_SIMULATION": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5159999999999911
+    },
+    "END": {
+      "passed": true,
+      "samples": 5,
+      "visible_3d": true,
+      "displacement_m": 0.0,
+      "rotation_rad": 0.0,
+      "duration_sim_s": 0.5040000000000049
+    }
+  },
+  "chosen_faces": {
+    "D": "east",
+    "A": "east",
+    "B": "east",
+    "C": "east"
+  },
+  "start_max_displacement_m": 0.00254041505575055,
+  "command_peak_wheel_rad_s": 18.000000000000004,
+  "mode_limit_violations": 0,
+  "delivery_sim_s": 82.112,
+  "start_to_end_sim_s": 86.10400000000001,
+  "under_180_sim_s": true,
+  "timing_note": "Simulation only; END stop-clock rule unconfirmed; 100s is not an acceptance condition.",
+  "under_90_sim_s": true,
+  "under_90_including_prestart": true,
+  "wheel_limit_rad_s": 18.0
+}

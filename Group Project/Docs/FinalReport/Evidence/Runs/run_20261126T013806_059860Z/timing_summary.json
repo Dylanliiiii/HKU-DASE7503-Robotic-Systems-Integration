@@ -1,0 +1,7 @@
+{
+  "log_checks_passed": false,
+  "recorded_time_under_180s": false,
+  "problems": [
+    "Expected one START read followed by one complete mission."
+  ]
+}

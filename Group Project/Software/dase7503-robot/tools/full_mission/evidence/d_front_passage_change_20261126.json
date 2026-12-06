@@ -1,0 +1,22 @@
+{
+  "run": "run_20261125T160147_821669Z",
+  "mission_complete": true,
+  "operator_observation": "Left wheel contacted and moved START QR pillar during the outer D bypass; mission success is not collision-free validation.",
+  "total_START_to_END_s": 249.09216403961182,
+  "end_QR_wait_s": 0.220158,
+  "recorded_D_shift_initial_forward_error_m": -0.029769302726664754,
+  "correction": "Pass between START and D at map x=.486; align X/yaw before lateral travel and maintain X while traversing.",
+  "tests": {
+    "decision": 133,
+    "geometry_segments": 49,
+    "delayed_perturbation_cases": 405
+  },
+  "scope": {
+    "ABC_plans_unchanged": true,
+    "rack_scan_pickup_drop_exit_unchanged": true,
+    "END_adjustment_preserved": true,
+    "local_camera_edit_preserved": true
+  },
+  "hardware_motion_started": false,
+  "field_validation": "pending"
+}

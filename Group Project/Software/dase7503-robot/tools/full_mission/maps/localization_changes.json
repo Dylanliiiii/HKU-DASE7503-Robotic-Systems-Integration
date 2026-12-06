@@ -1,0 +1,315 @@
+{
+  "source": "simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.pgm",
+  "changed_cells": 34,
+  "changes": [
+    {
+      "column": 52,
+      "image_row": 13,
+      "map_xy": [
+        0.71,
+        0.77
+      ],
+      "rack": "D"
+    },
+    {
+      "column": 59,
+      "image_row": 13,
+      "map_xy": [
+        0.85,
+        0.77
+      ],
+      "rack": "D"
+    },
+    {
+      "column": 92,
+      "image_row": 20,
+      "map_xy": [
+        1.51,
+        0.63
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 93,
+      "image_row": 20,
+      "map_xy": [
+        1.53,
+        0.63
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 99,
+      "image_row": 20,
+      "map_xy": [
+        1.65,
+        0.63
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 100,
+      "image_row": 20,
+      "map_xy": [
+        1.67,
+        0.63
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 52,
+      "image_row": 30,
+      "map_xy": [
+        0.71,
+        0.43
+      ],
+      "rack": "D"
+    },
+    {
+      "column": 59,
+      "image_row": 30,
+      "map_xy": [
+        0.85,
+        0.43
+      ],
+      "rack": "D"
+    },
+    {
+      "column": 52,
+      "image_row": 31,
+      "map_xy": [
+        0.71,
+        0.41
+      ],
+      "rack": "D"
+    },
+    {
+      "column": 59,
+      "image_row": 31,
+      "map_xy": [
+        0.85,
+        0.41
+      ],
+      "rack": "D"
+    },
+    {
+      "column": 92,
+      "image_row": 37,
+      "map_xy": [
+        1.51,
+        0.29
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 93,
+      "image_row": 37,
+      "map_xy": [
+        1.53,
+        0.29
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 99,
+      "image_row": 37,
+      "map_xy": [
+        1.65,
+        0.29
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 100,
+      "image_row": 37,
+      "map_xy": [
+        1.67,
+        0.29
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 92,
+      "image_row": 38,
+      "map_xy": [
+        1.51,
+        0.27
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 99,
+      "image_row": 38,
+      "map_xy": [
+        1.65,
+        0.27
+      ],
+      "rack": "A"
+    },
+    {
+      "column": 57,
+      "image_row": 62,
+      "map_xy": [
+        0.81,
+        -0.21
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 64,
+      "image_row": 62,
+      "map_xy": [
+        0.95,
+        -0.21
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 82,
+      "image_row": 77,
+      "map_xy": [
+        1.31,
+        -0.51
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 83,
+      "image_row": 77,
+      "map_xy": [
+        1.33,
+        -0.51
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 89,
+      "image_row": 77,
+      "map_xy": [
+        1.45,
+        -0.51
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 82,
+      "image_row": 78,
+      "map_xy": [
+        1.31,
+        -0.53
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 89,
+      "image_row": 78,
+      "map_xy": [
+        1.45,
+        -0.53
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 56,
+      "image_row": 79,
+      "map_xy": [
+        0.79,
+        -0.55
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 57,
+      "image_row": 79,
+      "map_xy": [
+        0.81,
+        -0.55
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 64,
+      "image_row": 79,
+      "map_xy": [
+        0.95,
+        -0.55
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 57,
+      "image_row": 80,
+      "map_xy": [
+        0.81,
+        -0.57
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 64,
+      "image_row": 80,
+      "map_xy": [
+        0.95,
+        -0.57
+      ],
+      "rack": "B"
+    },
+    {
+      "column": 82,
+      "image_row": 94,
+      "map_xy": [
+        1.31,
+        -0.85
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 89,
+      "image_row": 94,
+      "map_xy": [
+        1.45,
+        -0.85
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 82,
+      "image_row": 95,
+      "map_xy": [
+        1.31,
+        -0.87
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 83,
+      "image_row": 95,
+      "map_xy": [
+        1.33,
+        -0.87
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 89,
+      "image_row": 95,
+      "map_xy": [
+        1.45,
+        -0.87
+      ],
+      "rack": "C"
+    },
+    {
+      "column": 90,
+      "image_row": 95,
+      "map_xy": [
+        1.47,
+        -0.87
+      ],
+      "rack": "C"
+    }
+  ],
+  "removal_radius_m": 0.04,
+  "operation": "Only occupied source cells inside nominal leg patches become free; all other pixels identical",
+  "wall_and_start_end_bases": "Preserved pixel-for-pixel; leg patches do not intersect them"
+}

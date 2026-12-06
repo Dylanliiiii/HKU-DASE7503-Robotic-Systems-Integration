@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "prior_release": "bd7a76caf814cbab",
+  "failed_runs": [
+    "run_20261125T144458_540940Z",
+    "run_20261125T150104_416726Z",
+    "run_20261125T150228_525894Z"
+  ],
+  "evidence": "AMCL had no initialPoseReceived during the post-reboot run; lifecycle management initially had no response while state queries worked. Later reserved no-op command 255 requests worked with both 0 s and 1 s preparation. Underlying delivery cause is not conclusively identified.",
+  "fixes": [
+    "Repeat initial pose at 1 Hz while stationary before mission until fresh nearby AMCL pose acknowledges it",
+    "No-motion updates at most 1 Hz and only one pending",
+    "Early persistent lifecycle clients plus 1 s discovery preparation; one mutation request, progress reporting without default deadline"
+  ],
+  "unit_tests_passed": 9,
+  "isolated_ros_test": "等候 AMCL 确认起点：已发送 1 次，接收端 1；保持车身静止，Ctrl-C 可结束。\n已收到本次 AMCL 更新（起点发送 2 次）。\n等候服务回复: /fake_manager/manage_nodes（请求只发送一次）；Ctrl-C 可结束。\nROS_STARTUP_TEST_PASS {\"domain\": 176, \"isolated_no_robot\": true, \"dropped_first_seed_recovered\": true, \"seed_seconds\": 1.113356758000009, \"slow_rpc_seconds\": 7.209478663000027, \"initial_pose_received\": 2, \"no_motion_requests\": 2, \"lifecycle_requests\": 1}\n",
+  "static_lifecycle_test": "STATIC_LIFECYCLE_PASS {\"before\": {\"planner_server\": 1, \"smoother_server\": 1, \"controller_server\": 1, \"behavior_server\": 1, \"bt_navigator\": 1, \"velocity_smoother\": 1}, \"configured\": {\"planner_server\": 2, \"smoother_server\": 2, \"controller_server\": 2, \"behavior_server\": 2, \"bt_navigator\": 2, \"velocity_smoother\": 2}, \"after\": {\"planner_server\": 1, \"smoother_server\": 1, \"controller_server\": 1, \"behavior_server\": 1, \"bt_navigator\": 1, \"velocity_smoother\": 1}, \"configure_seconds\": 4.159173035000094, \"motion_enabled\": false, \"fault_events\": 0}\n",
+  "motion_enabled_in_static_check": false,
+  "fault_events": 0,
+  "field_test_completed": false,
+  "firmware_changed": false,
+  "runtime_sha256": "326c15717062c137c7153226fe099a97fac5f7031338767272b20f99af8a2cb9"
+}

@@ -1,0 +1,1894 @@
+{
+  "run": "run_20261125T235613_500830Z",
+  "commit": "e011e132805383a6a11dd97e78ae25ebec6b0ba9",
+  "operator_confirmed_all_tasks_complete": true,
+  "backup": {
+    "remote_backup": "/home/ray/dase7503_backups/round3_success_4a3mr23d",
+    "sha256": "38cd945cf7e0ef34911d55d5abe21fd54dfe6ab83807dae27d63b3ebdda52f39",
+    "entries": 1174,
+    "stable": true,
+    "run": "run_20261125T235613_500830Z",
+    "result": "MISSION_COMPLETE",
+    "source_commit": "e011e132805383a6a11dd97e78ae25ebec6b0ba9",
+    "source_fingerprints_match": true,
+    "start_to_complete_s": 188.51165294647217,
+    "verified_entries": 1174
+  },
+  "timing": {
+    "start_to_complete_s": 188.51165294647217,
+    "log_checks_passed": true,
+    "recorded_time_under_180s": false,
+    "target_s": 180.0,
+    "seconds_over_target": 8.511652946472168,
+    "groups_s": {
+      "heading": 12.048280954360962,
+      "navigation": 38.53881120681763,
+      "short_moves": 115.12969994544983,
+      "qr": 4.117082834243774,
+      "lift": 16.393455266952515
+    },
+    "by_leg_s": {
+      "heading:start_departure": 3.942203998565674,
+      "navigation:scan_approach": 14.306615829467773,
+      "short_moves:scan": 27.721678733825684,
+      "qr:RACKA": 1.3397529125213623,
+      "short_moves:pickup": 25.396857976913452,
+      "lift:UP": 8.227673292160034,
+      "navigation:transit": 11.193913221359253,
+      "navigation:drop_approach": 13.0382821559906,
+      "short_moves:drop": 20.138840198516846,
+      "lift:DOWN": 8.16578197479248,
+      "short_moves:exit": 15.343153953552246,
+      "short_moves:exit_clear": 13.660869121551514,
+      "short_moves:scan_stage": 3.289336919784546,
+      "qr:RACKB": 2.2164289951324463,
+      "qr:RACKC": 0.19895577430725098,
+      "qr:RACKD": 0.12349700927734375,
+      "heading:carry_heading": 8.106076955795288,
+      "short_moves:end_scan": 9.578963041305542,
+      "qr:END": 0.2384481430053711
+    },
+    "other_intervals_s": 2.284322738647461,
+    "problems": [],
+    "limitation": "Log checks cannot confirm physical clearance, no contact, placement accuracy or repeatability."
+  },
+  "scene_before_d_scan": {
+    "event": "CARGO_SCENE",
+    "timestamp": "2026-11-25T23:58:50.174092+00:00",
+    "rehearsal": false,
+    "revision": 9,
+    "standing": {
+      "D": [
+        0.772,
+        0.605,
+        -3.14159265359
+      ],
+      "A": [
+        2.4367396480277903,
+        -0.3839581994807456,
+        -0.027156467696975876
+      ],
+      "B": [
+        2.0745665140689202,
+        -0.37583187375145627,
+        -0.017925620948695244
+      ],
+      "C": [
+        2.4354932361859865,
+        0.39074097850901957,
+        0.0452133711137172
+      ]
+    },
+    "moved": [
+      "A",
+      "B",
+      "C"
+    ],
+    "attached": null,
+    "footprint": [
+      [
+        0.14,
+        0.095
+      ],
+      [
+        0.14,
+        -0.095
+      ],
+      [
+        -0.115,
+        -0.095
+      ],
+      [
+        -0.115,
+        0.095
+      ]
+    ],
+    "leg_half_spacing": [
+      0.06125,
+      0.17125
+    ],
+    "rack_geometries": {
+      "A": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19914837014918224
+        ]
+      },
+      "B": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19816429395105595
+        ]
+      },
+      "C": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20193542294960318
+        ]
+      }
+    },
+    "leg_width": 0.027499999999999997,
+    "carried_leg_radius": 0.0275,
+    "rack_half_size": [
+      0.075,
+      0.185
+    ],
+    "transit_rack_margin_m": 0.01,
+    "transit_map_policy": "whole_standing_rack_envelopes",
+    "pose_source": "measured rack layout and AMCL base pose; load slip is not measured"
+  },
+  "d_attachment": [
+    0.014047086690581072,
+    -0.0016504690387296307,
+    0.007135923522940679
+  ],
+  "events": [
+    {
+      "event": "QR_SAVED",
+      "timestamp": "2026-11-25T23:56:49.970599+00:00",
+      "rehearsal": false,
+      "expected": "START",
+      "raw_text": "START",
+      "kind": "start",
+      "rack": "",
+      "team_token": "",
+      "image_stamp_ns": 1795651009756524192,
+      "image_time_utc": "2026-11-25T23:56:49.756+00:00",
+      "simulated": false,
+      "elapsed_start_s": 0.0
+    },
+    {
+      "event": "HEADING_BEGIN",
+      "timestamp": "2026-11-25T23:56:49.997212+00:00",
+      "rehearsal": false,
+      "leg": "start_departure",
+      "position_odom": [
+        0.0,
+        0.0
+      ],
+      "target_yaw_map": 0.0,
+      "target_yaw_odom": -0.9106429998527614,
+      "source": "wheel_odometry",
+      "angular": 1.6,
+      "elapsed_start_s": 0.02661299705505371
+    },
+    {
+      "event": "HEADING_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:56:53.939416+00:00",
+      "rehearsal": false,
+      "leg": "start_departure",
+      "yaw_error": -0.03391255002992799,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 3.9688169956207275
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:56:56.963304+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "target_map": [
+        1.053,
+        0.465,
+        0.0
+      ],
+      "target_odom": [
+        1.0156231918404948,
+        -0.6066286545305721,
+        -0.8661098525973291
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.4,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        1.1200933942961946,
+        0.07146969252933531,
+        -0.010620597225504392
+      ],
+      "sideways_first": true,
+      "elapsed_start_s": 6.9927051067352295
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:56:56.972436+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "align_before_sideways",
+      "elapsed_start_s": 7.0018370151519775
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:56:59.328661+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "sideways",
+      "elapsed_start_s": 9.358062028884888
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:02.478634+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 12.50803518295288
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:02.698920+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "complete",
+      "elapsed_start_s": 12.728321075439453
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:02.709364+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "along_error": -0.003924159760321247,
+      "response": {
+        "weak_response_assists": {
+          "along": 1,
+          "lateral": 1
+        },
+        "suppressed_command_updates": {
+          "along": 2
+        }
+      },
+      "lateral_error": 0.008552003480593946,
+      "yaw_error": -0.004254367990356611,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 12.738765001296997
+    },
+    {
+      "event": "QR_SAVED",
+      "timestamp": "2026-11-25T23:57:04.076643+00:00",
+      "rehearsal": false,
+      "expected": "RACKA",
+      "raw_text": "RACKA_75CS",
+      "kind": "rack",
+      "rack": "A",
+      "team_token": "75CS",
+      "image_stamp_ns": 1795651023952797618,
+      "image_time_utc": "2026-11-25T23:57:03.952+00:00",
+      "simulated": false,
+      "elapsed_start_s": 14.106044054031372
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:04.091788+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "A",
+      "nominal_map": [
+        1.578,
+        0.465,
+        0.0
+      ],
+      "source": "live_lidar_legs",
+      "linear": 0.2,
+      "angular": 0.45,
+      "motion_profile": "efficient",
+      "lift_center": [
+        0.01,
+        0.0
+      ],
+      "scan_time_order": "reverse",
+      "fine_center_radius": 0.06,
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "lift_center_source": "CAD reference; assembled platform offset not yet measured",
+      "elapsed_start_s": 14.12118911743164
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:08.179879+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "A",
+      "source": "live_lidar_legs",
+      "coarse_response": {
+        "weak_response_assists": {},
+        "suppressed_command_updates": {
+          "lateral": 3,
+          "yaw": 15
+        }
+      },
+      "fine_response": {
+        "weak_response_assists": {},
+        "suppressed_command_updates": {}
+      },
+      "rack_relative": [
+        0.0151305996666763,
+        0.0019674247579713738,
+        0.01880275373882323
+      ],
+      "along_error": 0.005164915906019493,
+      "lateral_error": 0.0016825968069795192,
+      "yaw_error": 0.01880275373882323,
+      "measured_rack_geometry": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19914837014918224
+        ]
+      },
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 18.209280014038086
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:16.815979+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "target_map": [
+        2.45,
+        -0.4,
+        0.0
+      ],
+      "target_odom": [
+        1.2899128289187525,
+        -2.3481713835677342,
+        -0.8406436833963383
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.129629575874195,
+        -0.3540008878387472,
+        -0.040549255991253516
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 26.845380067825317
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:16.829947+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "align",
+      "elapsed_start_s": 26.85934805870056
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:18.139252+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "translate",
+      "elapsed_start_s": 28.16865301132202
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:21.127908+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 31.15730905532837
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:21.186786+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "complete",
+      "elapsed_start_s": 31.216187000274658
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:21.196156+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "along_error": 0.006490501941338588,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1,
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 15,
+          "lateral": 22
+        }
+      },
+      "lateral_error": 0.008680855095248572,
+      "yaw_error": 0.02448429355812376,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 31.22555708885193
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:23.349368+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "target_map": [
+        2.061914773958975,
+        -0.36868890526801446,
+        -0.04595922143579911
+      ],
+      "target_odom": [
+        1.0457522913165622,
+        -2.0748127295451964,
+        -0.8660204748674136
+      ],
+      "source": "actual_drop_heading",
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.4215346358719687,
+        -0.3852284009580011,
+        -0.04595922143579911
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 33.37876915931702
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:23.356244+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "reverse_straight",
+      "elapsed_start_s": 33.385645151138306
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:26.730955+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "complete",
+      "elapsed_start_s": 36.760355949401855
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:27.031832+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "along_error": -0.003936384076411614,
+      "response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {}
+      },
+      "lateral_error": 0.004827652758502887,
+      "yaw_error": -0.011304973564054133,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 37.061233043670654
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:27.469616+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "target_map": [
+        2.09,
+        0.1,
+        0.0
+      ],
+      "target_odom": [
+        1.4072025314272363,
+        -1.7909136663827971,
+        -0.8173857524492822
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.4,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.0536352736949253,
+        -0.3627229498148508,
+        -0.038222246767028775
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 37.499017000198364
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:27.506789+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "align",
+      "elapsed_start_s": 37.536190032958984
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:31.378015+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "translate",
+      "elapsed_start_s": 41.407416105270386
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:31.935164+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 41.96456503868103
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:32.084437+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "complete",
+      "elapsed_start_s": 42.1138379573822
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:32.113059+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "along_error": 0.009489979378329096,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 43
+        }
+      },
+      "lateral_error": -0.002858325301958747,
+      "yaw_error": 0.021264786420947313,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 42.142460107803345
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:35.492053+00:00",
+      "rehearsal": false,
+      "leg": "scan_stage",
+      "target_map": [
+        0.45,
+        0.1,
+        0.0
+      ],
+      "target_odom": [
+        0.2860998535910294,
+        -0.6380312425810544,
+        -0.7698035297683113
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        0.459878232928789,
+        0.14471050323713863,
+        -0.05456704249469188
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 45.521454095840454
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:35.498370+00:00",
+      "rehearsal": false,
+      "leg": "scan_stage",
+      "phase": "align",
+      "elapsed_start_s": 45.52777099609375
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:38.035200+00:00",
+      "rehearsal": false,
+      "leg": "scan_stage",
+      "phase": "translate",
+      "elapsed_start_s": 48.06460118293762
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:38.679309+00:00",
+      "rehearsal": false,
+      "leg": "scan_stage",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 48.708709955215454
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:38.778630+00:00",
+      "rehearsal": false,
+      "leg": "scan_stage",
+      "phase": "complete",
+      "elapsed_start_s": 48.80803108215332
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:38.781390+00:00",
+      "rehearsal": false,
+      "leg": "scan_stage",
+      "along_error": 0.0018982999651185376,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 2
+        }
+      },
+      "lateral_error": 0.0005766213151722657,
+      "yaw_error": 0.012322141281647103,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 48.810791015625
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:38.786418+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "target_map": [
+        0.341,
+        -0.375,
+        0.0
+      ],
+      "target_odom": [
+        -0.1607377604400947,
+        -0.9536343084676302,
+        -0.7063913192316987
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.4,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        0.47412676333198944,
+        0.15466608484991867,
+        -0.07573435181825972
+      ],
+      "sideways_first": true,
+      "elapsed_start_s": 48.81581902503967
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:38.791498+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "align_before_sideways",
+      "elapsed_start_s": 48.82089900970459
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:41.035489+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "sideways",
+      "elapsed_start_s": 51.06489014625549
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:44.534974+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 54.564375162124634
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:57:44.735350+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "complete",
+      "elapsed_start_s": 54.764750957489014
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:44.739977+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "along_error": 0.005454428648664681,
+      "response": {
+        "weak_response_assists": {
+          "along": 1,
+          "lateral": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 15,
+          "along": 7
+        }
+      },
+      "lateral_error": -0.006649714195399177,
+      "yaw_error": 0.014449495128913248,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 54.76937794685364
+    },
+    {
+      "event": "QR_SAVED",
+      "timestamp": "2026-11-25T23:57:46.962109+00:00",
+      "rehearsal": false,
+      "expected": "RACKB",
+      "raw_text": "RACKB_CSIN",
+      "kind": "rack",
+      "rack": "B",
+      "team_token": "CSIN",
+      "image_stamp_ns": 1795651066391659747,
+      "image_time_utc": "2026-11-25T23:57:46.391+00:00",
+      "simulated": false,
+      "elapsed_start_s": 56.99151015281677
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:57:46.967368+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "B",
+      "nominal_map": [
+        0.866,
+        -0.375,
+        0.0
+      ],
+      "source": "live_lidar_legs",
+      "linear": 0.2,
+      "angular": 0.45,
+      "motion_profile": "efficient",
+      "lift_center": [
+        0.01,
+        0.0
+      ],
+      "scan_time_order": "reverse",
+      "fine_center_radius": 0.06,
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "lift_center_source": "CAD reference; assembled platform offset not yet measured",
+      "elapsed_start_s": 56.996768951416016
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:57:54.359804+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "B",
+      "source": "live_lidar_legs",
+      "coarse_response": {
+        "weak_response_assists": {},
+        "suppressed_command_updates": {
+          "yaw": 6,
+          "lateral": 5
+        }
+      },
+      "fine_response": {
+        "weak_response_assists": {
+          "lateral": 1,
+          "along": 2,
+          "yaw": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 8,
+          "lateral": 6
+        }
+      },
+      "rack_relative": [
+        0.010351256495817517,
+        0.004005125590116667,
+        0.004696792140116091
+      ],
+      "along_error": 0.0003699534956411953,
+      "lateral_error": 0.003956463892549924,
+      "yaw_error": 0.004696792140116091,
+      "measured_rack_geometry": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19816429395105595
+        ]
+      },
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 64.38920497894287
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:02.496671+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "target_map": [
+        2.1,
+        -0.4,
+        0.0
+      ],
+      "target_odom": [
+        1.1483159133570817,
+        -2.0717766513790252,
+        -0.663459743485914
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        1.783591837668538,
+        -0.3459677049383937,
+        -0.01543366896597058
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 72.52607202529907
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:02.509062+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "align",
+      "elapsed_start_s": 72.53846311569214
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:04.789842+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "translate",
+      "elapsed_start_s": 74.81924295425415
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:07.987240+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "complete",
+      "elapsed_start_s": 78.01664113998413
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:08.005721+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "along_error": 0.01002561022445173,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 2,
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 28,
+          "lateral": 5
+        }
+      },
+      "lateral_error": 0.006420722204703025,
+      "yaw_error": 0.01305367453143258,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 78.03512215614319
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:10.170219+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "target_map": [
+        1.7042194236470936,
+        -0.3714584500227623,
+        -0.022622413088811334
+      ],
+      "target_odom": [
+        0.8553411139501483,
+        -1.845546307381334,
+        -0.675620920104395
+      ],
+      "source": "actual_drop_heading",
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.0641273083323965,
+        -0.37960182409931753,
+        -0.022622413088811334
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 80.19962000846863
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:10.176941+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "reverse_straight",
+      "elapsed_start_s": 80.20634198188782
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:13.571439+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "complete",
+      "elapsed_start_s": 83.60084009170532
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:13.597266+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "along_error": -0.006423346237935168,
+      "response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {}
+      },
+      "lateral_error": 0.0008412061537911852,
+      "yaw_error": 0.004462489564758143,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 83.62666702270508
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:13.619017+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "target_map": [
+        1.74,
+        0.1,
+        0.0
+      ],
+      "target_odom": [
+        1.1793648493716187,
+        -1.5061840679539749,
+        -0.6467285919588198
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.4,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        1.6922987041263184,
+        -0.3671074739595437,
+        -0.03335481771033336
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 83.64841794967651
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:13.671712+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "align",
+      "elapsed_start_s": 83.70111298561096
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:17.731775+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "translate",
+      "elapsed_start_s": 87.76117610931396
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:18.328707+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 88.35810804367065
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:18.450481+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "complete",
+      "elapsed_start_s": 88.47988200187683
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:18.468046+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "along_error": 0.0034053284878571106,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 31
+        }
+      },
+      "lateral_error": 0.000790345221807408,
+      "yaw_error": 0.011339869190859386,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 88.49744701385498
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:21.668265+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "target_map": [
+        0.847,
+        -0.685,
+        0.0
+      ],
+      "target_odom": [
+        0.028173108660758006,
+        -1.5909798676681892,
+        -0.6259830840827363
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.4,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        0.9283093018268039,
+        0.07780521237564708,
+        -0.023160397937426417
+      ],
+      "sideways_first": true,
+      "elapsed_start_s": 91.69766616821289
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:21.687284+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "align_before_sideways",
+      "elapsed_start_s": 91.7166850566864
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:23.544907+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "sideways",
+      "elapsed_start_s": 93.57430815696716
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:28.359540+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "complete",
+      "elapsed_start_s": 98.3889410495758
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:28.424625+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "along_error": 0.005017179192963142,
+      "response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 43,
+          "along": 2
+        }
+      },
+      "lateral_error": -0.010679728543937384,
+      "yaw_error": 0.019292906981302482,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 98.45402598381042
+    },
+    {
+      "event": "QR_SAVED",
+      "timestamp": "2026-11-25T23:58:28.627020+00:00",
+      "rehearsal": false,
+      "expected": "RACKC",
+      "raw_text": "RACKC_8DSA",
+      "kind": "rack",
+      "rack": "C",
+      "team_token": "8DSA",
+      "image_stamp_ns": 1795651108530605136,
+      "image_time_utc": "2026-11-25T23:58:28.530+00:00",
+      "simulated": false,
+      "elapsed_start_s": 98.65642094612122
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:28.642016+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "C",
+      "nominal_map": [
+        1.372,
+        -0.685,
+        0.0
+      ],
+      "source": "live_lidar_legs",
+      "linear": 0.2,
+      "angular": 0.45,
+      "motion_profile": "efficient",
+      "lift_center": [
+        0.01,
+        0.0
+      ],
+      "scan_time_order": "reverse",
+      "fine_center_radius": 0.06,
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "lift_center_source": "CAD reference; assembled platform offset not yet measured",
+      "elapsed_start_s": 98.67141699790955
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:35.309383+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "C",
+      "source": "live_lidar_legs",
+      "coarse_response": {
+        "weak_response_assists": {},
+        "suppressed_command_updates": {
+          "yaw": 15,
+          "lateral": 3
+        }
+      },
+      "fine_response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 2,
+          "lateral": 1
+        }
+      },
+      "rack_relative": [
+        0.014742011247829997,
+        0.0032168257319447275,
+        0.0041195651161366476
+      ],
+      "along_error": 0.00475513804160865,
+      "lateral_error": 0.0031560679323997714,
+      "yaw_error": 0.0041195651161366476,
+      "measured_rack_geometry": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20193542294960318
+        ]
+      },
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 105.3387839794159
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:44.055055+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "target_map": [
+        2.45,
+        0.4,
+        0.0
+      ],
+      "target_odom": [
+        1.96736711107033,
+        -1.6013152983708643,
+        -0.6264841223478627
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.282681367303686,
+        0.3551547665235048,
+        0.020478039453696237
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 114.08445596694946
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:44.060772+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "align",
+      "elapsed_start_s": 114.09017300605774
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:45.411446+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "translate",
+      "elapsed_start_s": 115.440847158432
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:47.979117+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 118.00851798057556
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:48.080582+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "complete",
+      "elapsed_start_s": 118.10998296737671
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:48.087491+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "along_error": 0.007711090689589779,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1,
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 1,
+          "lateral": 1
+        }
+      },
+      "lateral_error": -0.0027757521131684428,
+      "yaw_error": -0.007685569368055867,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 118.1168920993805
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:50.178880+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "target_map": [
+        2.0611997484079,
+        0.3721316268606181,
+        0.04109380599758055
+      ],
+      "target_odom": [
+        1.6694246228659309,
+        -1.3866788039700986,
+        -0.6176085557625379
+      ],
+      "source": "actual_drop_heading",
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.4208958250207067,
+        0.3869212336624869,
+        0.04109380599758055
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 120.20828104019165
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:50.187995+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "reverse_straight",
+      "elapsed_start_s": 120.21739602088928
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:53.642149+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "complete",
+      "elapsed_start_s": 123.67155003547668
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:53.657906+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "along_error": -0.005446146668712681,
+      "response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {}
+      },
+      "lateral_error": 0.002307950239280626,
+      "yaw_error": -0.008032481216564857,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 123.6873071193695
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:58:53.665966+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "target_map": [
+        2.09,
+        0.1,
+        0.0
+      ],
+      "target_odom": [
+        1.546111683289194,
+        -1.602723748936183,
+        -0.6822823518209133
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.4,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.055060865201976,
+        0.3434859751741163,
+        0.07270627727494032
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 123.69536709785461
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:53.673049+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "align",
+      "elapsed_start_s": 123.70245003700256
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:57.179731+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "translate",
+      "elapsed_start_s": 127.20913195610046
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:57.729043+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 127.75844407081604
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:58:57.827598+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "phase": "complete",
+      "elapsed_start_s": 127.85699915885925
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:58:57.834363+00:00",
+      "rehearsal": false,
+      "leg": "exit_clear",
+      "along_error": 0.004143230202599686,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 10
+        }
+      },
+      "lateral_error": -0.0021589790628996084,
+      "yaw_error": -0.02123889762806186,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 127.86376404762268
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:59:02.892066+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "target_map": [
+        1.297,
+        0.605,
+        3.141592653589793
+      ],
+      "target_odom": [
+        1.257923425606543,
+        -0.7234514902529006,
+        2.4716332630709728
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        1.3368030630930077,
+        0.5633548105269921,
+        -0.0026865365424022
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 132.92146706581116
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:02.902702+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "align",
+      "elapsed_start_s": 132.93210315704346
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:10.179711+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "translate",
+      "elapsed_start_s": 140.2091121673584
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:12.148348+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "phase": "complete",
+      "elapsed_start_s": 142.1777491569519
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:59:12.157766+00:00",
+      "rehearsal": false,
+      "leg": "scan",
+      "along_error": 0.008645834104430138,
+      "response": {
+        "weak_response_assists": {
+          "yaw": 1,
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "lateral": 26,
+          "yaw": 14
+        }
+      },
+      "lateral_error": -0.007273228347321798,
+      "yaw_error": 0.039873949582056145,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 142.18716716766357
+    },
+    {
+      "event": "QR_SAVED",
+      "timestamp": "2026-11-25T23:59:12.287453+00:00",
+      "rehearsal": false,
+      "expected": "RACKD",
+      "raw_text": "RACKD_VI32",
+      "kind": "rack",
+      "rack": "D",
+      "team_token": "VI32",
+      "image_stamp_ns": 1795651152219158285,
+      "image_time_utc": "2026-11-25T23:59:12.219+00:00",
+      "simulated": false,
+      "elapsed_start_s": 142.31685400009155
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:59:12.322456+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "D",
+      "nominal_map": [
+        0.772,
+        0.605,
+        3.141592653589793
+      ],
+      "source": "live_lidar_legs",
+      "linear": 0.2,
+      "angular": 0.45,
+      "motion_profile": "efficient",
+      "lift_center": [
+        0.01,
+        0.0
+      ],
+      "scan_time_order": "reverse",
+      "fine_center_radius": 0.06,
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "lift_center_source": "CAD reference; assembled platform offset not yet measured",
+      "elapsed_start_s": 142.3518569469452
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:59:19.571420+00:00",
+      "rehearsal": false,
+      "leg": "pickup",
+      "rack": "D",
+      "source": "live_lidar_legs",
+      "coarse_response": {
+        "weak_response_assists": {
+          "lateral": 2
+        },
+        "suppressed_command_updates": {
+          "yaw": 21,
+          "lateral": 3
+        }
+      },
+      "fine_response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 2,
+          "lateral": 5
+        }
+      },
+      "rack_relative": [
+        0.014047086690581046,
+        -0.0016504690387296591,
+        0.007135923522940679
+      ],
+      "along_error": 0.004034951522524698,
+      "lateral_error": -0.0017506651024355314,
+      "yaw_error": 0.007135923522940679,
+      "measured_rack_geometry": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20014332966606985
+        ]
+      },
+      "final_position_tolerance": 0.007,
+      "final_yaw_tolerance": 0.025,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 149.600821018219
+    },
+    {
+      "event": "HEADING_BEGIN",
+      "timestamp": "2026-11-25T23:59:24.927234+00:00",
+      "rehearsal": false,
+      "leg": "carry_heading",
+      "position_odom": [
+        0.7622160568143151,
+        -0.9171747079974507
+      ],
+      "target_yaw_map": 0.0,
+      "target_yaw_odom": -0.6086518815536519,
+      "source": "wheel_odometry",
+      "angular": 0.55,
+      "elapsed_start_s": 154.95663499832153
+    },
+    {
+      "event": "HEADING_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:59:33.033311+00:00",
+      "rehearsal": false,
+      "leg": "carry_heading",
+      "yaw_error": -0.03953571239481801,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 163.06271195411682
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:59:35.570770+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "target_map": [
+        2.1,
+        0.25,
+        0.0
+      ],
+      "target_odom": [
+        1.6983611708885546,
+        -1.382806915913997,
+        -0.5409131300553651
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.55,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        1.8162374131562171,
+        0.1987270024138713,
+        -0.03445052449413029
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 165.60017108917236
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:35.578970+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "align",
+      "elapsed_start_s": 165.6083710193634
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:37.728238+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "translate",
+      "elapsed_start_s": 167.757639169693
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:41.531078+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 171.56047916412354
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:41.779665+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "phase": "complete",
+      "elapsed_start_s": 171.8090660572052
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:59:41.787947+00:00",
+      "rehearsal": false,
+      "leg": "drop",
+      "along_error": 0.0035239390191577507,
+      "response": {
+        "weak_response_assists": {
+          "lateral": 1,
+          "along": 1
+        },
+        "suppressed_command_updates": {
+          "yaw": 69,
+          "lateral": 32
+        }
+      },
+      "lateral_error": -0.007525615648441948,
+      "yaw_error": 0.028203039103468774,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 171.81734800338745
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:59:43.875224+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "target_map": [
+        1.7018366712976079,
+        0.26476809842986526,
+        -0.035201740829504044
+      ],
+      "target_odom": [
+        1.3959594634637416,
+        -1.1805415363243936,
+        -0.5691161691588339
+      ],
+      "source": "actual_drop_heading",
+      "linear": 0.2,
+      "angular": 0.0,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        2.061613645069177,
+        0.2520980888098408,
+        -0.035201740829504044
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 173.90462517738342
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:43.891680+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "reverse_straight",
+      "elapsed_start_s": 173.9210810661316
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:48.611649+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "phase": "complete",
+      "elapsed_start_s": 178.64105010032654
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:59:48.629841+00:00",
+      "rehearsal": false,
+      "leg": "exit",
+      "along_error": -0.007113936178538616,
+      "response": {
+        "weak_response_assists": {
+          "along": 1
+        },
+        "suppressed_command_updates": {}
+      },
+      "lateral_error": 0.004883738939941873,
+      "yaw_error": 0.006247485390661556,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 178.65924215316772
+    },
+    {
+      "event": "DOCK_BEGIN",
+      "timestamp": "2026-11-25T23:59:48.642345+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "target_map": [
+        1.639952854187,
+        0.178755583976,
+        0.9641912182
+      ],
+      "target_odom": [
+        1.3089878454801402,
+        -1.2355893655600987,
+        0.4124553160471406
+      ],
+      "source": "wheel_odometry",
+      "linear": 0.22,
+      "angular": 0.7,
+      "narrow_passage": false,
+      "motion_profile": "efficient",
+      "initial_map": [
+        1.691309707122785,
+        0.2662370231892246,
+        -0.023627752396636087
+      ],
+      "sideways_first": false,
+      "elapsed_start_s": 178.6717460155487
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:48.650757+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "phase": "align",
+      "elapsed_start_s": 178.68015813827515
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:52.779092+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "phase": "translate",
+      "elapsed_start_s": 182.80849313735962
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:53.584673+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "phase": "align",
+      "elapsed_start_s": 183.6140739917755
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:57.578216+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "phase": "translate",
+      "elapsed_start_s": 187.60761713981628
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:57.929244+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "phase": "braking_at_target",
+      "elapsed_start_s": 187.95864510536194
+    },
+    {
+      "event": "DOCK_PHASE",
+      "timestamp": "2026-11-25T23:59:58.195636+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "phase": "complete",
+      "elapsed_start_s": 188.2250370979309
+    },
+    {
+      "event": "DOCK_ARRIVED_STOPPED",
+      "timestamp": "2026-11-25T23:59:58.221308+00:00",
+      "rehearsal": false,
+      "leg": "end_scan",
+      "along_error": -0.003527715435945876,
+      "response": {
+        "weak_response_assists": {
+          "yaw": 2
+        },
+        "suppressed_command_updates": {
+          "lateral": 15,
+          "yaw": 3
+        }
+      },
+      "lateral_error": -0.002917209103569282,
+      "yaw_error": -0.01981117312577213,
+      "stop_confirmation": "command_only",
+      "elapsed_start_s": 188.25070905685425
+    },
+    {
+      "event": "QR_SAVED",
+      "timestamp": "2026-11-25T23:59:58.474246+00:00",
+      "rehearsal": false,
+      "expected": "END",
+      "raw_text": "END",
+      "kind": "end",
+      "rack": "",
+      "team_token": "",
+      "image_stamp_ns": 1795651198357036210,
+      "image_time_utc": "2026-11-25T23:59:58.357+00:00",
+      "simulated": false,
+      "elapsed_start_s": 188.50364708900452
+    },
+    {
+      "event": "MISSION_COMPLETE",
+      "timestamp": "2026-11-25T23:59:58.482252+00:00",
+      "rehearsal": false,
+      "racks": 4,
+      "navigation_only": false,
+      "qr_skipped": false,
+      "resume_rack": null,
+      "elapsed_start_s": 188.51165294647217
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "map": "/home/ray/dase7503_offline_timing/round5-t3c0p2kx/source/simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.yaml",
+  "points_used": 337,
+  "candidates": [
+    {
+      "base_pose": [
+        -0.008000000000000161,
+        0.0019999999999998404,
+        0.9005898940290741
+      ],
+      "laser_pose": [
+        0.06709676663564755,
+        0.09674853899069387,
+        0.9005898940290741
+      ],
+      "mean_capped_error_m": 0.014556450842987867,
+      "within_5cm": 0.9436201780415431,
+      "within_10cm": 0.9851632047477745
+    },
+    {
+      "base_pose": [
+        -0.06200000000000009,
+        0.013999999999999816,
+        0.8726646259971648
+      ],
+      "laser_pose": [
+        0.015713022011102522,
+        0.10661477317308425,
+        0.8726646259971648
+      ],
+      "mean_capped_error_m": 0.02744462630799325,
+      "within_5cm": 0.8071216617210683,
+      "within_10cm": 0.9970326409495549
+    },
+    {
+      "base_pose": [
+        0.03399999999999982,
+        -0.07400000000000012,
+        1.0210176124166828
+      ],
+      "laser_pose": [
+        0.09717007647415804,
+        0.029084195870409613,
+        1.0210176124166828
+      ],
+      "mean_capped_error_m": 0.041758326159659756,
+      "within_5cm": 0.6824925816023739,
+      "within_10cm": 0.857566765578635
+    }
+  ],
+  "elapsed_seconds": 3.604482702000041,
+  "start_prior": [
+    0.0,
+    0.0,
+    0.7853981633974483
+  ],
+  "search": "START vicinity +/-0.36 m, heading +/-70 deg, then local refinement",
+  "automatically_applied": false,
+  "input_scan_stamp": 1795654844.5080812
+}

@@ -1,0 +1,24 @@
+{"event": "PREFLIGHT", "timestamp": "2026-11-23T10:48:33.644156+00:00", "rehearsal": true}
+{"event": "LIFT_REQUEST", "timestamp": "2026-11-23T10:48:36.878765+00:00", "rehearsal": true, "operation": "INIT"}
+{"event": "LIFT_CONFIRMED", "timestamp": "2026-11-23T10:48:36.929938+00:00", "rehearsal": true, "operation": "INIT", "request_id": 1, "command_completed": false, "estimated_position": "down", "position_verified": false}
+{"event": "WAIT_QR", "timestamp": "2026-11-23T10:48:36.934687+00:00", "rehearsal": true, "expected": "START"}
+{"event": "QR_SAVED", "timestamp": "2026-11-23T10:48:37.012556+00:00", "rehearsal": true, "raw_text": "START", "kind": "start", "rack": "", "team_token": "", "image_stamp_ns": 1795430916978111183, "simulated": true}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:48:37.016049+00:00", "rehearsal": true, "leg": "scan", "pose": [0.1, 0.0, 0.0]}
+{"event": "NAV_ARRIVED_STOPPED", "timestamp": "2026-11-23T10:48:38.328946+00:00", "rehearsal": true, "leg": "scan"}
+{"event": "WAIT_QR", "timestamp": "2026-11-23T10:48:38.336484+00:00", "rehearsal": true, "expected": "RACKA_T3S7"}
+{"event": "QR_SAVED", "timestamp": "2026-11-23T10:48:38.905907+00:00", "rehearsal": true, "raw_text": "RACKA_T3S7", "kind": "rack", "rack": "A", "team_token": "T3S7", "image_stamp_ns": 1795430918877424552, "simulated": true}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:48:38.911264+00:00", "rehearsal": true, "leg": "pickup", "pose": [0.2, 0.0, 0.0]}
+{"event": "NAV_ARRIVED_STOPPED", "timestamp": "2026-11-23T10:48:40.130326+00:00", "rehearsal": true, "leg": "pickup"}
+{"event": "LIFT_REQUEST", "timestamp": "2026-11-23T10:48:40.135527+00:00", "rehearsal": true, "operation": "UP"}
+{"event": "LIFT_CONFIRMED", "timestamp": "2026-11-23T10:48:45.233619+00:00", "rehearsal": true, "operation": "UP", "request_id": 2, "command_completed": true, "estimated_position": "up", "position_verified": false}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:48:45.239374+00:00", "rehearsal": true, "leg": "drop", "pose": [0.4, 0.1, 0.0]}
+{"event": "NAV_ARRIVED_STOPPED", "timestamp": "2026-11-23T10:48:46.482171+00:00", "rehearsal": true, "leg": "drop"}
+{"event": "LIFT_REQUEST", "timestamp": "2026-11-23T10:48:46.489324+00:00", "rehearsal": true, "operation": "DOWN"}
+{"event": "LIFT_CONFIRMED", "timestamp": "2026-11-23T10:48:51.580073+00:00", "rehearsal": true, "operation": "DOWN", "request_id": 3, "command_completed": true, "estimated_position": "down", "position_verified": false}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:48:51.585629+00:00", "rehearsal": true, "leg": "exit", "pose": [0.35, 0.1, 0.0]}
+{"event": "NAV_ARRIVED_STOPPED", "timestamp": "2026-11-23T10:48:52.880956+00:00", "rehearsal": true, "leg": "exit"}
+{"event": "NAV_START", "timestamp": "2026-11-23T10:48:52.886108+00:00", "rehearsal": true, "leg": "end", "pose": [0.2, 0.1, 0.0]}
+{"event": "NAV_ARRIVED_STOPPED", "timestamp": "2026-11-23T10:48:54.080859+00:00", "rehearsal": true, "leg": "end"}
+{"event": "WAIT_QR", "timestamp": "2026-11-23T10:48:54.091233+00:00", "rehearsal": true, "expected": "END"}
+{"event": "QR_SAVED", "timestamp": "2026-11-23T10:48:54.204431+00:00", "rehearsal": true, "raw_text": "END", "kind": "end", "rack": "", "team_token": "", "image_stamp_ns": 1795430934177450080, "simulated": true}
+{"event": "MISSION_COMPLETE", "timestamp": "2026-11-23T10:48:54.207865+00:00", "rehearsal": true, "racks": 1}

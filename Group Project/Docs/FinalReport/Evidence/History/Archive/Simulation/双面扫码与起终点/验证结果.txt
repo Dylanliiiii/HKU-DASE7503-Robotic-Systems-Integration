@@ -1,0 +1,29 @@
+红框修正版验证结果（2026-11-19）
+
+当前有效版本：source；更正前源码和旧运行仅作历史备份。
+试验：trial_qy5wejwq / optimized_20261119_023115（名称保留虚拟机时钟）。
+
+按用户标注：START底座贴蓝区左下角，END底座贴绿区右下角。
+START中心(2.47,.67)，END中心(.73,.37)；底座边与区域边线平行，底座yaw=0。
+二维码牌斜放，法线朝+x,+y，yaw=45度；底座不跟随二维码旋转。
+C架落点改为(.60,.75)，避免与新END支架重叠。
+
+完整任务与自动审计均通过：
+- START、四架、END共6次停稳模拟扫码，进架发生在对应扫码之后。
+- 四架完整入绿色区、落地、车辆退出；未观测到异常接触。
+- START原地转向约54度，最大位置偏移0.749毫米。
+- 运输离地最低约43.063毫米；命令轮速不超过9.5rad/s，模式速度无违规。
+- 四架均选择east面；双面候选按路径与转向成本比较，背面未在本轮完整搬运中选中。
+- 四架完成111.556仿真秒；START到END识别116.572仿真秒。
+- START到最终停车事件116.752仿真秒，实际等待225.272秒（不含启动和START前动作）。
+- 58项代码/资产检查通过（53项源码检查＋5项迁移检查）。
+- 记录器正常收尾，自动审计完成；Gazebo窗口保留供查看。
+
+运行命令（Ubuntu桌面终端）：
+  dase-ros bash /home/ros/photo-dual-navigation-20261119/run_simulation.sh
+另起一轮前，先停止当前这轮。当前终端可Ctrl+C，或在Ubuntu执行：
+  dase-ros bash /home/ros/photo-dual-navigation-20261119/runs/trial_qy5wejwq/gamefield/mecanum/navigation/stop_current_trial.sh
+
+证据：运行记录/红框修正版/optimized_20261119_023115/summary.json、photo_summary.json、mission.log、recorder.log。
+高度、码宽、底座大小和相机参数仍为假设。扫码为几何模拟，未接入真实图像解码；
+未做完整场景光线遮挡验证。正式END计时规则未确认，仿真时间不等于实车比赛时间。

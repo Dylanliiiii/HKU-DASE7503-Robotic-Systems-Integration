@@ -1,0 +1,28 @@
+{
+  "heights": [
+    {
+      "configuration": "01_Folded",
+      "top_above_ground_mm": 170.25,
+      "gear_angle_deg": 7.4999999999958025
+    },
+    {
+      "configuration": "02_Shelf_Contact",
+      "top_above_ground_mm": 226.5,
+      "gear_angle_deg": -37.387119644455744
+    },
+    {
+      "configuration": "03_Lift_15mm",
+      "top_above_ground_mm": 241.5,
+      "gear_angle_deg": -58.706292198196095
+    },
+    {
+      "configuration": "04_Maximum_Travel",
+      "top_above_ground_mm": 270.25,
+      "gear_angle_deg": -118.33171185148417
+    }
+  ],
+  "verified_control": "Native assembly drag operator; configurations",
+  "direct_mouse_drag": "Not confirmed by automated mouse check; user confirmation pending",
+  "configuration": "05_Drag_Lift",
+  "fasteners": "96 moving attachment groups use geometric concentric and axial mates; save/reopen verified"
+}

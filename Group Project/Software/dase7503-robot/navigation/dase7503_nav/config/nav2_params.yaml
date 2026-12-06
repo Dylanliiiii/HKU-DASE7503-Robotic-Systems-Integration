@@ -1,0 +1,272 @@
+# Physical robot; geometry and speed profile are applied by navigation.launch.py.
+/**:
+  ros__parameters:
+    use_sim_time: false
+    enable_stamped_cmd_vel: false
+
+amcl:
+  ros__parameters:
+    base_frame_id: base_link
+    global_frame_id: map
+    odom_frame_id: odom
+    scan_topic: /scan
+    robot_model_type: nav2_amcl::OmniMotionModel
+    alpha1: 0.2
+    alpha2: 0.2
+    alpha3: 0.2
+    alpha4: 0.2
+    alpha5: 0.2
+    laser_model_type: likelihood_field
+    laser_min_range: -1.0
+    laser_max_range: -1.0  # use the driver's LaserScan range limits
+    max_beams: 180
+    min_particles: 800
+    max_particles: 2500
+    update_min_d: 0.025
+    update_min_a: 0.04
+    transform_tolerance: 0.8
+    set_initial_pose: false
+    tf_broadcast: true
+
+map_server:
+  ros__parameters:
+    frame_id: map
+    topic_name: map
+    # map YAML is mandatory at launch; no unmeasured physical map is invented.
+
+bt_navigator:
+  ros__parameters:
+    global_frame: map
+    robot_base_frame: base_link
+    odom_topic: /odom
+    bt_loop_duration: 10
+    # Action acknowledgement timeout in milliseconds. The physical Pi timed
+    # out at 20 ms while replanning during the 2026-11-24 navigation retry.
+    default_server_timeout: 500
+    wait_for_service_timeout: 1000
+    navigators: [navigate_to_pose, navigate_through_poses]
+    navigate_to_pose:
+      plugin: nav2_bt_navigator::NavigateToPoseNavigator
+    navigate_through_poses:
+      plugin: nav2_bt_navigator::NavigateThroughPosesNavigator
+
+controller_server:
+  ros__parameters:
+    # DWB missed the 50 ms budget on the Pi; keep smoothing/output at 20 Hz.
+    controller_frequency: 10.0
+    odom_topic: /odom
+    min_x_velocity_threshold: 0.001
+    min_y_velocity_threshold: 0.001
+    min_theta_velocity_threshold: 0.001
+    failure_tolerance: 0.3
+    progress_checker_plugins: [progress_checker]
+    goal_checker_plugins: [goal_checker]
+    controller_plugins: [FollowPath]
+    progress_checker:
+      plugin: nav2_controller::SimpleProgressChecker
+      required_movement_radius: 0.03
+      movement_time_allowance: 15.0
+    goal_checker:
+      plugin: nav2_controller::SimpleGoalChecker
+      stateful: true
+      xy_goal_tolerance: 0.06
+      yaw_goal_tolerance: 0.08
+    FollowPath:
+      plugin: dwb_core::DWBLocalPlanner
+      min_vel_x: -0.30
+      max_vel_x: 0.30
+      min_vel_y: -0.30
+      max_vel_y: 0.30
+      max_vel_theta: 1.20
+      min_speed_xy: 0.0
+      max_speed_xy: 0.30
+      min_vel_theta: 0.25
+      min_speed_theta: 0.05
+      acc_lim_x: 0.30
+      acc_lim_y: 0.30
+      acc_lim_theta: 0.80
+      decel_lim_x: -0.30
+      decel_lim_y: -0.30
+      decel_lim_theta: -0.80
+      vx_samples: 11
+      vy_samples: 11
+      vtheta_samples: 15
+      sim_time: 1.5
+      linear_granularity: 0.02
+      angular_granularity: 0.025
+      transform_tolerance: 0.8
+      xy_goal_tolerance: 0.06
+      trans_stopped_velocity: 0.015
+      short_circuit_trajectory_evaluation: true
+      stateful: true
+      critics: [RotateToGoal, Oscillation, ObstacleFootprint, PathDist, GoalDist, Twirling]
+      ObstacleFootprint.scale: 0.05
+      PathDist.scale: 24.0
+      GoalDist.scale: 20.0
+      Twirling.scale: 0.1
+      RotateToGoal.scale: 12.0
+      RotateToGoal.slowing_factor: 5.0
+      RotateToGoal.lookahead_time: -1.0
+
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      update_frequency: 10.0
+      publish_frequency: 5.0
+      global_frame: odom
+      robot_base_frame: base_link
+      # ControllerServer's goal transform uses the costmap tolerance, not
+      # FollowPath.transform_tolerance. Keep both on the same existing budget.
+      transform_tolerance: 0.8
+      rolling_window: true
+      width: 3
+      height: 3
+      resolution: 0.02
+      footprint: '[[0.14,0.095],[0.14,-0.095],[-0.115,-0.095],[-0.115,0.095]]'
+      footprint_padding: 0.01
+      plugins: [obstacle_layer, inflation_layer]
+      obstacle_layer:
+        plugin: nav2_costmap_2d::ObstacleLayer
+        observation_sources: scan
+        scan:
+          topic: /scan
+          data_type: LaserScan
+          clearing: true
+          marking: true
+          min_obstacle_height: 0.0
+          max_obstacle_height: 2.0
+          obstacle_max_range: 3.5
+          raytrace_max_range: 4.0
+          obstacle_min_range: 0.05
+          raytrace_min_range: 0.05
+      inflation_layer:
+        plugin: nav2_costmap_2d::InflationLayer
+        inflation_radius: 0.12
+        cost_scaling_factor: 12.0
+      always_send_full_costmap: true
+
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      update_frequency: 2.0
+      publish_frequency: 1.0
+      global_frame: map
+      robot_base_frame: base_link
+      transform_tolerance: 0.8
+      resolution: 0.02
+      track_unknown_space: true
+      # Navfn plans a point: use a conservative circumscribed circle globally.
+      robot_radius: 0.175
+      footprint_padding: 0.01
+      plugins: [static_layer, obstacle_layer, inflation_layer]
+      static_layer:
+        plugin: nav2_costmap_2d::StaticLayer
+        map_topic: /map
+        map_subscribe_transient_local: true
+      obstacle_layer:
+        plugin: nav2_costmap_2d::ObstacleLayer
+        observation_sources: scan
+        scan:
+          topic: /scan
+          data_type: LaserScan
+          clearing: true
+          marking: true
+          min_obstacle_height: 0.0
+          max_obstacle_height: 2.0
+          obstacle_max_range: 3.5
+          raytrace_max_range: 4.0
+          obstacle_min_range: 0.05
+          raytrace_min_range: 0.05
+      inflation_layer:
+        plugin: nav2_costmap_2d::InflationLayer
+        inflation_radius: 0.35
+        cost_scaling_factor: 5.0
+      always_send_full_costmap: true
+
+planner_server:
+  ros__parameters:
+    expected_planner_frequency: 5.0
+    planner_plugins: [GridBased]
+    GridBased:
+      plugin: nav2_navfn_planner::NavfnPlanner
+      tolerance: 0.04
+      use_astar: true
+      allow_unknown: false
+
+smoother_server:
+  ros__parameters:
+    smoother_plugins: [simple_smoother]
+    simple_smoother:
+      plugin: nav2_smoother::SimpleSmoother
+      tolerance: 1.0e-10
+      max_its: 1000
+      do_refinement: true
+
+behavior_server:
+  ros__parameters:
+    local_costmap_topic: local_costmap/costmap_raw
+    global_costmap_topic: global_costmap/costmap_raw
+    local_footprint_topic: local_costmap/published_footprint
+    global_footprint_topic: global_costmap/published_footprint
+    cycle_frequency: 10.0
+    behavior_plugins: [spin, backup, drive_on_heading, wait]
+    spin:
+      plugin: nav2_behaviors::Spin
+    backup:
+      plugin: nav2_behaviors::BackUp
+    drive_on_heading:
+      plugin: nav2_behaviors::DriveOnHeading
+    wait:
+      plugin: nav2_behaviors::Wait
+    local_frame: odom
+    global_frame: map
+    robot_base_frame: base_link
+    transform_tolerance: 0.8
+    simulate_ahead_time: 2.0
+    max_rotational_vel: 1.20
+    min_rotational_vel: 0.05
+    rotational_acc_lim: 0.80
+
+velocity_smoother:
+  ros__parameters:
+    smoothing_frequency: 20.0
+    scale_velocities: true
+    feedback: OPEN_LOOP
+    max_velocity: [0.30, 0.30, 1.20]
+    min_velocity: [-0.30, -0.30, -1.20]
+    max_accel: [0.30, 0.30, 0.80]
+    max_decel: [-0.30, -0.30, -0.80]
+    odom_topic: /odom
+    odom_duration: 0.1
+    deadband_velocity: [0.0, 0.0, 0.0]
+    velocity_timeout: 0.3
+
+collision_monitor:
+  ros__parameters:
+    base_frame_id: base_link
+    odom_frame_id: odom
+    cmd_vel_in_topic: /navigation/cmd_vel_limited
+    cmd_vel_out_topic: /navigation/cmd_vel_candidate
+    state_topic: /navigation/collision_monitor_state
+    transform_tolerance: 0.8
+    # Physical MS200 scans reached 0.385 s age during the 2026-11-24 run.
+    # Match the mission's 0.5 s scan freshness limit to avoid repeated stops.
+    source_timeout: 0.5
+    stop_pub_timeout: 1.0
+    base_shift_correction: true
+    polygons: [FootprintApproach]
+    FootprintApproach:
+      type: polygon
+      action_type: approach
+      footprint_topic: /local_costmap/published_footprint
+      time_before_collision: 0.7
+      simulation_time_step: 0.05
+      min_points: 1
+      visualize: false
+      enabled: true
+    observation_sources: [scan]
+    scan:
+      type: scan
+      topic: /scan
+      # LaserScan uses the planar TF; pointcloud height filters do not apply.
+      enabled: true

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "D_leave_pickup",
+      "status": 4,
+      "error_code": 0,
+      "min_via_distance_m": 0.054945231493567295,
+      "final_error_m": 0.054945231493567295,
+      "via_feedback_seen": true,
+      "elapsed_s": 3.042521276000002,
+      "heading": 3.141592653589793,
+      "fine_approach_entered": true,
+      "min_body_vx_command": -0.4264755339189248
+    },
+    {
+      "case": "D_reverse_to_slot",
+      "status": 4,
+      "error_code": 0,
+      "min_via_distance_m": 0.0,
+      "final_error_m": 0.0543165757675604,
+      "via_feedback_seen": true,
+      "elapsed_s": 3.049036053000009,
+      "heading": 3.141592653589793,
+      "fine_approach_entered": true,
+      "min_body_vx_command": -0.6663804575831289
+    }
+  ],
+  "hardware_opened": false,
+  "native_controller": "DWB",
+  "native_bt": true,
+  "map": "synthetic free map",
+  "planner": "straight-segment fixture",
+  "reverse_delivery": true,
+  "limitation": "Checks controller direction/goal tracking, not field clearance or mission time."
+}

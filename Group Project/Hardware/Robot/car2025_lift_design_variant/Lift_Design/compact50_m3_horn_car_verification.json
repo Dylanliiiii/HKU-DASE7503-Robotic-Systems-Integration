@@ -1,0 +1,50 @@
+{
+  "opening": {
+    "max_position_error_mm": 1.734723475976807e-15,
+    "max_hardware_overlap_mm3": 0,
+    "tip_beyond_flange_mm": [
+      1.0013,
+      1.0013,
+      1.0013,
+      1.0013
+    ],
+    "pinion_rack_overlap_mm3": 0
+  },
+  "movement": [
+    {
+      "max_position_error_mm": 2.7755575615628914e-14,
+      "max_hardware_overlap_mm3": 0,
+      "tip_beyond_flange_mm": [
+        1.0013,
+        1.0013,
+        1.0013,
+        1.0013
+      ],
+      "pinion_rack_overlap_mm3": 68.33384980874538,
+      "platform_delta_mm": 2.7342
+    },
+    {
+      "max_position_error_mm": 1.3877787807814457e-14,
+      "max_hardware_overlap_mm3": 0,
+      "tip_beyond_flange_mm": [
+        1.0013,
+        1.0013,
+        1.0013,
+        1.0013
+      ],
+      "pinion_rack_overlap_mm3": 0,
+      "platform_delta_mm": -2.7576
+    }
+  ],
+  "saved": {
+    "max_position_error_mm": 1.734723475976807e-15,
+    "max_hardware_overlap_mm3": 0,
+    "tip_beyond_flange_mm": [
+      1.0013,
+      1.0013,
+      1.0013,
+      1.0013
+    ],
+    "pinion_rack_overlap_mm3": 0
+  }
+}

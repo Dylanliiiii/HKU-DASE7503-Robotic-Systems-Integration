@@ -1,0 +1,65 @@
+{
+  "release": "08fd53dbaaa8d635",
+  "installation": "/home/ray/dase7503_full_mission/installations/build-qasdJitq/install",
+  "files": {
+    "ros_ws/src/decision/decision/mission.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/08fd53dbaaa8d635/source/ros_ws/src/decision/decision/mission.py",
+      "sha256": "f296513cce5ec2dbf8b0599aba96501a1bfeb2cae1a62307369b04243236236a"
+    },
+    "ros_ws/src/decision/decision/navigation_recovery.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/08fd53dbaaa8d635/source/ros_ws/src/decision/decision/navigation_recovery.py",
+      "sha256": "418806fb9b3c3851371e561bc167f8f8ead5ca444fd68a726b2ae5c24f470e08"
+    },
+    "ros_ws/src/decision/decision/cargo_scan.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/08fd53dbaaa8d635/source/ros_ws/src/decision/decision/cargo_scan.py",
+      "sha256": "5cfb750edca35eeb997e0df43dfe31dd5d169b2567a28d8921e07ee219638086"
+    },
+    "navigation/dase7503_nav/scripts/navigation_scan.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/08fd53dbaaa8d635/source/navigation/dase7503_nav/scripts/navigation_scan.py",
+      "sha256": "b13595a62ed9497c316c7d6e8431b40b8e7627e39c12fbaea813ca76e02af08f"
+    },
+    "tools/full_mission/plan.json": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/08fd53dbaaa8d635/source/tools/full_mission/plan.json",
+      "sha256": "a6d44af8dc9c0134cfe74cc04e7216ae007e5f28db915805160b9eff47ef767c"
+    },
+    "tools/full_mission/runtime.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/08fd53dbaaa8d635/source/tools/full_mission/runtime.py",
+      "sha256": "d430f7bd03bae29ecde23932b6f6b19d2a3343fcc902d30cd431d8e558a40ade"
+    }
+  },
+  "recovery": {
+    "attempts": 2,
+    "replan_attempts": 2,
+    "distance_m": 0.08,
+    "speed_mps": 0.04,
+    "stalled_seconds": 3.0
+  },
+  "tests": [
+    {
+      "suite": "ros_ws/src/decision/test/test_navigation_recovery.py",
+      "exit_code": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 1.848s\n\nOK\n"
+    },
+    {
+      "suite": "navigation/dase7503_nav/test/test*.py",
+      "exit_code": 0,
+      "output": "................\n----------------------------------------------------------------------\nRan 16 tests in 0.686s\n\nOK\n"
+    }
+  ],
+  "services": {
+    "dase7503-full-run.service": "inactive",
+    "dase7503-full-stack.service": "inactive"
+  },
+  "all_loaded_files_match_local": true,
+  "local_checks": {
+    "decision_tests": 103,
+    "navigation_tests": 16,
+    "passed": true,
+    "plan_changes_only": [
+      "navigation_recovery.replan_attempts"
+    ]
+  },
+  "physical_mission_started": false,
+  "firmware_modified": false,
+  "initial_remote_test_fixture_issue": "Legacy launch tests referenced a historical map omitted from full releases; tests now use the packaged localization map. Production route and geometry unchanged."
+}

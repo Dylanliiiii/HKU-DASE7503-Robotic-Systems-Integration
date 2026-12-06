@@ -1,0 +1,17 @@
+<!-- Keep the same via coordinates and 6 cm arrival radius, without stopping
+     at a transit point. Check passed points EVERY BT tick: putting this under
+     the 1 Hz planner would miss a small waypoint window while moving.
+     Motion recovery remains owned by the mission, after action termination. -->
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <PipelineSequence name="NavigateFullRoute">
+      <RemovePassedGoals input_goals="{goals}" output_goals="{goals}" radius="0.06"/>
+      <RateController hz="1.0">
+        <ComputePathThroughPoses goals="{goals}" path="{path}" planner_id="GridBased"
+                                 error_code_id="{compute_path_error_code}"/>
+      </RateController>
+      <FollowPath path="{path}" controller_id="FollowPath"
+                  error_code_id="{follow_path_error_code}"/>
+    </PipelineSequence>
+  </BehaviorTree>
+</root>

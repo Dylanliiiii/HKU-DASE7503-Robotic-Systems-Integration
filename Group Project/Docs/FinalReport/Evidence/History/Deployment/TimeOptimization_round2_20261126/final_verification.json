@@ -1,0 +1,12 @@
+{
+  "source_files_checked": 213,
+  "source_matches_archive": true,
+  "mismatches": [],
+  "main_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source",
+  "main_install": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install",
+  "candidate_install": "/home/ray/dase7503_offline_timing/round2-eLma3fWF/installations/build-xPzpGbGI/install",
+  "services": [
+    "inactive",
+    "inactive"
+  ]
+}

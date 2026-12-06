@@ -1,0 +1,18 @@
+# Derived from car2025/car.STEP, 2026-11-20. SI units.
+# base_link is at the wheel axle midpoint, NOT on the ground.
+base_frame: base_link
+laser_frame: laser
+laser_xyz: [0.1209, 0.0, 0.03875]
+laser_rpy: [0.0, 0.0, 0.0]
+# Scan-plane height above ground = 0.0325 + 0.03875 = 0.07125 m.
+# Optical plane approximated from CAD window: confirm with real /scan.
+wheel_radius: 0.0325
+wheelbase: 0.164
+track_width: 0.159
+footprint_padding: 0.01
+empty:
+  footprint: [[0.140, 0.095], [0.140, -0.095], [-0.115, -0.095], [-0.115, 0.095]]
+  global_radius: 0.175
+loaded:
+  footprint: [[0.140, 0.200], [0.140, -0.200], [-0.115, -0.200], [-0.115, 0.200]]
+  global_radius: 0.25

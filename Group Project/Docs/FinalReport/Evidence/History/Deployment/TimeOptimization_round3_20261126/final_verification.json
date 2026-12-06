@@ -1,0 +1,948 @@
+{
+  "archive_sha256": "e38efeb3142f5ca2638abd3edfadfecff7c8c0e2732fd5a9ace4f0030f3af411",
+  "source_commit": "e011e132805383a6a11dd97e78ae25ebec6b0ba9",
+  "source_file_count": 229,
+  "files": [
+    {
+      "path": "source/ros_ws/src/decision/decision/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/cargo_scan.py",
+      "sha256": "5cfb750edca35eeb997e0df43dfe31dd5d169b2567a28d8921e07ee219638086"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/cargo_scene.py",
+      "sha256": "9603d90911de3e7336f34aa731deadf8bd14932025406dafef8adba51dea7fa9"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/cargo_support.py",
+      "sha256": "ac85e885b4efaf76b7e1544599e01cb56a322a3741c5f5a93fe2eb0ab78b322d"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/docking.py",
+      "sha256": "b7f8ad1fd79a4c210a08fc3fd3072d119f35b65018b94ceb635225d523ed0aa7"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/mission.py",
+      "sha256": "22ab048ecaa16cc2244bac7bf21962bcd439f240a0bcd0d825673e94a6a7ef70"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/mission_qr.py",
+      "sha256": "45379309fe832c68c2e4a273e7ba94eae22c4d3880cdaabee73eb15160469604"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/navigation_recovery.py",
+      "sha256": "418806fb9b3c3851371e561bc167f8f8ead5ca444fd68a726b2ae5c24f470e08"
+    },
+    {
+      "path": "source/ros_ws/src/decision/decision/observation_monitor.py",
+      "sha256": "80d8a3632aa431096113731327d90f9c349283fb98530caa69cb1d4e6614b716"
+    },
+    {
+      "path": "source/ros_ws/src/decision/package.xml",
+      "sha256": "040bc62bb1e4e442202401435edfb6650bedf05f1b5a7717eb41c0717e329a58"
+    },
+    {
+      "path": "source/ros_ws/src/decision/resource/decision",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/ros_ws/src/decision/setup.cfg",
+      "sha256": "cb76846f934dd4496b7d57674b3e3aa9040c6328bfd568fcf77f2a5dce9f3086"
+    },
+    {
+      "path": "source/ros_ws/src/decision/setup.py",
+      "sha256": "10323011e9a920db5e68ddf324c499a5a8e787a65db5b83a245c95c081f41ad3"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/data/a_center_width_20261125.json",
+      "sha256": "500ec0481fa98918aa952c9b868b9eec19c7b1816233ca1b82f30b52e95777c3"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/data/a_pickup_20261124.json",
+      "sha256": "0adc2f02611ba85b47249cc52113586b12f626ef6899885dc721d4da0aade61d"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/data/ab_motion_20261125.json.gz",
+      "sha256": "4a0dacbef372fdde9db92b97d25d098731724c5b68c68e84ce5043ed1cf470af"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/data/c_loaded_recovery_20261125.json",
+      "sha256": "1d6fe528ee83f8ca226ebce011b36cffa879b8156b751e7efd627a156e14162d"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/data/d_boundary_20261126.json",
+      "sha256": "bd19d718ce7503e4e197b6ff540480094b34c6c113ec669be575bb10a3fbaa34"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/data/timing_starts_20261126.json",
+      "sha256": "376ae3a898da39f4cd9f1ffaf4baecba8d7c5ac2a633e7ca2dfbea5058cd6f8a"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/motion_model.py",
+      "sha256": "9551ceace67bdc109391a81f2f1cb8eb5f3283084314be6ab96ea0da0a981065"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_continuous_transit.py",
+      "sha256": "c70df97b2fffa4f4741099e120e7d390bf62d4349d9d460e2639a9df9b6b249e"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_direct_end.py",
+      "sha256": "728322e90a349d9c9ffe413e8f7b0b76b70952b6c41846b97975dec90e613a5d"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_docking.py",
+      "sha256": "b4e771dc5e8033fba0f07fc4259863d933bac6ac384ea629dcca71ca9a9e89e9"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_full_mission_startup.py",
+      "sha256": "960ff47ee9f4527a99f4ee9b76a786be8f2000823bd1c8b44b9ddd737bf45988"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_live_rack_docking.py",
+      "sha256": "826a38f38009d3739946e9482bfd80dbd8219087df067306d49cf53072913eae"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_mission_qr.py",
+      "sha256": "d2d79216216a95d26a93bc03e12df861d73ffb0c27a4cba683ed016d7d60e4f0"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_motion_smoothness.py",
+      "sha256": "884c92a78cc1fefa8891462719959eb1f9152cea9996f315f4710aee55c9952d"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_navigation_recovery.py",
+      "sha256": "c9870ace8055d849c7f032f6512eb6e08fba8dbd5c8d2407419a3b1a031f7596"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_operator_control.py",
+      "sha256": "a631524aef889b75f29f9bb4d3d3cfd20e555902b23ad106bf74be7ce0799dfc"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_pickup_scan_queue.py",
+      "sha256": "28a258cb09d0db18dadf78e5131f2eb4ef2df1c8cb14e255a29f04096ec0f114"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_qr_adjustment.py",
+      "sha256": "0efdc9338f4a8fb73a65a3d03d1b7d2e2e41a1ecc6ced9b0463a6d0b5084c5d3"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_scan_passage.py",
+      "sha256": "25ba25d40f16b2cbb803827c0cc2340a44d7ac133cb647c53fabb3954a01d40d"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_scan_routes.py",
+      "sha256": "98047f40bda263fcf9efec74430a5c7b79a6edb9f9d88ac053ff960b5b4c6cd4"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_time_optimization.py",
+      "sha256": "c15df3508a4dd4f36e433da9bedc75b342788ff3a35844570c401e2e1686be5b"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_timing_report.py",
+      "sha256": "756ef13142e441103cd277a2d32c9845d52210e817df4450ee5534daee62d230"
+    },
+    {
+      "path": "source/ros_ws/src/decision/test/test_transit_map.py",
+      "sha256": "3bf12b9f9a0e67a698394abdc6cdda0924727f7af2dd97a3d8ac7741a672573c"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/README.md",
+      "sha256": "8f070bdf0f3ede3315465c8e95f7b0ed459d7029c332282be280ec308e716a7e"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/config/bridge.yaml",
+      "sha256": "e88c26a49515788e6f6f0c518da8b0f5a2cd8f4142b8c4f34c778d210df040d6"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/config/bridge_lift.yaml",
+      "sha256": "96b417dd6e0770c6579afd84a57e641021610996e7e2016fe183287c42f946b1"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/config/simulation_target.yaml",
+      "sha256": "a561ddad2549b902db1a0879d3957569828240f2f8c63195ebc65e2f85473e38"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/__init__.py",
+      "sha256": "32a585ad639dd91f8a88f38358ce628bb3fd448527fcb20b8b9c14789a0b6fc9"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/control.py",
+      "sha256": "252f440c846c15e04283ce032ba07cb9b5b8bd7a8e71b97c3497babaf71d8c73"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift.py",
+      "sha256": "63b2ff7f44f6e9124ffc2a60b7249846fa8c8893429d0f9fd980cac4b02794d6"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/lift_client.py",
+      "sha256": "fb8ad1978411d2e5725c80a9b6e4e8e811fd3906e0ac63251616aa658596c453"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/odometry_state.py",
+      "sha256": "0172f9461ab8fde9117df6bf49e24ea0e09dcb78b69c460547dd180aa13a5fa8"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py",
+      "sha256": "39ce3db0bb293743c1897e1668152f2308cdfec53bd660ac96f3400c31207a48"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/ros_node.py",
+      "sha256": "3113e6b0f7fea5f98eabef3722d065549676b2f0db4178cb686acfbbb53f043b"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/serial_transport.py",
+      "sha256": "86835d83a54637066ca8e8f0c9be51191e61b2f0defceba89bdba012640f2368"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/wheel_odometry.py",
+      "sha256": "ab242376d2e54c82fa830608978127103a048a9239dbf0e306030b108dedabad"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/launch/lift.launch.py",
+      "sha256": "00b103de9649e379a13b0217a4e081504d79fe687de9b7ef3b30ae554c11809f"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/launch/serial.launch.py",
+      "sha256": "c5e445097305c602af370bf325dd5f68716811b3b03a9c3f46907a73aaf9a84c"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/package.xml",
+      "sha256": "6485ae94d0c915d00d8e274a57e299ee9ae40951a067be1ee8527600381258e9"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/resource/dase7503_chassis_bridge",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/setup.cfg",
+      "sha256": "7aa168cb6e6ac6e5ba70644b6d213b53072558016fd1894a35556a727d283817"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/setup.py",
+      "sha256": "f078b2bad0dc9d4fcf9df05f55943fa355f39e02d0481ec65d33a8f212fec63c"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_control.py",
+      "sha256": "8245ed676825d496924de2777dd6c7472f6690006f1f1b0ffe3b69ac73b96eec"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_lift.py",
+      "sha256": "c477c90b289ac1d705e406d69a01d420ed2e4532ca3491e7c4fd5f82deb22843"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_lift_client.py",
+      "sha256": "eb271417b2ef52cdd7fc274330bad055c69ff35337b4888e9a23818d522e48c6"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_odometry_state.py",
+      "sha256": "ae4b4806a06bf964058f88dcb2f323634cc154b1b237d657d1ad6f6eab167635"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_operator_policy.py",
+      "sha256": "e76e882f5a3f0c2931f7ada2c7e4736d59c3bca7c37a52c9dbcd99fe2f04acbe"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_serial_transport.py",
+      "sha256": "82ec78b6c1b9f53369051a446f4e29550444a95e8657190b10a510ee5b6ea2fc"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py",
+      "sha256": "df70b65a29ac176d7e791cb41cc0d675ea9a4e14812446057d866bcb21b5eb07"
+    },
+    {
+      "path": "source/ros_ws/src/dase7503_chassis_bridge/test/test_v4.py",
+      "sha256": "b1e66610de8e84fef169728dc1fe8c3e216e8b577b9cdfff140a1cd567562dc3"
+    },
+    {
+      "path": "source/ros_ws/src/robot_interfaces/CMakeLists.txt",
+      "sha256": "3ec4347abf95a0ac852bc281493b38ab51c49244edaf385b32f2577a23548ea1"
+    },
+    {
+      "path": "source/ros_ws/src/robot_interfaces/msg/QrObservation.msg",
+      "sha256": "1f6163d633038fb18e202a53b3d1b0468f39ed16836916308a69f5ef377146c4"
+    },
+    {
+      "path": "source/ros_ws/src/robot_interfaces/package.xml",
+      "sha256": "47ab9f3642f0948afcf5428933a3cf69d649ce82e121e679e6d738850c850602"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/decoder.py",
+      "sha256": "69fe9193dacb0f37ef55ed3c4a52087bb968974c13c5b16fcb42851bd40245c2"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/image_scanner.py",
+      "sha256": "8f345215aeec20434ba8395862032a247e7cc35028a374172d8a5c89bd2c197c"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/mock_scanner.py",
+      "sha256": "b021c18bd8528046fdcceea033414d2631d5c6308448774c98b852f53167c9e9"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/models/LICENSE",
+      "sha256": "e75a0e19e2d921dbfe2a40fa4eab8eaeb3827894024342ad8424e8e9ebf8b5bd"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/models/detect.caffemodel",
+      "sha256": "cc49b8c9babaf45f3037610fe499df38c8819ebda29e90ca9f2e33270f6ef809"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/models/detect.prototxt",
+      "sha256": "e8acfc395caf443a47f15686a9b9207b36cb8f7e6ceb8fbaf6466665e68a9466"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/models/manifest.json",
+      "sha256": "33489b47aaa9d8cbd9350f3aabf07722834f4d4cba4f335e1986738691e3971e"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/models/sr.caffemodel",
+      "sha256": "e5d36889d8e6ef2f1c1f515f807cec03979320ac81792cd8fb927c31fd658ae3"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/models/sr.prototxt",
+      "sha256": "8ae41acba97e8b4a8e741ee350481e49b8e01d787193f470a4c95ee1c02d5b61"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/parser.py",
+      "sha256": "66b266947277a9d07fa57098bce60681b663aea271027989ad5b7ea9c24c1896"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/camera_scan/qr_logger.py",
+      "sha256": "2c28723bc17865c0cb3c96c7d360dac2056bc7d7c37e73455ec9b90e04f3e5dd"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/package.xml",
+      "sha256": "925e0a6753ce76e4e7972ad3447c9244415d91f1f1934d11c9e9a9330a3e385a"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/resource/camera_scan",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/setup.cfg",
+      "sha256": "dd6a08afeaff9eb11cad529dba013351f690e23ec587a08c9232f825f6e1e5eb"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/setup.py",
+      "sha256": "dfead2096a33c7012b509aab0a6622206b07f988c090459be4598d310cde35bb"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/test/data/end_camera_view.json",
+      "sha256": "de3672393fd6cdfcddcc8f6722704dc453ae06ba7216bb9f865a3625930cc9fc"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/test/data/end_camera_view.png",
+      "sha256": "92ad6328b8342478bfc8541cceda3c90d77ac4d57fa1a16adceeabc549bf7dc0"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/test/test_decoder.py",
+      "sha256": "3fd3a0c863a0afb1157a821d0f8461e7612991eea36ba62981aeac9f3ac7b5d1"
+    },
+    {
+      "path": "source/ros_ws/src/camera_scan/test/test_parser.py",
+      "sha256": "2919b4ad96b264c4c8ad82c8811948cf7e5b15c252b2019b724a48bbb1106a78"
+    },
+    {
+      "path": "source/ros_ws/src/robot_bringup/CMakeLists.txt",
+      "sha256": "050d6243ce22f6d2abe03192314d6ceba75d7f8b8ddcc2449d93f0835b3630af"
+    },
+    {
+      "path": "source/ros_ws/src/robot_bringup/launch/camera.launch.py",
+      "sha256": "22960af634484b9d553b09776a2d277bd0ef36c9ee835481d32cc6d5c30ca716"
+    },
+    {
+      "path": "source/ros_ws/src/robot_bringup/launch/mock.launch.py",
+      "sha256": "0b2a2fc848ed795a5f982c60b737f9e918de0ce653d479af67e7ca24511216a4"
+    },
+    {
+      "path": "source/ros_ws/src/robot_bringup/package.xml",
+      "sha256": "44af2e611c5bfa0a352df261a3cfe69c784d0a8a9ba03c580dbe160847c9e4b5"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/CMakeLists.txt",
+      "sha256": "908c01291d364eabc6cbaa8952a63153e52779835b0e19a0ff0b8c8efd56795c"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/README.md",
+      "sha256": "56fde2f69c1437bc187cf8004c835ce66a8945e295646a770e6e2c0904b73b64"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/config/full_mission_no_recovery.xml",
+      "sha256": "46008e7622fa8a836698bb7d126e5b01219b1bfb1ba25b216d8cab68c72a8bb8"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/config/full_mission_through_no_recovery.xml",
+      "sha256": "7c0c2f1a8015f596579c4d03e5a23916ecfc118b9314c8be93bcb9fcca328fcf"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/config/mapper_params_online_async.yaml",
+      "sha256": "b0a9907db1c80a92cb98aa84397ae1ea7091a28b0a54f9fb03f06087fa597ccd"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/config/nav2_params.yaml",
+      "sha256": "647814c0da71dc3848122a69e0df52998a93dda0e3edf5f02c6d3c2b760cb76c"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/config/robot_geometry.yaml",
+      "sha256": "8b02b2f6eb472d93662dcfaff7b104926955b3ee4e6379ab16b9bc496f4efe81"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/config/speed_profiles.yaml",
+      "sha256": "e38f82e62c596e1513e0dd57858f634b787890d5df05422c34b30e8727ade9b9"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/launch/navigation.launch.py",
+      "sha256": "323e1bc3b4dcd84e6245c2169d44a61b61d4360e6c3e14ad72ff054bc316d907"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/launch/operator_profile.py",
+      "sha256": "3e47b5dedc3a2e1a2d28501f5c372c9d7a90fc57e8e7aea8577ee21c669670a3"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/launch/robot_setup.py",
+      "sha256": "87e03365cd4065c233af99c313b3ece2189707c8756ef01eb45f8a24e986eabf"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/launch/slam.launch.py",
+      "sha256": "db0fea98a6805e3ffa8865a77798df9307f2197b75c23ea122ad6b2ab30415c1"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/map/README.md",
+      "sha256": "d3767c209e21eb750eb81f1b1fab2aaaa5da9f5055186031f601cc6aa4fefc8e"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/package.xml",
+      "sha256": "2895432dad71339e77fad797fe1d60d7724b20303d277f1dd96179ee6e4464ea"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/progress_plugins.xml",
+      "sha256": "99cdcb97ac1f30b339e436d91e1ac0bcf761f35dac43b8f99a8d3716baf97ff5"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/scripts/navigation_scan.py",
+      "sha256": "b13595a62ed9497c316c7d6e8431b40b8e7627e39c12fbaea813ca76e02af08f"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/scripts/velocity_guard.py",
+      "sha256": "2d3470faff4a53e11b43804fc19da54e6aae05465d67f62af4087cafc58c4bf6"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/src/operator_progress_checker.cpp",
+      "sha256": "ede077d404c3150cf4a359faca930b7255ef299c21bda2f0eb7d5a105a107c2e"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/test/test_navigation_scan.py",
+      "sha256": "05aaf3cd0fe5ba87aad7fd4b8bbbfbc7f980700b16853d56df039fe694241941"
+    },
+    {
+      "path": "source/navigation/dase7503_nav/test/test_operator_launch.py",
+      "sha256": "7de18a3a2391856ab88bd5b1ee9c4b7b94ec9e9c074c3201830f65d9d7011e82"
+    },
+    {
+      "path": "source/simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.yaml",
+      "sha256": "71a1c88a52ffea742dfdd33c5e27a57ff36cb89d8edcf2df960848933a2101bb"
+    },
+    {
+      "path": "source/simulation/navigation/gamefield/mecanum/navigation/maps/competition_car1.pgm",
+      "sha256": "3680b99ca2979314f36dcbfc728c3ee0b2b44909c0a9b766ec060f2888384641"
+    },
+    {
+      "path": "source/simulation/navigation/gamefield/mecanum/navigation/photo_assumptions.json",
+      "sha256": "4e90822763da5528054474b623fc6f9d4e0b2ca82ead8fc5e049fd491c569989"
+    },
+    {
+      "path": "source/simulation/navigation/gamefield/mecanum/navigation/sim_rack_mission.py",
+      "sha256": "ab986ed309e42b24cbf834f28339d83a4ea195dac6638ae5c887588d3a37334f"
+    },
+    {
+      "path": "source/simulation/navigation/gamefield/mecanum/navigation/start_simulation.sh",
+      "sha256": "35c39cb385a8199ada19fc39f83b62fc71c65b122ceb947cdae8fb53ff14d5ce"
+    },
+    {
+      "path": "source/tools/full_mission/audit_geometry.py",
+      "sha256": "a047472081de739fed6b11616813b7d0dc185eb437ef27186335b5e9f0ad3442"
+    },
+    {
+      "path": "source/tools/full_mission/check_continuous_navigation.py",
+      "sha256": "0c4e827c00a6608ddb92c20ac36c5cf229afa1671a879ea644995c039c5fd17a"
+    },
+    {
+      "path": "source/tools/full_mission/check_loaded_recovery.py",
+      "sha256": "f267dfb6448c2692706f550714962f48bbccca719d72d1533dbd339849197a70"
+    },
+    {
+      "path": "source/tools/full_mission/check_parameter_services.py",
+      "sha256": "7c89754983b50f41b3f5a81a66451822a6745cde7a6d76a8ac7e5c1107d58a28"
+    },
+    {
+      "path": "source/tools/full_mission/check_recovery_incident.py",
+      "sha256": "62cc8f10f5f8a76170f682dc85d27b498a2d9f326c6f1a15ad6e9d5aa02fa352"
+    },
+    {
+      "path": "source/tools/full_mission/check_scan_routes.py",
+      "sha256": "ce15dbb041b72b0bdcf4400fe040d9ee051522f92e3f8d0f28ff3e8a1bf29b8a"
+    },
+    {
+      "path": "source/tools/full_mission/check_short_motion.py",
+      "sha256": "da85d445d641924b8d82ffa2657d10a4975cb82363ea4a2c5465464b88b852a5"
+    },
+    {
+      "path": "source/tools/full_mission/check_transit_tracking.py",
+      "sha256": "40558fd5d3000517a929970443ff9d34ba988460e0a18439489b5fa9a790a175"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/a_observed_width_replay_20261125.json",
+      "sha256": "15459d3c7d54e19d4637b9832d1fe1dc531a07517d74306ee2ee7593d39be54a"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/a_pickup_fix_deployment_20261125.json",
+      "sha256": "d8bb811737a896e9cf6eab5a7f4b82b5c321a9904063034ad9560f761e0bcf47"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/a_post_lift_deployment_20261126.json",
+      "sha256": "6651ec322a64f0c5e4bfc994e287a33798ee8655d88301731328d46bac6a8b1b"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/a_post_lift_fix_20261126.json",
+      "sha256": "d79241f486bd4303cc585a1f34c6c812b1ad4e4b9c8df6249be2d3a509b34985"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/a_stop_recovery_20261125.json",
+      "sha256": "9aa81ab1628611ede4025be7f3e2c1fdba95fb81936e22c6f548a665f35d98d7"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/ab_motion_deployment_20261125.json",
+      "sha256": "671320c2a4be47ab705faf33dbde38c991ad3a039e6e5d46f9019bc0074f9d0d"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/ab_motion_firmware_20261125.json",
+      "sha256": "44013a436bc485e443ba787ce084226151e30e84f65a3a152238c324e317a33b"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/ab_motion_fix_20261125.json",
+      "sha256": "bc8234fa9617a8ca31997c5be1115746c938181dad9440491406c29155a036ab"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/ab_motion_live_parameters_20261125.json",
+      "sha256": "49d61c89cd564577e6204db2823cf2bbfbeed3a6f5ddf56655ab6844435fb4b1"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/audit_planner_footprint_20261125.py",
+      "sha256": "a3e11ccf60f6ce8fabe40f9864681c78aa12d60cf2bd984a5cf8565835e538ca"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/audit_transit_map_20261125.py",
+      "sha256": "46866675692ac76b0f5b93c265e327bec74498083c21916bbb0e9b2129b95703"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/c_recovery_deployment_20261125.json",
+      "sha256": "ddc04a86d285b67399b4a43d5ceae08c8bdd5d3a86fc02f82b1e83b3b64e9c40"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/c_recovery_replay_20261125.json",
+      "sha256": "45a801c475fa271ecd7a8018025c0adc16c458a05e6fd39a669fb4fb63758862"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/central_route_5cm_offset_20261125.json",
+      "sha256": "7fdddd565bbcef404d04b9e1fc9b5f41ed83c1e3b625f6d7a0b24ab218677703"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/central_route_deployment_20261125.json",
+      "sha256": "954444e1de2b374be6453084137c4b5033b9906a393b178f3b49d2a7fe5dd13d"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/central_routes_5cm_20261125.png",
+      "sha256": "cbab505f7d6ff6886c4ea4186dc0200647c07b0f61a8d9b2acf93b556a2682f2"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/common_rack_fix_deployment_20261125.json",
+      "sha256": "22e9c5bf4a7ff8bdd256b872114c94424730eb3b7a659604d872300cdc66c6d7"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise070_deployment_20261126.json",
+      "sha256": "846dbb6eb2f3f7b9e0ff3be8eeb5d5c119e9974cbba2cd1d302de981c66fde62"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise070_firmware_20261126.json",
+      "sha256": "e92cc5ce1aae0258a50c231c2208d4283fa528238beeb1bc47621cc3b22f1149"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise070_live_parameters_20261126.json",
+      "sha256": "98a1b2a797a6e2eee1d05d4f41befa0ccee5cd94dda2a8a9b4d1dbf0a2361d82"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise_deployment_20261126.json",
+      "sha256": "a62d3aa0c703df93a1c47faefd455740bdecf0845675c270f90fd89fb5991e00"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise_dwb_replay_20261126.json",
+      "sha256": "f78dacb0523802ed1975d7e3033df5c080ff397b50b4d4d85d98c330c07b1a7e"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise_firmware_20261126.json",
+      "sha256": "8a2a7a1f7c722b877cb07e371694de03f1bb43a900eaba41a02f8d605ff946d4"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise_live_parameters_20261126.json",
+      "sha256": "677b8f2ae1240b50d653ce080e9286d234845d317e8120d1f53a1a404cdd2910"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/cruise_validation_20261126.json",
+      "sha256": "785d44d8b98510db3102750adf3915395cc1b181900474829d82fe54ce82f44e"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_bypass_clearance_20261126.json",
+      "sha256": "15e28db38b98718850942f4d9b9e19495a5b6f20ddafface4efb80357ead4f19"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_bypass_geometry_20261126.json",
+      "sha256": "4920364bf5c8f3a56afad2a44f298fc39048d19a8cd2e0ac7572842af42b3414"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_early_braking_20261126.json",
+      "sha256": "17a9b96aabcd1807528e887b045ae6d3ace6140686f9ccaddd75cd701ddf2501"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_early_braking_geometry_20261126.json",
+      "sha256": "4920364bf5c8f3a56afad2a44f298fc39048d19a8cd2e0ac7572842af42b3414"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_front_passage_change_20261126.json",
+      "sha256": "09312d882281d8acb42d9ea58f0c2494e1407e5ee9a6bc4166c0528384342d1c"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_front_passage_deployment_20261126.json",
+      "sha256": "4c161408a30663df9bbaf419bfaf154e65c3fc09e378c2e3ea6c60d8e6708cf1"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_front_passage_geometry_20261126.json",
+      "sha256": "d4ccb31d46dd505576294093917658bd0cee12cddbbdd9c86161f12649d491d2"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_front_passage_validation_20261126.json",
+      "sha256": "ad5edbd01e1ad69f83a420e27af9ddcf16b91713ca78e007fe11a993093d3a48"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_incremental_rearward_20261126.json",
+      "sha256": "6a3d1edaec652b4452bb78222d6c0ebeaf927cfc74530d19158f1f05eae39d54"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_qr_adjustment_change_20261126.json",
+      "sha256": "a166737421b767d533f8b26700f49a53696c923f93ef0b792de7d32a9d3cf95a"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_qr_adjustment_deployment_20261126.json",
+      "sha256": "de2710e2cf64ea72ff03ad2fd36c9a198e542b5dfe042ea0ec7f2f2d3f7082b5"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_rearward_2cm_geometry_20261126.json",
+      "sha256": "d605107d27433815f9ac70dcb50e0903c862fab4468f4fa9b7374d6e226bc98e"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/d_rearward_2cm_validation_20261126.json",
+      "sha256": "c878d4e891d56b9761a0b89e2e89562f38a40656b7a3a5ea07f0aad83997993a"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/early_drop_alignment_20261125.json",
+      "sha256": "ca3608aee3ec10749a2d6bae6fc033040db0e4bdbecb289f5caeb60fe1950014"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/early_drop_alignment_20261125.py",
+      "sha256": "9111262b9617e2f69ab5f533cecdd39a584d8d43583fae62dd9ec26cc6901c2e"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/early_drop_deployment_20261125.json",
+      "sha256": "94616568062d755923f0045d7159e00975acbee8795f26e5c9346e1dd7de0ac8"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/end_direct_geometry_20261126.json",
+      "sha256": "f3918553a34e21b34b08e40c6970b4b6cdb51e557c46b9fb1f288dc30f3274e7"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/end_direct_validation_20261126.json",
+      "sha256": "33c4de5b84a7c74c6de5aab96911984a85697adca840d3f58fdaba4a90844e01"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/end_scan_forward_20261126.json",
+      "sha256": "a673a7c4f19584d98f8f5d4f1a79ccb5c8a6d41d3252d0de31f6b3ef69a7abca"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/end_scan_forward_geometry_20261126.json",
+      "sha256": "4d87d9aea8609d8ebb59b327582404b9c78396d00aa77211039d3596d066db8f"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/measured_racks_deployment_20261125.json",
+      "sha256": "912c4f21684315d6693e71c1a95ddc603ebc1a422d36f9ed552d0805cd6828b4"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/measured_racks_incident_replay_20261125.json",
+      "sha256": "4defac7582916556f1026467df110b5a397c7ef684c2654c95ecdfaa6111b797"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/measured_racks_recovery_geometry_20261125.json",
+      "sha256": "1c9c9a098231f1b07820fa677ec3e9ae95f7cea09a71ea7f495214178bdfebc9"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/near_D_diagnosis_20261125.json",
+      "sha256": "a42c9c87d0286362c1596a331d0487e063f83220ab9b79983307498dbc75d5a1"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/observed_width_route_20261125.json",
+      "sha256": "434dd4e6313b6a28c4c0ff3a093878e67600fea95c3c2095263772460d874313"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/operator_cleanup_20261125.json",
+      "sha256": "7f86c67310e00673914210a67db5ac4310612e7529b2d2ba8a265f72ac12f8c7"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/pickup_incident_20261124.json",
+      "sha256": "d0332505a3e4b96c90815aaf1dec923ad83c6be341e550ea47efefb4ba0776db"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/planner_footprint_20261125.json",
+      "sha256": "47c909a70ed3066635eb4799018d20f9af7cbfd35053bd5c77cdff5a91c22cb4"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/preparation.json",
+      "sha256": "4a5611db9b0eb9322687cd398614c7cd6eb6f03611f0f520d6524dc56f7c1187"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/qr_search_space_20261126.json",
+      "sha256": "87a02c996ad41706c9771dcc3e6fb168facc19f872d64445e1f58372739df91e"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/saved_scan_localization.json",
+      "sha256": "50c226a6b1a9adcf61033bfed58a48eefe9899b9863e5392b4200f0b27a4519b"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/scan_28cm_geometry_20261125.json",
+      "sha256": "fb44ee8a1df92ada1eb0ce0df9bc13cc4dca27b19c4e143acf2a453008dfc943"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/scan_31cm_geometry_20261126.json",
+      "sha256": "abdfa91f032a074d3be0812fe7dc94ae578794b34a3f31a22bc6f2865ec63b29"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/startup_delivery_20261126.json",
+      "sha256": "79a281e13fcb93600f5b9589e7d6053d65365d8fa4b5aa67819f21a4ad80eb1c"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/startup_delivery_deployment_20261126.json",
+      "sha256": "8ae046d4bf71954ceef16ba8476f93b5429a54589b6a9114e30b46cf47077713"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/static_geometry.json",
+      "sha256": "4a51ea898badc2be40218df5e976365ceb44285dd34a4d96e51bef138cd50057"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/baseline.json",
+      "sha256": "495f6eec5aa91ec50a40193f749c68b43c1794b9b2e356c1669b26b654923a95"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/baseline_timing.json",
+      "sha256": "f36d898714c738a72a2acbd29a58479c7faa05d5ab70e346077a9b8b726353e2"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/candidate_source_manifest.json",
+      "sha256": "d575a9abd8eb5e3de21cd4f78d535564e39931f26d7545528c890c1dd4837a5a"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/offline_build_location.json",
+      "sha256": "d074e8f15da133b7f60284a32d8ef3a21b6afbcb85e875c9707c90f79d24a471"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/pi_build.log",
+      "sha256": "497c63e5e084355930d2420957535d8b3a28801338913cf4a14143a5f12ea697"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/pi_final_checks.log",
+      "sha256": "93f7e04cd9206897b493ad75d78c3ed78062e7690697c59e9d9f5099a4d72d6b"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/pi_ros_checks.log",
+      "sha256": "a4b3f9e4a5eb71d90c617b9dbde0f9c2b77a2c571186098734356acc637c4660"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/short_motion_models.json",
+      "sha256": "7f6bc8076963e5764be9e625466edde13c09db4fd9334dd876e4d4822e44a16f"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/validation_summary.json",
+      "sha256": "fa11f7a47b3a34c00953561daadd3f04b900ab5a1feb072316b871d4e97cd2ce"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization/离线优化与恢复说明.txt",
+      "sha256": "beee0dc2692b446f3c4ed750ede7b2afc0a82aa48f37d290b884dcb9ff217a68"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/dwb_tracking.json",
+      "sha256": "1e8bafb2f30c02c6ba7dcd4a96c87fd9f66d936ff5e592a4cf1ff938a65ce3dc"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/excluded_loaded_route.json",
+      "sha256": "886944db77105e2ce99f3d95f6ff75d4d8061ee0f1b3e68154e3409e41192f02"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/first_success_timing.json",
+      "sha256": "5fe73d38be3f03f21aadd2f7478faa5da593dad5986e56eb0df911e93d5b47ba"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/native_bt.json",
+      "sha256": "c6ddd054c6465b4c5e62e5b4376be23bc4a365d85e71db385ca58ceb970e91fc"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/pi_build.log",
+      "sha256": "b9803165ff2addce3636dbf9160fed4b5ced4bd565144082da01d8ae3f8151d8"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/pi_unit_tests.log",
+      "sha256": "191e1260ebced18530fd1af2f3e3e22e6cf260d1fa3aed3abd420cd061990969"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/review.txt",
+      "sha256": "313ce08076941ff5afd2a71a836e79d32d61d2e3dfd10c5917674dc06b8aaeb5"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/run_review.json",
+      "sha256": "25f29ba1cefbbd9c974c7ec5af45d3ce79583d8f797eca6aa0605850aa1a559b"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round2/successful_version_unchanged.json",
+      "sha256": "34c927d7c35f6eec1272442fd4e278a677cc5cfa335638bfad2b1eb79e4da069"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/abc_approach_geometry.json",
+      "sha256": "08269aa34163bce0aef2c4f848d42aa9b34df32c5015c1a4492dfc98c10bd2d3"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/build.log",
+      "sha256": "690241a05b658e1413f7a7227eefe4cf265e67c44aa01a188eb5c7c3e0923657"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/d_other_side_geometry.json",
+      "sha256": "3e626cdcdb46985384f530506662c92ba788d4f462457b810c639ccb417edb3a"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/full_route_geometry.json",
+      "sha256": "82880f44804049b4eafed975487c796a45b87a604aa7db0e66fda8e97ce2893d"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/pi_camera_tests.log",
+      "sha256": "b00fee043dd42cbf199f9798fa68d3f1b2abd3cc26075123d7b5a7ff4fb668f2"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/pi_decision_tests.log",
+      "sha256": "632d3e6eca577e57420e567680edbe1ddb8307ed6e0716d6d1f97f880ef29083"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/pi_parameter_services.json",
+      "sha256": "0db067a5f748eb49e8b8d21284eb10d0ff8ad6b42766657a40596ca6c2b3e5f6"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/review.txt",
+      "sha256": "3624b3b4481246327c65a3d3355d59ce12ef4a5c29a6775256d943f445070fac"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/route_sensitivity.json",
+      "sha256": "1ed10ce21ddb34ba8831f87aca1a20e565ae6f0c11efaf1545304f387e0c556a"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/run_review.json",
+      "sha256": "276e1bba36c036dccf6db21d7be210d39e1ce98196afc1afd9c7235504d7edab"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/screenshot_decode.json",
+      "sha256": "3a0891fb58710b0ba6ad31d61998e29425b17e33281690f010d766726589f637"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/time_optimization_round3/screenshot_padding.json",
+      "sha256": "a9e6f44b27243f7352eb07aa75af35783fb3baf713623008d29ca010711c0f2e"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/whole_rack_transit_20261125.json",
+      "sha256": "38861d6ff661e3f628fccfab44e36c6f8f74972eaa809d2c5e28d6081850bcd4"
+    },
+    {
+      "path": "source/tools/full_mission/evidence/whole_rack_transit_20261125.png",
+      "sha256": "652e90dedc7e37b0d270fc84df6937ca1d59461d00af398bddc5d419481299a5"
+    },
+    {
+      "path": "source/tools/full_mission/generate_plan.py",
+      "sha256": "dfc12a33b64b3b393b8b5d57c1c4831b08e572e9def4cad4cf1a36b74d515970"
+    },
+    {
+      "path": "source/tools/full_mission/localize_scan.py",
+      "sha256": "e8ace5bcf4e716384fe9f5476109fe5133e471b55a95d1dbea7331fddcdb0e6d"
+    },
+    {
+      "path": "source/tools/full_mission/maps/localization.pgm",
+      "sha256": "a00ecaf6bddb9dda52f687f63dd6f5ee27dbe33892c3fa5d769a1c06643e3b8d"
+    },
+    {
+      "path": "source/tools/full_mission/maps/localization.yaml",
+      "sha256": "6a634ce19be171168780fc078c06e53ca9a7b18cf0c5c0718fdb11aa35e81dc3"
+    },
+    {
+      "path": "source/tools/full_mission/maps/localization_changes.json",
+      "sha256": "d461128ebea9282a58a0c18338ae74dec935d2b27a20362dec22a1e596e10ae6"
+    },
+    {
+      "path": "source/tools/full_mission/plan.json",
+      "sha256": "e535fa76f8304c93b9d93485de986eafb3609327c84a5701504e7dbac8eddc02"
+    },
+    {
+      "path": "source/tools/full_mission/runtime.py",
+      "sha256": "82150f8987187fce766ded443e8543c4dde2cc3bb3054df283610176f12b90c8"
+    },
+    {
+      "path": "source/tools/full_mission/summarize_timing.py",
+      "sha256": "d6f06f8d7a265e583f1a3a75de6979862ac20a4c9014e8133e15b82aca07de6b"
+    },
+    {
+      "path": "source/scripts/full_mission.sh",
+      "sha256": "26cce829c0fa51bba1388e7c433f88209e5cfc6675da976c21c5171e718410cb"
+    },
+    {
+      "path": "source/scripts/full_mission_remote.py",
+      "sha256": "f1350f2a504030b39425ad16cd87ddee193dc0ad5bcf45c0caf4679f776aa905"
+    },
+    {
+      "path": "source/scripts/install_full_mission.sh",
+      "sha256": "3914a29ddf44623a19952db971e49ef60fe56234db662ace6e60d9b041469e11"
+    },
+    {
+      "path": "source/docs/full_mission.md",
+      "sha256": "91e23bcebcebf55d7adf4bdf1fe4a36bb14454de28c4caee169a2dd5e6d45315"
+    }
+  ],
+  "main_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source",
+  "main_install": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install",
+  "candidate_install": "/home/ray/dase7503_offline_timing/round3-Z3j5S5qa/installations/build-zkzDkZSB/install",
+  "preserved_previous_source_files": {
+    "/home/ray/dase7503_offline_timing/microtrim-dVX33mgp": {
+      "ros_ws/src/decision/decision/mission.py": "de6bcf0e74ff757d80d24e1f29e577c89b24a20a4471fc341cf0e9f154a6850b",
+      "ros_ws/src/decision/decision/docking.py": "9a842960f2f97b83a2149c037153b23d2f2a3957e08a112ee51afafc26aaabde",
+      "ros_ws/src/camera_scan/camera_scan/decoder.py": "a77d207d9fb4d026057acc0f4aaffa529187427e7615ed30ea0f30569f8cadb7",
+      "tools/full_mission/plan.json": "2ba80e034ba030f98c44493960412a9fac945ade596c74c7fd3388d090e02335",
+      "scripts/full_mission.sh": "26cce829c0fa51bba1388e7c433f88209e5cfc6675da976c21c5171e718410cb"
+    },
+    "/home/ray/dase7503_offline_timing/round2-eLma3fWF": {
+      "ros_ws/src/decision/decision/mission.py": "e3557228f78d7a3a613799a66887aca6527e84c6a3d4a9ba03ad7d2e4a2a2616",
+      "ros_ws/src/decision/decision/docking.py": "9a842960f2f97b83a2149c037153b23d2f2a3957e08a112ee51afafc26aaabde",
+      "ros_ws/src/camera_scan/camera_scan/decoder.py": "a77d207d9fb4d026057acc0f4aaffa529187427e7615ed30ea0f30569f8cadb7",
+      "tools/full_mission/plan.json": "9fbedac421eb569d97bfe4c1ce81b10dd09774d7015bbc6ddebdfad79fe26ccf",
+      "scripts/full_mission.sh": "26cce829c0fa51bba1388e7c433f88209e5cfc6675da976c21c5171e718410cb"
+    }
+  },
+  "services": {
+    "dase7503-full-run.service": "inactive",
+    "dase7503-full-stack.service": "inactive"
+  },
+  "physical_test_started": false,
+  "result": "verified"
+}

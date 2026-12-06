@@ -1,0 +1,33 @@
+﻿文件,名称,类别,数量,单件体积_cm3,按实体估算质量_g
+H_Direct_Steel_Shaft_D4_L100.SLDPRT,Ø4×86.4 mm 双端 M2 盲螺纹钢轴（文件沿用原名）,采购,1,1.051,8.25
+H_M2_Hex_Nut.SLDPRT,M2 六角螺母,采购,6,0.017,0.13
+H_M2_Washer_OD5.SLDPRT,M2 垫圈，外径5 mm,采购,16,0.005,0.04
+H_M2x10_Socket_Screw.SLDPRT,M2×10 内六角圆柱头螺丝,采购,2,0.052,0.41
+H_M2x12_Socket_Screw.SLDPRT,M2×12 内六角圆柱头螺丝,采购,4,0.058,0.46
+H_M2x4_Wide_Head_D6.SLDPRT,M2×4 大扁头螺丝，头径约 Ø6 mm,采购,4,0.054,0.42
+H_M2x8_Socket_Screw.SLDPRT,M2×8 内六角圆柱头螺丝,采购,4,0.046,0.36
+H_M3_Nyloc_Nut.SLDPRT,M3 防松螺母,采购,34,0.075,0.59
+H_M3_Shim_OD7_ID3p2_T2p2.SLDPRT,普通 M3 铰点垫片，外径 7 / 内径 3.2 / 总厚 2.2 mm,采购,10,0.067,0.53
+H_M3_Washer_OD6.SLDPRT,M3 垫圈，外径6 mm,采购,44,0.01,0.08
+H_M3_Washer_OD7.SLDPRT,M3 垫圈，外径7 mm,采购,26,0.015,0.12
+H_M3x16_Socket_Screw.SLDPRT,M3×16 内六角圆柱头螺丝,采购,22,0.176,1.38
+H_M3x20_Socket_Screw.SLDPRT,M3×20 内六角圆柱头螺丝,采购,12,0.205,1.61
+H_M3x8_Socket_Screw.SLDPRT,M3×8 内六角圆柱头螺丝,采购,1,0.12,0.94
+H_M4_Hex_Nut.SLDPRT,M4 六角螺母,采购,4,0.094,0.73
+H_M4_Washer_OD9.SLDPRT,M4 垫圈，外径9 mm,采购,8,0.04,0.31
+H_M4x65_Socket_Screw.SLDPRT,M4×65 内六角圆柱头螺丝,采购,4,0.955,7.5
+H_Upper_Through_Shaft_D4_L97p4_M2.SLDPRT,上滑槽 Ø4×97.4 mm 钢通轴，两端 M2×0.4 盲螺纹,采购,1,1.189,9.34
+L01_Scissor_Link_82_4mm.SLDPRT,剪叉连杆 82 mm 孔距、厚 4 mm,打印,4,5.105,6.33
+L02_Deck_200x110x4.SLDPRT,第二层安装板 200×110×4,打印,1,85.512,106.03
+L03_Pinion_m1p25_z24.SLDPRT,渐开线小齿轮 m1.25 / 24齿 / 齿宽8,打印,1,5.085,6.31
+L04_Captured_Rack_140.SLDPRT,140 mm齿条，后端增加15 mm无齿导向余量,打印,1,14.754,18.3
+L05_Rack_HoldDown_Guide.SLDPRT,齿条导向压块,打印,4,0.946,1.17
+L06_Fixed_Pivot_Bracket.SLDPRT,下固定铰支座,打印,2,1.93,2.39
+L07_Bottom_Slide_Rail.SLDPRT,下滑槽导轨、槽宽 4.4 mm,打印,2,5.311,6.59
+L09_Lift_Platform.SLDPRT,升降平台 130×108，双侧滑槽 4.4 mm,打印,1,66.415,82.36
+L10_MG996R_Mount.SLDPRT,MG996R舵机支架,打印,1,11.33,14.05
+L14_Driven_Link_82_D4.SLDPRT,带 Ø4.2 轴孔的下滑动剪叉连杆、厚 4 mm,打印,2,5.084,6.3
+L15_Rack_Forward_Stop.SLDPRT,齿条前进机械止挡,打印,1,1.862,2.31
+L18_Upper_Slider_Link_82_4mm_D4.SLDPRT,上滑动剪叉连杆，82 mm 孔距、厚 4 mm、滑动端孔 Ø4.2,打印,2,5.084,6.3
+MG995_flange.SLDPRT,沿用舵盘/法兰，接口须与实物核对,沿用,1,0.909,
+MG996R舵机.SLDPRT,沿用 MG996R 舵机,沿用,1,32.22,

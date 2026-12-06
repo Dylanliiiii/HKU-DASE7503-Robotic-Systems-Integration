@@ -1,0 +1,74 @@
+{
+  "assumptions": "2026-11-19 user measurements for base width, marker lower edge, QR size and square legs; other dimensions and camera remain assumptions",
+  "start": {
+    "position": [
+      2.46,
+      0.66,
+      0.195
+    ],
+    "normal_yaw": 0.7853981633974483,
+    "width": 0.05
+  },
+  "end": {
+    "position": [
+      0.74,
+      0.36,
+      0.195
+    ],
+    "normal_yaw": 0.7853981633974483,
+    "width": 0.05,
+    "scan_pose": [
+      1.08,
+      0.85,
+      -2.1774014353894238
+    ]
+  },
+  "stand_radius": 0.045,
+  "stand_height": 0.12,
+  "base_size": 0.12,
+  "camera_height": 0.16,
+  "camera_pitch": 0.4363323129985824,
+  "vertical_half_fov": 0.4363323129985824,
+  "rack_marker_height": 0.2575,
+  "rack_marker_width": 0.05,
+  "scan_offset": 0.4,
+  "max_incidence_angle": 1.1344640137963142,
+  "base_yaw": 0,
+  "placement_reference": "User annotated screenshot: bases inside blue lower-left and green lower-right corners, edges parallel to region edges; diagonal QR planes face +x,+y.",
+  "drop_positions": {
+    "A": [
+      0.25,
+      1.4
+    ],
+    "B": [
+      0.6,
+      1.4
+    ],
+    "C": [
+      0.25,
+      0.6
+    ],
+    "D": [
+      0.6,
+      0.75
+    ]
+  },
+  "base_height": 0.05,
+  "marker_bottom_height": 0.17,
+  "rack_marker_face_offset": 0.0782,
+  "rack_top_height": 0.2325,
+  "rack_leg_width": 0.025,
+  "rack_half_extents": [
+    0.0825,
+    0.1865
+  ],
+  "measurement_notes": {
+    "base_height": "Not measured: retained 0.05m; cylinder begins at its top and ends at z=0.17m",
+    "stand_radius": "Not measured: retained 0.045m",
+    "rack_top_height": "Retained drawing value 0.2325m",
+    "camera": "Unchanged assumption, not measured",
+    "rack_mass_inertia": "Unchanged simulation assumptions",
+    "marker_width": "START/END measured about 0.045h x 0.05w; user requested 0.05 square"
+  },
+  "delivery_order_note": "Teacher-confirmed A -> B -> C -> D; assign the existing inner/outer drop slots in that order."
+}

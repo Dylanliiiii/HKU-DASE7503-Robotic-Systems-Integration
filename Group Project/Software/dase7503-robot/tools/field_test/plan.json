@@ -1,0 +1,17 @@
+{
+  "mode": "navigation_only",
+  "execution_ready": true,
+  "racks": [
+    {
+      "rack": "D",
+      "scan": [
+        -0.605132,
+        0.001404,
+        1.362303
+      ]
+    }
+  ],
+  "scope": "Measured-map START -> D QR discovery -> return to START; no lifting or carrying.",
+  "map": "field_rescan_20261120_175620.yaml",
+  "target_measured_on": "2026-11-24"
+}

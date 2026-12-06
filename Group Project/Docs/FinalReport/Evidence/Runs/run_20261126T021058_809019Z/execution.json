@@ -1,0 +1,17 @@
+{
+  "resume_rack": null,
+  "skip_qr": false,
+  "localization": "START_scan_match",
+  "speed_profile": "commissioning",
+  "motion_profile": "efficient",
+  "source_root": "/home/ray/dase7503_offline_timing/round5-t3c0p2kx/source",
+  "source_sha256": {
+    "ros_ws/src/decision/decision/mission.py": "963003822c5179a2da997edd662a0f89b1aae5c92e35ee10378153ef3fff135a",
+    "ros_ws/src/decision/decision/docking.py": "a3db3d33a385e9a99d4e13d68edc5b9f32ca8d5ef64b0eec8fe5f89a45e9ebe3",
+    "ros_ws/src/decision/decision/cargo_scene.py": "b6cde46cc1508e09064d1da7e7e3a437a6d9c87275314e1b6fa0b9d9464e495e",
+    "ros_ws/src/camera_scan/camera_scan/decoder.py": "69fe9193dacb0f37ef55ed3c4a52087bb968974c13c5b16fcb42851bd40245c2",
+    "ros_ws/src/camera_scan/camera_scan/image_scanner.py": "8f345215aeec20434ba8395862032a247e7cc35028a374172d8a5c89bd2c197c",
+    "tools/full_mission/plan.json": "d8cac8bc79e786996a4d91154cdc2549cb546d21bcd308800fe2241074f5e19e",
+    "navigation/dase7503_nav/config/full_mission_through_no_recovery.xml": "7c0c2f1a8015f596579c4d03e5a23916ecfc118b9314c8be93bcb9fcca328fcf"
+  }
+}

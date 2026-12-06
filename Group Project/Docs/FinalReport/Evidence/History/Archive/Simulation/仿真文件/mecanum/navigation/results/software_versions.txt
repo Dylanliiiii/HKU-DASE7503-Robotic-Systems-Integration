@@ -1,0 +1,55 @@
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+
+ros-jazzy-nav2-amcl	1.3.13-1noble.20260921.024928
+ros-jazzy-nav2-behavior-tree	1.3.13-1noble.20260921.024958
+ros-jazzy-nav2-behaviors	1.3.13-1noble.20260921.031747
+ros-jazzy-nav2-bringup	1.3.13-1noble.20261006.042503
+ros-jazzy-nav2-bt-navigator	1.3.13-1noble.20260921.031756
+ros-jazzy-nav2-collision-monitor	1.3.13-1noble.20260921.030324
+ros-jazzy-nav2-common	1.3.13-1noble.20260920.234759
+ros-jazzy-nav2-constrained-smoother	1.3.13-1noble.20260921.031757
+ros-jazzy-nav2-controller	1.3.13-1noble.20260921.031754
+ros-jazzy-nav2-core	1.3.13-1noble.20260921.031435
+ros-jazzy-nav2-costmap-2d	1.3.13-1noble.20260921.024946
+ros-jazzy-nav2-dwb-controller	1.3.13-1noble.20260921.033150
+ros-jazzy-nav2-graceful-controller	1.3.13-1noble.20260921.031753
+ros-jazzy-nav2-lifecycle-manager	1.3.13-1noble.20260921.025008
+ros-jazzy-nav2-map-server	1.3.13-1noble.20260921.024942
+ros-jazzy-nav2-minimal-tb3-sim	1.0.1-1noble.20261006.041307
+ros-jazzy-nav2-minimal-tb4-description	1.0.1-1noble.20260915.195305
+ros-jazzy-nav2-minimal-tb4-sim	1.0.1-1noble.20261006.041301
+ros-jazzy-nav2-mppi-controller	1.3.13-1noble.20260921.031754
+ros-jazzy-nav2-msgs	1.3.13-1noble.20260921.023049
+ros-jazzy-nav2-navfn-planner	1.3.13-1noble.20260921.031752
+ros-jazzy-nav2-planner	1.3.13-1noble.20260921.031801
+ros-jazzy-nav2-regulated-pure-pursuit-controller	1.3.13-1noble.20260921.031808
+ros-jazzy-nav2-rotation-shim-controller	1.3.13-1noble.20260921.032338
+ros-jazzy-nav2-route	1.3.13-1noble.20260921.031810
+ros-jazzy-nav2-rviz-plugins	1.3.13-1noble.20260921.032725
+ros-jazzy-nav2-simple-commander	1.3.13-1noble.20260921.030016
+ros-jazzy-nav2-smac-planner	1.3.13-1noble.20260921.031850
+ros-jazzy-nav2-smoother	1.3.13-1noble.20260921.031906
+ros-jazzy-nav2-theta-star-planner	1.3.13-1noble.20260921.031959
+ros-jazzy-nav2-util	1.3.13-1noble.20260921.024419
+ros-jazzy-nav2-velocity-smoother	1.3.13-1noble.20260921.024954
+ros-jazzy-nav2-voxel-grid	1.3.13-1noble.20260921.023047
+ros-jazzy-nav2-waypoint-follower	1.3.13-1noble.20260921.031750
+ros-jazzy-navigation2	1.3.13-1noble.20260921.033624
+ros-jazzy-ros-gz-bridge	1.0.24-1noble.20260920.234644
+ros-jazzy-ros-gz-image	1.0.24-1noble.20260921.023911
+ros-jazzy-ros-gz-interfaces	1.0.24-1noble.20260911.110630
+ros-jazzy-ros-gz-sim	1.0.24-1noble.20261006.035056
+ros-jazzy-slam-toolbox	2.8.5-1noble.20260915.204151
+ros-jazzy-teleop-twist-keyboard	2.4.1-1noble.20260912.164910

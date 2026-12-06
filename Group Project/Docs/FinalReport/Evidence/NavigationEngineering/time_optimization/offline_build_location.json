@@ -1,0 +1,11 @@
+{
+  "remote_workspace": "/home/ray/dase7503_offline_timing/microtrim-dVX33mgp",
+  "hardware_access": false,
+  "active_release_unchanged": "3c245b2f7775e427",
+  "final_verified_files": 127,
+  "full_runtime_assets_included": true,
+  "initial_staged_files": 180,
+  "initial_build_inputs_archive_sha256": "10639012f81e02e86b054e360a24b268ac4cd507be464165cf3c2f3d7a882779",
+  "prior_source_sync_archive_sha256": "c21e5463df41e01bca7101a4ce42df8e15c8bb9e639030959703294c26022943",
+  "complete_bundle_checksum": "External TimeOptimization_20261126/SHA256SUMS.txt; not embedded in the archive itself"
+}

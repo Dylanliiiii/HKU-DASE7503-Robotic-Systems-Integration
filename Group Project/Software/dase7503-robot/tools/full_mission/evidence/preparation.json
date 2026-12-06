@@ -1,0 +1,38 @@
+{
+  "scope": "Independent full ABCD mission, Mac only; no Pi/ESP/GitHub action",
+  "baseline": "Snapshot of existing working versions; firmware and speed changes inherited, not authored here",
+  "changed_or_added_since_snapshot": [
+    "docs/full_mission.md",
+    "navigation/dase7503_nav/launch/navigation.launch.py",
+    "ros_ws/src/decision/decision/docking.py",
+    "ros_ws/src/decision/decision/mission.py",
+    "ros_ws/src/decision/test/test_docking.py",
+    "ros_ws/src/decision/test/test_operator_control.py",
+    "scripts/full_mission.sh",
+    "scripts/full_mission_remote.py",
+    "scripts/install_full_mission.sh",
+    "tools/full_mission/audit_geometry.py",
+    "tools/full_mission/evidence/saved_scan_localization.json",
+    "tools/full_mission/evidence/static_geometry.json",
+    "tools/full_mission/generate_plan.py",
+    "tools/full_mission/localize_scan.py",
+    "tools/full_mission/maps/localization.pgm",
+    "tools/full_mission/maps/localization.yaml",
+    "tools/full_mission/maps/localization_changes.json",
+    "tools/full_mission/plan.json",
+    "tools/full_mission/runtime.py"
+  ],
+  "verification": {
+    "python_and_shell_syntax": "pass",
+    "decision_checks": 21,
+    "static_geometry": "23 segments / 9 scenes pass",
+    "saved_stationary_scans": 31,
+    "actual_ROS_Nav2_Gazebo_run": "not performed; no ROS runtime on this Mac",
+    "hardware_run": "not performed"
+  },
+  "limits": [
+    "No ground-truth pose or physical pickup confirmation",
+    "Local rack fit falls back to nominal map when two legs are unavailable",
+    "Continuous AMCL using wall map requires physical validation"
+  ]
+}

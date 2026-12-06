@@ -1,0 +1,16 @@
+{
+  "result": "Actual navigation-only retry aborted after approximately 28 seconds before D scan.",
+  "start_qr": "Fresh START decoded at ROS image timestamp 1795525158257529943",
+  "nav_start_ros_time": 1795525158.4149432,
+  "mission_abort_ros_time": 1795525186.8454654,
+  "reason": "Nav2 status 6, error 0; bt_navigator timed out waiting for compute_path_to_pose goal acknowledgement.",
+  "source_timeout_live_s": 0.5,
+  "motion_stop": "Controller logged cancellation successful and stopping robot; mission exited 1. Post-abort explicit stop and feedback observation could not connect, SSH timed out twice. Do not claim freshly verified wheel speeds.",
+  "telemetry": "/home/ray/dase7503_data/queue_prep_20261124/retry_navigation_trial_03/telemetry",
+  "lift": "INIT only; no UP/DOWN",
+  "new_local_not_deployed": {
+    "default_server_timeout_ms": 500,
+    "controller_frequency_hz": 10
+  },
+  "validation": "Local YAML parse passed; no hardware retest of these two changes."
+}

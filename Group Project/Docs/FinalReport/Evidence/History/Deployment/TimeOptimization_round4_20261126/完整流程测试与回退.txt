@@ -1,0 +1,36 @@
+第四轮完整流程测试与回退
+
+候选版本：8a7c7548f5a0f801530a91dc715f776e0fdcb32a
+新版：/home/ray/dase7503_offline_timing/round4-DHGFMiSX
+第三轮实测完整成功版保持原样：/home/ray/dase7503_offline_timing/round3-Z3j5S5qa
+第三轮 188.511653 秒；本候选目标严格小于 180 秒，尚未实车验证。
+
+准备好 START、最低平台及四架初始位置后，在树莓派 SSH 终端执行整段：
+
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round4-DHGFMiSX
+export DASE_MOTION_PROFILE=efficient
+export DASE_SPEED_PROFILE=commissioning
+export DASE_CAMERA_ORIENTATION=180
+systemctl --user stop dase7503-full-run.service dase7503-full-stack.service 2>/dev/null || true
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" prepare &&
+bash "$DASE_FULL_WORKSPACE/source/scripts/full_mission.sh" run
+
+中止仍按 Ctrl+C。需要另开终端停车时：
+DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round4-DHGFMiSX bash /home/ray/dase7503_offline_timing/round4-DHGFMiSX/source/scripts/full_mission.sh stop
+
+本次重点：
+- D 架前空载掉头加快；D 扫码和正向进架位置保持原样。
+- D 抬起后保持朝向，倒车通过原载货路线；不会在中央执行半圈转向。
+- 根据实测 attachment 补偿停车点，使货架中心保持原放置参考。
+- D 放下后沿当前朝向正向直行 36cm，完全出架后再调整到 END；A/B/C 保留倒退。
+- D 架前和 END 开阔位置同时对位 XY/yaw，空载旋转上限 1.20 rad/s。
+- 以真实 START -> ABCD -> END、MISSION_COMPLETE 日志计时，不用模拟时间代替。
+
+恢复刚才成功的第三轮：把第一行改成下列内容，重新执行整段 prepare/run：
+export DASE_FULL_WORKSPACE=/home/ray/dase7503_offline_timing/round3-Z3j5S5qa
+不要只改 motion_profile=baseline；那不是完整版本回退。
+
+验证：203 项决策测试，六包编译，实际 Nav2 DWB 两段倒车目标，以及全路线和扰动几何检查通过。
+新源码 242 个文件逐项匹配最终归档；成功版 1174 个文件/链接仍匹配完整备份。
+原主部署软链接、固件和另一对话工作目录均未改动；本轮未启动小车。
+候选归档 SHA256：30729044a90c03ad6459523f82d0f6b3dcaf16f06c64429fbb9c2c7486e62223

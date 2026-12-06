@@ -1,0 +1,276 @@
+{
+  "run": "run_20261126T002012_008216Z",
+  "commit": "8a7c7548f5a0f801530a91dc715f776e0fdcb32a",
+  "backup": {
+    "remote_backup": "/home/ray/dase7503_backups/round4_capture_9em755mg",
+    "sha256": "f6dff01b1c075341e2ba579dbca095a3645afa4d7c96883a6b0068e576281b77",
+    "entries": 1208,
+    "stable": true,
+    "run": "run_20261126T002012_008216Z",
+    "result": "MISSION_ABORTED_END_NOT_READ",
+    "source_commit": "8a7c7548f5a0f801530a91dc715f776e0fdcb32a",
+    "start_to_end_scan_s": 171.41855,
+    "start_to_abort_s": 224.77874,
+    "verified_entries": 1208
+  },
+  "first_end_wait_s": 171.41855001449585,
+  "abort_s": 224.7787401676178,
+  "mission_complete": false,
+  "qr": {
+    "total_messages": 146,
+    "end_messages": 0,
+    "end_wait_status_counts": {
+      "no_qr": 107
+    },
+    "end_wait_image_age_range_s": [
+      0.06798386999997774,
+      1.250307442999997
+    ]
+  },
+  "a_pickup_tracking_phase_intervals_s": {
+    "waiting_for_scan_tf": 2.4895756244659424,
+    "coarse_align": 1.138157844543457,
+    "coarse_entry": 2.1246511936187744,
+    "fine_center": 5.372784376144409,
+    "waiting_for_arrival_scan": 0.08632397651672363
+  },
+  "scene_before_d_scan": {
+    "event": "CARGO_SCENE",
+    "timestamp": "2026-11-26T00:22:59.018818+00:00",
+    "rehearsal": false,
+    "revision": 9,
+    "standing": {
+      "D": [
+        0.772,
+        0.605,
+        -3.14159265359
+      ],
+      "A": [
+        2.4396728584997316,
+        -0.36370443672023145,
+        0.030274306779220772
+      ],
+      "B": [
+        2.0611650323823856,
+        -0.3729604238836132,
+        -0.012094894740599632
+      ],
+      "C": [
+        2.430830863088173,
+        0.4003059421048618,
+        0.020311237659422502
+      ]
+    },
+    "moved": [
+      "A",
+      "B",
+      "C"
+    ],
+    "attached": null,
+    "footprint": [
+      [
+        0.14,
+        0.095
+      ],
+      [
+        0.14,
+        -0.095
+      ],
+      [
+        -0.115,
+        -0.095
+      ],
+      [
+        -0.115,
+        0.095
+      ]
+    ],
+    "leg_half_spacing": [
+      0.06125,
+      0.17125
+    ],
+    "rack_geometries": {
+      "A": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19938646968655738
+        ]
+      },
+      "B": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19826930245113136
+        ]
+      },
+      "C": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20212308576260518
+        ]
+      }
+    },
+    "leg_width": 0.027499999999999997,
+    "carried_leg_radius": 0.0275,
+    "rack_half_size": [
+      0.075,
+      0.185
+    ],
+    "transit_rack_margin_m": 0.01,
+    "transit_map_policy": "whole_standing_rack_envelopes",
+    "pose_source": "measured rack layout and AMCL base pose; load slip is not measured"
+  },
+  "d_attachment": [
+    0.013606573686100416,
+    0.0012167388593952643,
+    0.011060080720231014
+  ],
+  "scene_after_d_drop": {
+    "event": "CARGO_SCENE",
+    "timestamp": "2026-11-26T00:23:35.163181+00:00",
+    "rehearsal": false,
+    "revision": 12,
+    "standing": {
+      "A": [
+        2.4396728584997316,
+        -0.36370443672023145,
+        0.030274306779220772
+      ],
+      "B": [
+        2.0611650323823856,
+        -0.3729604238836132,
+        -0.012094894740599632
+      ],
+      "C": [
+        2.430830863088173,
+        0.4003059421048618,
+        0.020311237659422502
+      ],
+      "D": [
+        2.0990899353107357,
+        0.24523172120255926,
+        3.109850486952969
+      ]
+    },
+    "moved": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "attached": null,
+    "footprint": [
+      [
+        0.14,
+        0.095
+      ],
+      [
+        0.14,
+        -0.095
+      ],
+      [
+        -0.115,
+        -0.095
+      ],
+      [
+        -0.115,
+        0.095
+      ]
+    ],
+    "leg_half_spacing": [
+      0.06125,
+      0.17125
+    ],
+    "rack_geometries": {
+      "A": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19938646968655738
+        ]
+      },
+      "B": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.19826930245113136
+        ]
+      },
+      "C": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20212308576260518
+        ]
+      },
+      "D": {
+        "leg_half_spacing": [
+          0.06125,
+          0.17125
+        ],
+        "rack_half_size": [
+          0.075,
+          0.185
+        ],
+        "observed_leg_half_spacing": [
+          0.06125,
+          0.20160419697821125
+        ]
+      }
+    },
+    "leg_width": 0.027499999999999997,
+    "carried_leg_radius": 0.0275,
+    "rack_half_size": [
+      0.075,
+      0.185
+    ],
+    "transit_rack_margin_m": 0.01,
+    "transit_map_policy": "whole_standing_rack_envelopes",
+    "pose_source": "measured rack layout and AMCL base pose; load slip is not measured"
+  },
+  "limitation": "Log observations and model poses do not measure actual clearances. No in-run camera images were recorded."
+}

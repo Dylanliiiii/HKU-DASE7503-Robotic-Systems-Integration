@@ -1,0 +1,2914 @@
+{
+  "passed": true,
+  "selection": "32cm exit for all four racks; original drop and early approach poses retained",
+  "planner_geometry": "32 vertices at R/cos(pi/32); R is farthest true body/load vertex; existing 1cm Nav2 padding applied separately",
+  "local_geometry": "True body/load polygon; only controlled entry/exit audit exposes the selected physical rack legs",
+  "input_sha256": {
+    "tools/full_mission/plan.json": "9ec3d08c5df8c5362920e111ba185ee9f82082bb3f8981db48473bf4a96e0798",
+    "tools/full_mission/generate_plan.py": "cbe3597d54e8cc544b5f7ee9e01702fb1148ace7e5a19560dfcf4477ad615031",
+    "tools/full_mission/audit_geometry.py": "a79d6734c4dfb23557b2271e208413b93a37265230e86fc687e75de0da692f76",
+    "ros_ws/src/decision/decision/cargo_scene.py": "3b9e98f6ecdc05d304f066137f2542585cf6770079c28400bffe5fe562b22c56"
+  },
+  "cases": [
+    {
+      "exit_distance_m": 0.28,
+      "actual_A_offset_sensitivity": false,
+      "segments": [
+        {
+          "name": "START_turn",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.956133374873
+          ],
+          "goal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97
+        },
+        {
+          "name": "A_scan",
+          "planner_polygon": true,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 65,
+          "path_length_m": 1.4209772704575636
+        },
+        {
+          "name": "A_entry",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 82
+        },
+        {
+          "name": "A_carry",
+          "planner_polygon": true,
+          "scene_revision": 1,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 46,
+          "path_length_m": 1.1196778473084519
+        },
+        {
+          "name": "A_place",
+          "planner_polygon": false,
+          "scene_revision": 1,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "A_exit",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.17,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 58
+        },
+        {
+          "name": "B_scan",
+          "planner_polygon": true,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            2.17,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [2.17, -0.4, 0.0]"
+        },
+        {
+          "name": "B_entry",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 81
+        },
+        {
+          "name": "B_carry",
+          "planner_polygon": true,
+          "scene_revision": 3,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 50,
+          "path_length_m": 1.084809328573092
+        },
+        {
+          "name": "B_place",
+          "planner_polygon": false,
+          "scene_revision": 3,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "B_exit",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            1.82,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 58
+        },
+        {
+          "name": "C_scan",
+          "planner_polygon": true,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            1.82,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [1.82, -0.4, 0.0]"
+        },
+        {
+          "name": "C_entry",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 82
+        },
+        {
+          "name": "C_carry",
+          "planner_polygon": true,
+          "scene_revision": 5,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 61,
+          "path_length_m": 1.5357509640717268
+        },
+        {
+          "name": "C_place",
+          "planner_polygon": false,
+          "scene_revision": 5,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 32
+        },
+        {
+          "name": "C_exit",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.17,
+            0.4,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 58
+        },
+        {
+          "name": "D_scan",
+          "planner_polygon": true,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            2.17,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [2.17, 0.4, 0.0]"
+        },
+        {
+          "name": "D_entry",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 81
+        },
+        {
+          "name": "D_carry",
+          "planner_polygon": true,
+          "scene_revision": 7,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.2045020472614485
+        },
+        {
+          "name": "D_place",
+          "planner_polygon": false,
+          "scene_revision": 7,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "D_exit",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.82,
+            0.25,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 58
+        },
+        {
+          "name": "END_approach",
+          "planner_polygon": true,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            1.82,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [1.82, 0.25, 0.0]"
+        },
+        {
+          "name": "END_face",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.9641912182
+          ],
+          "docking_rack": null,
+          "checked_samples": 98
+        }
+      ],
+      "passed": false,
+      "pre_drop_clearance_bounds": [
+        {
+          "rack": "A",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.5300000000000002,
+          "circle_bound_m": 0.29547956061352093,
+          "after_10cm_relative_position_error_bound_m": 0.19547956061352093
+        },
+        {
+          "rack": "B",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.3298484500494129,
+          "circle_bound_m": 0.09532801066293356,
+          "after_10cm_relative_position_error_bound_m": -0.004671989337066446
+        },
+        {
+          "rack": "C",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.3328663395418648,
+          "circle_bound_m": 0.09834590015538547,
+          "after_10cm_relative_position_error_bound_m": -0.0016540998446145372
+        },
+        {
+          "rack": "D",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.34481879299133344,
+          "circle_bound_m": 0.11029835360485413,
+          "after_10cm_relative_position_error_bound_m": 0.010298353604854121
+        }
+      ]
+    },
+    {
+      "exit_distance_m": 0.28,
+      "actual_A_offset_sensitivity": true,
+      "segments": [
+        {
+          "name": "START_turn",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.956133374873
+          ],
+          "goal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97
+        },
+        {
+          "name": "A_scan",
+          "planner_polygon": true,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 65,
+          "path_length_m": 1.4209772704575636
+        },
+        {
+          "name": "A_entry",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 82
+        },
+        {
+          "name": "A_carry",
+          "planner_polygon": true,
+          "scene_revision": 1,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 46,
+          "path_length_m": 1.1196778473084519
+        },
+        {
+          "name": "A_place",
+          "planner_polygon": false,
+          "scene_revision": 1,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "A_exit",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.17,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 58
+        },
+        {
+          "name": "B_scan",
+          "planner_polygon": true,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            2.17,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [2.17, -0.4, 0.0]"
+        },
+        {
+          "name": "B_entry",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 81
+        },
+        {
+          "name": "B_carry",
+          "planner_polygon": true,
+          "scene_revision": 3,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 50,
+          "path_length_m": 1.101377871068016
+        },
+        {
+          "name": "B_place",
+          "planner_polygon": false,
+          "scene_revision": 3,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "B_exit",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            1.82,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 58
+        },
+        {
+          "name": "C_scan",
+          "planner_polygon": true,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            1.82,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [1.82, -0.4, 0.0]"
+        },
+        {
+          "name": "C_entry",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 82
+        },
+        {
+          "name": "C_carry",
+          "planner_polygon": true,
+          "scene_revision": 5,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 61,
+          "path_length_m": 1.535750964071727
+        },
+        {
+          "name": "C_place",
+          "planner_polygon": false,
+          "scene_revision": 5,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 32
+        },
+        {
+          "name": "C_exit",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.17,
+            0.4,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 58
+        },
+        {
+          "name": "D_scan",
+          "planner_polygon": true,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            2.17,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [2.17, 0.4, 0.0]"
+        },
+        {
+          "name": "D_entry",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 81
+        },
+        {
+          "name": "D_carry",
+          "planner_polygon": true,
+          "scene_revision": 7,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.2045020472614485
+        },
+        {
+          "name": "D_place",
+          "planner_polygon": false,
+          "scene_revision": 7,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "D_exit",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.82,
+            0.25,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 58
+        },
+        {
+          "name": "END_approach",
+          "planner_polygon": true,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": false,
+          "start": [
+            1.82,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "docking_rack": null,
+          "error": "Footprint intersects static occupied cell at [1.82, 0.25, 0.0]"
+        },
+        {
+          "name": "END_face",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.9641912182
+          ],
+          "docking_rack": null,
+          "checked_samples": 98
+        }
+      ],
+      "passed": false,
+      "pre_drop_clearance_bounds": [
+        {
+          "rack": "A",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.5300000000000002,
+          "circle_bound_m": 0.26963537815461003,
+          "after_10cm_relative_position_error_bound_m": 0.16963537815461002
+        },
+        {
+          "rack": "B",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.3298484500494129,
+          "circle_bound_m": 0.06948382820402266,
+          "after_10cm_relative_position_error_bound_m": -0.030516171795977348
+        },
+        {
+          "rack": "C",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.3328663395418648,
+          "circle_bound_m": 0.07250171769647457,
+          "after_10cm_relative_position_error_bound_m": -0.02749828230352544
+        },
+        {
+          "rack": "D",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.34481879299133344,
+          "circle_bound_m": 0.08445417114594322,
+          "after_10cm_relative_position_error_bound_m": -0.015545828854056781
+        }
+      ]
+    },
+    {
+      "exit_distance_m": 0.3,
+      "actual_A_offset_sensitivity": false,
+      "segments": [
+        {
+          "name": "START_turn",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.956133374873
+          ],
+          "goal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97
+        },
+        {
+          "name": "A_scan",
+          "planner_polygon": true,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 65,
+          "path_length_m": 1.4209772704575636
+        },
+        {
+          "name": "A_entry",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 82
+        },
+        {
+          "name": "A_carry",
+          "planner_polygon": true,
+          "scene_revision": 1,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 46,
+          "path_length_m": 1.1196778473084519
+        },
+        {
+          "name": "A_place",
+          "planner_polygon": false,
+          "scene_revision": 1,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "A_exit",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 62
+        },
+        {
+          "name": "B_scan",
+          "planner_polygon": true,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 98,
+          "path_length_m": 2.16493126166129
+        },
+        {
+          "name": "B_entry",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 81
+        },
+        {
+          "name": "B_carry",
+          "planner_polygon": true,
+          "scene_revision": 3,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 50,
+          "path_length_m": 1.084809328573092
+        },
+        {
+          "name": "B_place",
+          "planner_polygon": false,
+          "scene_revision": 3,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "B_exit",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 62
+        },
+        {
+          "name": "C_scan",
+          "planner_polygon": true,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.1837913691427935
+        },
+        {
+          "name": "C_entry",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 82
+        },
+        {
+          "name": "C_carry",
+          "planner_polygon": true,
+          "scene_revision": 5,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 61,
+          "path_length_m": 1.5357509640717268
+        },
+        {
+          "name": "C_place",
+          "planner_polygon": false,
+          "scene_revision": 5,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 32
+        },
+        {
+          "name": "C_exit",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            0.4,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 62
+        },
+        {
+          "name": "D_scan",
+          "planner_polygon": true,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.15,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 103,
+          "path_length_m": 2.172786318508911
+        },
+        {
+          "name": "D_entry",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 81
+        },
+        {
+          "name": "D_carry",
+          "planner_polygon": true,
+          "scene_revision": 7,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.2045020472614485
+        },
+        {
+          "name": "D_place",
+          "planner_polygon": false,
+          "scene_revision": 7,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "D_exit",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 62
+        },
+        {
+          "name": "END_approach",
+          "planner_polygon": true,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 12,
+          "path_length_m": 0.24142135623730912
+        },
+        {
+          "name": "END_face",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.9641912182
+          ],
+          "docking_rack": null,
+          "checked_samples": 98
+        }
+      ],
+      "passed": true,
+      "pre_drop_clearance_bounds": [
+        {
+          "rack": "A",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.5300000000000002,
+          "circle_bound_m": 0.29547956061352093,
+          "after_10cm_relative_position_error_bound_m": 0.19547956061352093
+        },
+        {
+          "rack": "B",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.3298484500494129,
+          "circle_bound_m": 0.09532801066293356,
+          "after_10cm_relative_position_error_bound_m": -0.004671989337066446
+        },
+        {
+          "rack": "C",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.3328663395418648,
+          "circle_bound_m": 0.09834590015538547,
+          "after_10cm_relative_position_error_bound_m": -0.0016540998446145372
+        },
+        {
+          "rack": "D",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.34481879299133344,
+          "circle_bound_m": 0.11029835360485413,
+          "after_10cm_relative_position_error_bound_m": 0.010298353604854121
+        }
+      ]
+    },
+    {
+      "exit_distance_m": 0.3,
+      "actual_A_offset_sensitivity": true,
+      "segments": [
+        {
+          "name": "START_turn",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.956133374873
+          ],
+          "goal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97
+        },
+        {
+          "name": "A_scan",
+          "planner_polygon": true,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 65,
+          "path_length_m": 1.4209772704575636
+        },
+        {
+          "name": "A_entry",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 82
+        },
+        {
+          "name": "A_carry",
+          "planner_polygon": true,
+          "scene_revision": 1,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 46,
+          "path_length_m": 1.1196778473084519
+        },
+        {
+          "name": "A_place",
+          "planner_polygon": false,
+          "scene_revision": 1,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "A_exit",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 62
+        },
+        {
+          "name": "B_scan",
+          "planner_polygon": true,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 98,
+          "path_length_m": 2.16493126166129
+        },
+        {
+          "name": "B_entry",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 81
+        },
+        {
+          "name": "B_carry",
+          "planner_polygon": true,
+          "scene_revision": 3,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 50,
+          "path_length_m": 1.101377871068016
+        },
+        {
+          "name": "B_place",
+          "planner_polygon": false,
+          "scene_revision": 3,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "B_exit",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 62
+        },
+        {
+          "name": "C_scan",
+          "planner_polygon": true,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.1837913691427935
+        },
+        {
+          "name": "C_entry",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 82
+        },
+        {
+          "name": "C_carry",
+          "planner_polygon": true,
+          "scene_revision": 5,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 61,
+          "path_length_m": 1.535750964071727
+        },
+        {
+          "name": "C_place",
+          "planner_polygon": false,
+          "scene_revision": 5,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 32
+        },
+        {
+          "name": "C_exit",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            0.4,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 62
+        },
+        {
+          "name": "D_scan",
+          "planner_polygon": true,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.15,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 103,
+          "path_length_m": 2.172786318508911
+        },
+        {
+          "name": "D_entry",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 81
+        },
+        {
+          "name": "D_carry",
+          "planner_polygon": true,
+          "scene_revision": 7,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.2045020472614485
+        },
+        {
+          "name": "D_place",
+          "planner_polygon": false,
+          "scene_revision": 7,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "D_exit",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 62
+        },
+        {
+          "name": "END_approach",
+          "planner_polygon": true,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 12,
+          "path_length_m": 0.24142135623730912
+        },
+        {
+          "name": "END_face",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.9641912182
+          ],
+          "docking_rack": null,
+          "checked_samples": 98
+        }
+      ],
+      "passed": true,
+      "pre_drop_clearance_bounds": [
+        {
+          "rack": "A",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.5300000000000002,
+          "circle_bound_m": 0.26963537815461003,
+          "after_10cm_relative_position_error_bound_m": 0.16963537815461002
+        },
+        {
+          "rack": "B",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.3298484500494129,
+          "circle_bound_m": 0.06948382820402266,
+          "after_10cm_relative_position_error_bound_m": -0.030516171795977348
+        },
+        {
+          "rack": "C",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.3328663395418648,
+          "circle_bound_m": 0.07250171769647457,
+          "after_10cm_relative_position_error_bound_m": -0.02749828230352544
+        },
+        {
+          "rack": "D",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.34481879299133344,
+          "circle_bound_m": 0.08445417114594322,
+          "after_10cm_relative_position_error_bound_m": -0.015545828854056781
+        }
+      ]
+    },
+    {
+      "exit_distance_m": 0.32,
+      "actual_A_offset_sensitivity": false,
+      "segments": [
+        {
+          "name": "START_turn",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.956133374873
+          ],
+          "goal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97
+        },
+        {
+          "name": "A_scan",
+          "planner_polygon": true,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 65,
+          "path_length_m": 1.4209772704575636
+        },
+        {
+          "name": "A_entry",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 82
+        },
+        {
+          "name": "A_carry",
+          "planner_polygon": true,
+          "scene_revision": 1,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 46,
+          "path_length_m": 1.1196778473084519
+        },
+        {
+          "name": "A_place",
+          "planner_polygon": false,
+          "scene_revision": 1,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "A_exit",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.13,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 66
+        },
+        {
+          "name": "B_scan",
+          "planner_polygon": true,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.13,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97,
+          "path_length_m": 2.14493126166129
+        },
+        {
+          "name": "B_entry",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 81
+        },
+        {
+          "name": "B_carry",
+          "planner_polygon": true,
+          "scene_revision": 3,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 50,
+          "path_length_m": 1.084809328573092
+        },
+        {
+          "name": "B_place",
+          "planner_polygon": false,
+          "scene_revision": 3,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "B_exit",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            1.78,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 66
+        },
+        {
+          "name": "C_scan",
+          "planner_polygon": true,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.78,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 54,
+          "path_length_m": 1.1637913691427935
+        },
+        {
+          "name": "C_entry",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 82
+        },
+        {
+          "name": "C_carry",
+          "planner_polygon": true,
+          "scene_revision": 5,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 61,
+          "path_length_m": 1.5357509640717268
+        },
+        {
+          "name": "C_place",
+          "planner_polygon": false,
+          "scene_revision": 5,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 32
+        },
+        {
+          "name": "C_exit",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.13,
+            0.4,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 66
+        },
+        {
+          "name": "D_scan",
+          "planner_polygon": true,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.13,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 102,
+          "path_length_m": 2.152786318508911
+        },
+        {
+          "name": "D_entry",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 81
+        },
+        {
+          "name": "D_carry",
+          "planner_polygon": true,
+          "scene_revision": 7,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.2045020472614485
+        },
+        {
+          "name": "D_place",
+          "planner_polygon": false,
+          "scene_revision": 7,
+          "actual_radius_m": 0.21931712199461312,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "D_exit",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.78,
+            0.25,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 66
+        },
+        {
+          "name": "END_approach",
+          "planner_polygon": true,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.78,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 11,
+          "path_length_m": 0.2214213562373091
+        },
+        {
+          "name": "END_face",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.9641912182
+          ],
+          "docking_rack": null,
+          "checked_samples": 98
+        }
+      ],
+      "passed": true,
+      "pre_drop_clearance_bounds": [
+        {
+          "rack": "A",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.5300000000000002,
+          "circle_bound_m": 0.29547956061352093,
+          "after_10cm_relative_position_error_bound_m": 0.19547956061352093
+        },
+        {
+          "rack": "B",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.3298484500494129,
+          "circle_bound_m": 0.09532801066293356,
+          "after_10cm_relative_position_error_bound_m": -0.004671989337066446
+        },
+        {
+          "rack": "C",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.3328663395418648,
+          "circle_bound_m": 0.09834590015538547,
+          "after_10cm_relative_position_error_bound_m": -0.0016540998446145372
+        },
+        {
+          "rack": "D",
+          "enclosing_padded_planner_radius_m": 0.23452043938647932,
+          "nearest_occupied_cell_distance_m": 0.34481879299133344,
+          "circle_bound_m": 0.11029835360485413,
+          "after_10cm_relative_position_error_bound_m": 0.010298353604854121
+        }
+      ]
+    },
+    {
+      "exit_distance_m": 0.32,
+      "actual_A_offset_sensitivity": true,
+      "segments": [
+        {
+          "name": "START_turn",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.956133374873
+          ],
+          "goal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97
+        },
+        {
+          "name": "A_scan",
+          "planner_polygon": true,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 65,
+          "path_length_m": 1.4209772704575636
+        },
+        {
+          "name": "A_entry",
+          "planner_polygon": false,
+          "scene_revision": 0,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.178,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 82
+        },
+        {
+          "name": "A_carry",
+          "planner_polygon": true,
+          "scene_revision": 1,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.578,
+            0.465,
+            0.0
+          ],
+          "goal": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 46,
+          "path_length_m": 1.1196778473084519
+        },
+        {
+          "name": "A_place",
+          "planner_polygon": false,
+          "scene_revision": 1,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            2.15,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "A_exit",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.13,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "A",
+          "checked_samples": 66
+        },
+        {
+          "name": "B_scan",
+          "planner_polygon": true,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.13,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 97,
+          "path_length_m": 2.14493126166129
+        },
+        {
+          "name": "B_entry",
+          "planner_polygon": false,
+          "scene_revision": 2,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.466,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 81
+        },
+        {
+          "name": "B_carry",
+          "planner_polygon": true,
+          "scene_revision": 3,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            0.866,
+            -0.375,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 50,
+          "path_length_m": 1.101377871068016
+        },
+        {
+          "name": "B_place",
+          "planner_polygon": false,
+          "scene_revision": 3,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.8,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "B_exit",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            1.78,
+            -0.4,
+            0.0
+          ],
+          "docking_rack": "B",
+          "checked_samples": 66
+        },
+        {
+          "name": "C_scan",
+          "planner_polygon": true,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.78,
+            -0.4,
+            0.0
+          ],
+          "goal": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 54,
+          "path_length_m": 1.1637913691427935
+        },
+        {
+          "name": "C_entry",
+          "planner_polygon": false,
+          "scene_revision": 4,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.972,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 82
+        },
+        {
+          "name": "C_carry",
+          "planner_polygon": true,
+          "scene_revision": 5,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.372,
+            -0.685,
+            0.0
+          ],
+          "goal": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 61,
+          "path_length_m": 1.535750964071727
+        },
+        {
+          "name": "C_place",
+          "planner_polygon": false,
+          "scene_revision": 5,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            2.3,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 32
+        },
+        {
+          "name": "C_exit",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.45,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            2.13,
+            0.4,
+            0.0
+          ],
+          "docking_rack": "C",
+          "checked_samples": 66
+        },
+        {
+          "name": "D_scan",
+          "planner_polygon": true,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.13,
+            0.4,
+            0.0
+          ],
+          "goal": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 102,
+          "path_length_m": 2.152786318508911
+        },
+        {
+          "name": "D_entry",
+          "planner_polygon": false,
+          "scene_revision": 6,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            0.372,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 81
+        },
+        {
+          "name": "D_carry",
+          "planner_polygon": true,
+          "scene_revision": 7,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            0.772,
+            0.605,
+            0.0
+          ],
+          "goal": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 55,
+          "path_length_m": 1.2045020472614485
+        },
+        {
+          "name": "D_place",
+          "planner_polygon": false,
+          "scene_revision": 7,
+          "actual_radius_m": 0.24503685765105068,
+          "passed": true,
+          "start": [
+            1.8,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 62
+        },
+        {
+          "name": "D_exit",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            2.1,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.78,
+            0.25,
+            0.0
+          ],
+          "docking_rack": "D",
+          "checked_samples": 66
+        },
+        {
+          "name": "END_approach",
+          "planner_polygon": true,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.78,
+            0.25,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "docking_rack": null,
+          "checked_samples": 11,
+          "path_length_m": 0.2214213562373091
+        },
+        {
+          "name": "END_face",
+          "planner_polygon": false,
+          "scene_revision": 8,
+          "actual_radius_m": 0.16918924315688633,
+          "passed": true,
+          "start": [
+            1.62,
+            0.15,
+            0.0
+          ],
+          "goal": [
+            1.62,
+            0.15,
+            0.9641912182
+          ],
+          "docking_rack": null,
+          "checked_samples": 98
+        }
+      ],
+      "passed": true,
+      "pre_drop_clearance_bounds": [
+        {
+          "rack": "A",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.5300000000000002,
+          "circle_bound_m": 0.26963537815461003,
+          "after_10cm_relative_position_error_bound_m": 0.16963537815461002
+        },
+        {
+          "rack": "B",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.3298484500494129,
+          "circle_bound_m": 0.06948382820402266,
+          "after_10cm_relative_position_error_bound_m": -0.030516171795977348
+        },
+        {
+          "rack": "C",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.3328663395418648,
+          "circle_bound_m": 0.07250171769647457,
+          "after_10cm_relative_position_error_bound_m": -0.02749828230352544
+        },
+        {
+          "rack": "D",
+          "enclosing_padded_planner_radius_m": 0.2603646218453902,
+          "nearest_occupied_cell_distance_m": 0.34481879299133344,
+          "circle_bound_m": 0.08445417114594322,
+          "after_10cm_relative_position_error_bound_m": -0.015545828854056781
+        }
+      ]
+    }
+  ],
+  "actual_A_offset_m_m_rad": [
+    -0.002398177646762391,
+    -0.027016532654225007,
+    -0.007819358740431806
+  ],
+  "actual_offset_assumption": "Measured A offset applied to B/C/D as sensitivity only; their real offsets remain unmeasured",
+  "rejected_28cm": "Whole-cell checks show insufficient clearance at newly placed rack exits / transition to grid-centre paths",
+  "positional_uncertainty_limit": "Static nominal layout is not certified for +/-10cm field/map relative error. B/C/D approach clearance bounds and exit clearances are smaller than 10cm. Negative uncertainty bounds mean no guarantee, not proof every perturbation collides.",
+  "limitation": "Static geometry only, not Nav2/DWB/AMCL or hardware execution; no real-world success claim",
+  "reproduction": "PYTHONDONTWRITEBYTECODE=1 python3 tools/full_mission/evidence/audit_planner_footprint_20261125.py --output /tmp/planner_footprint_check.json"
+}

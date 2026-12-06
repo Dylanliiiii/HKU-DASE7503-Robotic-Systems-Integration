@@ -1,0 +1,16 @@
+{
+  "workspace": "/home/ray/dase7503_offline_timing/round2-eLma3fWF",
+  "source": "/home/ray/dase7503_offline_timing/round2-eLma3fWF/source",
+  "archive_sha256": "099e62293b21f0c6b16f1c8902de14b829b41fa097646ebb7628c6da782fb564",
+  "active_main_workspace_changed": false,
+  "physical_test_started": false,
+  "source_commit": "4b9d5a184f1b060f446c4ed4d3e9ddcf2054a27a",
+  "previous_successful_commit": "b2428f64cd266b72931377e01325616467eeeb1f",
+  "previous_workspace": "/home/ray/dase7503_offline_timing/microtrim-dVX33mgp",
+  "decision_tests_passed": 184,
+  "ros_packages_built": 6,
+  "native_bt_check": "passed",
+  "native_dwb_empty_routes": "passed",
+  "physical_validation": "pending",
+  "firmware_changed": false
+}

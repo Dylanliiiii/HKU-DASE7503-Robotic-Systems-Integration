@@ -1,0 +1,12 @@
+delay 0.0 navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+delay 1.0 navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+delay 0.0 navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+delay 1.0 navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+delay 0.0 navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)
+delay 1.0 navigation ready True
+navigation 0 nav2_msgs.srv.ManageLifecycleNodes_Response(success=False)

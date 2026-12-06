@@ -1,0 +1,30 @@
+{
+  "workspace": "/home/ray/dase7503_offline_timing/round3-Z3j5S5qa",
+  "source_commit": "e011e132805383a6a11dd97e78ae25ebec6b0ba9",
+  "status": "full_physical_run_complete_over_180s",
+  "physical_test_started": true,
+  "archive_sha256": "e38efeb3142f5ca2638abd3edfadfecff7c8c0e2732fd5a9ace4f0030f3af411",
+  "source": "/home/ray/dase7503_offline_timing/round3-Z3j5S5qa/source",
+  "install": "/home/ray/dase7503_offline_timing/round3-Z3j5S5qa/installations/build-zkzDkZSB/install",
+  "decision_tests_passed": 194,
+  "camera_tests_passed": 44,
+  "ros_packages_built": 6,
+  "nominal_geometry_segments": 41,
+  "abc_scan_perturbation_scenarios": 405,
+  "previous_full_success": {
+    "workspace": "/home/ray/dase7503_offline_timing/microtrim-dVX33mgp",
+    "source_commit": "b2428f64cd266b72931377e01325616467eeeb1f",
+    "measured_seconds": 217.211206
+  },
+  "previous_candidate": {
+    "workspace": "/home/ray/dase7503_offline_timing/round2-eLma3fWF",
+    "source_commit": "4b9d5a184f1b060f446c4ed4d3e9ddcf2054a27a",
+    "backup_archive_sha256": "bad5e61ce62e3ea1fd8db08a337a5b4708b1a3497bb8f1237db0e7797c377674"
+  },
+  "firmware_changed": false,
+  "main_deployment_links_changed": false,
+  "time_goal_seconds": 180,
+  "time_goal_physically_verified": false,
+  "observed_full_run": "run_20261125T235613_500830Z",
+  "observed_start_to_complete_s": 188.51165294647217
+}

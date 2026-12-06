@@ -1,0 +1,57 @@
+热点恢复记录 — 2026-11-20
+
+用户关闭并重开 DylanLI 热点后，旧地址 172.20.10.5、mDNS 和热点 /28 网段都未找到树莓派。
+通过 USB 直连 10.12.194.1 恢复维护；内置 wlan0 与外接 wlxe89c255da5f5 均处于 disconnected。
+原连接配置仍在，SSID/密码未丢失，未绑定旧 BSSID。
+主动搜索后发现 DylanLI，外接网卡可关联但认证反复超时，未获得 IP。
+克隆原配置为 DylanLI-onboard，改用内置 wlan0 后连接成功。
+这些证据说明换用内置网卡可恢复本次连接，尚不能据此断定外接网卡硬件损坏。
+
+当前配置：
+DylanLI-onboard UUID 0a307515-173d-411f-a25a-32d1859e025c
+connection.interface-name=wlan0
+connection.autoconnect=yes，priority=210，autoconnect-retries=0
+802-11-wireless.hidden=yes，powersave=2
+原 DylanLI-codex 保留，autoconnect=no。
+当前 IP 172.20.10.2/28，网关 172.20.10.1；DHCP 后续仍可能改变 IP。
+
+验证：
+Mac 路由接口 en0。
+通过已知树莓派主机密钥和已有项目 SSH 私钥，实际登录 ray@172.20.10.2 成功。
+服务端 SSH_CONNECTION=172.20.10.4 61432 172.20.10.2 22；hostname=dase7503-pi。
+未再次开关手机热点测试自动恢复，因此不声称已验证所有掉线重连场景。
+恢复时没有发现 /dev/ttyUSB*；接回 ESP32 后再使用遥控入口。
+
+本地入口：Environment/raspberry-pi/连接热点SSH.command
+键盘遥控与起步诊断的默认目标已同步更新为 172.20.10.2。
+配置备份在树莓派 /home/ray/dase7503-backups/network_20261120，权限仅限 root；没有在报告保存密码。
+该机 NetworkManager 配置由 netplan 管理，持久源在 /etc/netplan/，生成配置在 /run/NetworkManager/system-connections/。
+
+设置含义参考官方文档：
+https://www.networkmanager.dev/docs/api/latest/settings-connection.html
+https://www.networkmanager.dev/docs/api/latest/settings-802-11-wireless.html
+
+起步排查进度保留：
+高频诊断实测约 55 Hz；Pi 原始 UART 日志已复制到 Mac 的 pi_uart_20261120_153232.jsonl。
+连续平滑的目标下，起步轮速约 40 → 10 → 60 mm/s，尚未修改或刷写 ESP32 固件。
+
+第二次恢复（Mac本地2026-11-20 16:53）
+Mac热点网关正常，Pi原172.20.10.2与热点子网SSH均不可达。
+用户USB直连后，通过10.12.194.1维护；中途用户重新接回USB并确认保持。
+Pi能发现DylanLI（WPA2、2.4GHz信道6），两块无线网卡关联均超时。
+只比对保存密码是否匹配用户值，均匹配；未在本记录保存密码。
+日志出现CTRL-EVENT-ASSOC-REJECT status_code=16及authentication timed out。
+主动扫描、连接及WiFi开关尝试未恢复；用户关开手机热点后，重新激活DylanLI-onboard成功。
+使用原持久配置：wlan0、自动连接yes、优先级210、无限重试0、hidden=yes、powersave=disable。
+临时hidden=no排查配置未持久保存，重启后原设置仍在；外接网卡保持断开、原配置保留。
+最终Mac en0无线SSH验证：172.20.10.4 → 172.20.10.2:22，主机密钥匹配，hostname=dase7503-pi。
+此时Pi尚未检测到CP2102串口，遥控保持禁用，需接回ESP32后再检查。
+
+供电观察（需区分来源）：
+用户说明上车时由电池→ESP32控制板→5V Type-C→树莓派供电。
+此次USB接回Mac后的启动中，内核反复记录Undervoltage detected / Voltage normalised，
+vcgencmd出现0x50005及0x50000；5V输入取样约4.88–4.94V。
+这些证据不能直接认定上车时的ESP32供电就是掉线根因；控制板5V输出能力和线缆压降尚未验证。
+此次热点重开后恢复连接，也不等于证明此前供电与掉线完全无关。
+记录：热点再次恢复_20261120_1653.log。
+官方状态位说明：https://www.raspberrypi.com/documentation/computers/os.html#get_throttled

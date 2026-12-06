@@ -1,0 +1,6 @@
+{"status": "passed", "parameter_count": 6, "cached_clients": 2, "partial_refusal_detected": true, "originals_restored": true, "hardware_opened": false}
+{"source_hashes_verified": 127, "runtime_maps_present": true, "active_source": "/home/ray/dase7503_full_mission/releases/3c245b2f7775e427/source", "active_install": "/home/ray/dase7503_full_mission/installations/build-jYddSqzg/install", "user_services": ["inactive", "inactive"]}
+----------------------------------------------------------------------
+Ran 173 tests in 10.432s
+
+OK

@@ -1,0 +1,4906 @@
+{
+  "passed": true,
+  "abc_approach_cases": 405,
+  "abc_cases": [
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "A",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        -0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.012,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "B",
+      "nav_or_stage_offset": [
+        0.0,
+        0.012
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        -0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.06,
+        0.0
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        -0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        -0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.0,
+        0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        -0.03
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.0
+      ],
+      "yaw": 0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": -0.04
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.0
+    },
+    {
+      "rack": "C",
+      "nav_or_stage_offset": [
+        0.0,
+        0.06
+      ],
+      "map_offset": [
+        0.03,
+        0.03
+      ],
+      "yaw": 0.04
+    }
+  ],
+  "abc_local_motion_cases": 1215,
+  "abc_search_envelope_cases": 4860,
+  "models": [
+    {
+      "acceleration": 0.6
+    },
+    {
+      "acceleration": 0.3,
+      "response_time": 0.16
+    },
+    {
+      "acceleration": 0.6,
+      "tracking_gain": 0.65,
+      "deadband": 0.01
+    }
+  ],
+  "local_sideways_linear_mps": 0.55,
+  "local_angular_radps": 0.9,
+  "local_stage_linear_mps": 0.3,
+  "model_scan_seconds_range": [
+    3.5,
+    7.0
+  ],
+  "rejected_c_opposite_face": {
+    "pose": [
+      1.8970000000000002,
+      -0.685,
+      3.141592653589793
+    ],
+    "clear_with_padding": false
+  },
+  "d_empty_turn_offsets_m": [
+    -0.09,
+    0.0,
+    0.09
+  ],
+  "loaded_turn_present": false,
+  "d_loaded_turn_base_offsets_m": [],
+  "d_loaded_relative_load_offsets_m": [],
+  "limitation": "Geometry and uncalibrated delay-model scenarios only. Offsets are not measured error bounds; no physical clearance, camera/lidar visibility or mission duration is guaranteed."
+}

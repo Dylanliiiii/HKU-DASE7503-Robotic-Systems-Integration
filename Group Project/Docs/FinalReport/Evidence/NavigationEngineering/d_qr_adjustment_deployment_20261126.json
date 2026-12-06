@@ -1,0 +1,90 @@
+{
+  "source": "/home/ray/dase7503_full_mission/releases/e7bd7c0e6285cd1f/source",
+  "install": "/home/ray/dase7503_full_mission/installations/build-nPzJHdfX/install",
+  "installed_docking_module": "/home/ray/dase7503_full_mission/releases/e7bd7c0e6285cd1f/source/ros_ws/src/decision/decision/docking.py",
+  "services": {
+    "dase7503-full-stack": "inactive",
+    "dase7503-full-run": "inactive"
+  },
+  "hashes": {
+    "tools/full_mission/plan.json": "d064d8602ab51242b1c109ffbeedcaaa1dca12a4065d28db26569df9a55fa84e",
+    "tools/full_mission/generate_plan.py": "91243b7882f9c49c7494dc785c287cf7e4e93383ca6db9084ffc6a3d38a36b1c",
+    "ros_ws/src/decision/decision/mission.py": "11740be4ec2a2871aa24114a6fbafcdc88fe104d67e1d73b75307b2cbe312d2d",
+    "ros_ws/src/decision/decision/docking.py": "63c6350c2211adf9afe014b257b86f30c4b29a607d87b717e4417bb5a8cefb65",
+    "ros_ws/src/robot_bringup/launch/camera.launch.py": "22960af634484b9d553b09776a2d277bd0ef36c9ee835481d32cc6d5c30ca716",
+    "navigation/dase7503_nav/config/speed_profiles.yaml": "e38f82e62c596e1513e0dd57858f634b787890d5df05422c34b30e8727ade9b9",
+    "navigation/dase7503_nav/config/nav2_params.yaml": "647814c0da71dc3848122a69e0df52998a93dda0e3edf5f02c6d3c2b760cb76c"
+  },
+  "plan_read_and_controller_smoke": "passed",
+  "Pi_qr_tests": 11,
+  "d_route": {
+    "rack": "D",
+    "scan_approach": [
+      0.466,
+      0.1,
+      0.0
+    ],
+    "scan_shift": [
+      0.466,
+      0.605,
+      0.0
+    ],
+    "scan": [
+      0.247,
+      0.605,
+      0.0
+    ],
+    "pickup": [
+      0.772,
+      0.605,
+      0.0
+    ],
+    "drop_approach": [
+      1.8,
+      0.25,
+      0.0
+    ],
+    "drop": [
+      2.1,
+      0.25,
+      0.0
+    ],
+    "exit": [
+      1.74,
+      0.25,
+      0.0
+    ],
+    "exit_clear": [
+      1.74,
+      0.1,
+      0.0
+    ],
+    "scan_face": "world_east",
+    "entry": "forward_straight",
+    "exit_direction": "reverse_straight",
+    "scan_approach_slowdown_m": 0.8,
+    "scan_passage": {
+      "linear_mps": 0.12,
+      "angular_radps": 0.2
+    }
+  },
+  "qr_search": {
+    "wait_seconds": 2.0,
+    "offsets_m": [
+      -0.01,
+      -0.02,
+      0.0,
+      0.01,
+      0.02,
+      0.0
+    ],
+    "linear_mps": 0.03
+  },
+  "end": [
+    1.639952854187,
+    0.178755583976,
+    0.9641912182
+  ],
+  "hash_verification": "all selected deployed files match expected source; camera matches previous deployment",
+  "no_motion_started": true
+}

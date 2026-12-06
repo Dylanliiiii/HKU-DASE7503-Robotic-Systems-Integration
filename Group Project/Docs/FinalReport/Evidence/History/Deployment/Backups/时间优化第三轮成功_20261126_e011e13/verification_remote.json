@@ -1,0 +1,11 @@
+{
+  "remote_backup": "/home/ray/dase7503_backups/round3_success_4a3mr23d",
+  "sha256": "38cd945cf7e0ef34911d55d5abe21fd54dfe6ab83807dae27d63b3ebdda52f39",
+  "entries": 1174,
+  "stable": true,
+  "run": "run_20261125T235613_500830Z",
+  "result": "MISSION_COMPLETE",
+  "source_commit": "e011e132805383a6a11dd97e78ae25ebec6b0ba9",
+  "source_fingerprints_match": true,
+  "start_to_complete_s": 188.51165294647217
+}

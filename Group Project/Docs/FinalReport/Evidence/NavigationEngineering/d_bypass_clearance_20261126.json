@@ -1,0 +1,185 @@
+{
+  "scan_positions_unchanged": true,
+  "start_end_unchanged": true,
+  "recorded_ABC_drop_scene_passed": true,
+  "old_staging": [
+    0.45,
+    0.1,
+    0.0
+  ],
+  "new_staging": [
+    -0.04,
+    0.1,
+    0.0
+  ],
+  "old_start_gap_m": 0.03500000000000003,
+  "new_start_gap_m": 0.07999999999999999,
+  "old_D_nose_gap_m": 0.10699999999999998,
+  "new_D_nose_gap_m": 0.5970000000000001,
+  "straight_path_added_m": 0.574,
+  "perturbations": [
+    {
+      "dx": -0.03,
+      "dy": -0.03,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": -0.03,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": -0.03,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": 0,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": 0,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": 0,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": 0.03,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": 0.03,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": -0.03,
+      "dy": 0.03,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": -0.03,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": -0.03,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": -0.03,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": 0.03,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": 0.03,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": 0,
+      "dy": 0.03,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": -0.03,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": -0.03,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": -0.03,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": 0,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": 0,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": 0,
+      "yaw": 0.04,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": 0.03,
+      "yaw": -0.04,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": 0.03,
+      "yaw": 0,
+      "passed": true
+    },
+    {
+      "dx": 0.03,
+      "dy": 0.03,
+      "yaw": 0.04,
+      "passed": true
+    }
+  ],
+  "limitation": "Static footprint audit, not a physical clearance guarantee. Recorded cargo-state poses use AMCL, not external ground truth."
+}

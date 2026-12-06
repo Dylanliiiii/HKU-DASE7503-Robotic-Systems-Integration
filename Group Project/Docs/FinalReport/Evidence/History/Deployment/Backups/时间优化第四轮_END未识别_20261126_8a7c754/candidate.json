@@ -1,0 +1,35 @@
+{
+  "workspace": "/home/ray/dase7503_offline_timing/round4-DHGFMiSX",
+  "source": "/home/ray/dase7503_offline_timing/round4-DHGFMiSX/source",
+  "install": "/home/ray/dase7503_offline_timing/round4-DHGFMiSX/installations/build-dGKt3jUP/install",
+  "source_commit": "8a7c7548f5a0f801530a91dc715f776e0fdcb32a",
+  "archive_sha256": "30729044a90c03ad6459523f82d0f6b3dcaf16f06c64429fbb9c2c7486e62223",
+  "status": "physical_run_aborted_at_END_no_completion",
+  "physical_test_started": true,
+  "decision_tests_passed": 203,
+  "ros_packages_built": 6,
+  "native_dwb_reverse_goals_passed": 2,
+  "geometry": {
+    "full_nominal_segments": 40,
+    "abc_approach_scenarios": 405,
+    "d_carry_segments": 16,
+    "d_placement_exit_scenarios": 72,
+    "d_scan_sweeps": 60,
+    "end_sweeps": 216
+  },
+  "previous_full_success": {
+    "workspace": "/home/ray/dase7503_offline_timing/round3-Z3j5S5qa",
+    "source_commit": "e011e132805383a6a11dd97e78ae25ebec6b0ba9",
+    "start_to_complete_s": 188.51165294647217,
+    "backup_archive_sha256": "38cd945cf7e0ef34911d55d5abe21fd54dfe6ab83807dae27d63b3ebdda52f39",
+    "unchanged_entries_verified": 1174
+  },
+  "firmware_changed": false,
+  "main_deployment_links_changed": false,
+  "time_goal_seconds": 180,
+  "time_goal_physically_verified": false,
+  "physical_run": "run_20261126T002012_008216Z",
+  "start_to_end_scan_s": 171.41855,
+  "start_to_abort_s": 224.77874,
+  "physical_mission_complete": false
+}

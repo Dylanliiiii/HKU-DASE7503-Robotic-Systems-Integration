@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "B_empty",
+      "status": 4,
+      "error_code": 0,
+      "min_via_distance_m": 0.0038491824119137874,
+      "final_error_m": 0.05335415998873962,
+      "via_feedback_seen": true,
+      "elapsed_s": 4.550498590000075
+    },
+    {
+      "case": "C_empty",
+      "status": 4,
+      "error_code": 0,
+      "min_via_distance_m": 0.0027564504215300545,
+      "final_error_m": 0.05117035687836635,
+      "via_feedback_seen": true,
+      "elapsed_s": 3.1582111830000485
+    }
+  ],
+  "hardware_opened": false,
+  "native_controller": "DWB",
+  "native_bt": true,
+  "map": "synthetic free map",
+  "planner": "straight-segment fixture",
+  "reverse_delivery": false,
+  "limitation": "Checks controller direction/goal tracking, not field clearance or mission time."
+}

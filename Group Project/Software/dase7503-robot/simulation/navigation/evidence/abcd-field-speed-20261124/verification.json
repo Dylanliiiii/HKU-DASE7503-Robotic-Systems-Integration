@@ -1,0 +1,80 @@
+{
+  "date_local": "2026-11-24",
+  "timezone": "Asia/Hong_Kong",
+  "required_order": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "pi_connected": false,
+  "pi_transferred": false,
+  "esp_flashed": false,
+  "github_workflow_requested": false,
+  "gazebo": {
+    "passed": true,
+    "start_to_complete_sim_s": 124.088,
+    "including_prestart_sim_s": 125.6,
+    "within_180": true,
+    "within_historical_110_target": false,
+    "qr_and_alignment": "simulated; not hardware measurements"
+  },
+  "measured_map": {
+    "passed": true,
+    "path_count": 19,
+    "scene_count": 9,
+    "path_m": 17.8338062515265,
+    "occupied_cell_intersections": 0,
+    "controller_executed": false,
+    "yaw": "interpolated start-to-goal by planned distance, not controller trajectory"
+  },
+  "validation_environment": {
+    "vm_address": "172.16.199.129",
+    "container": "dase-abcd-verification",
+    "container_network": "none",
+    "serial_devices_mounted": false,
+    "ros": "Jazzy",
+    "gazebo": "Harmonic"
+  },
+  "checks": {
+    "ros_build_packages": 5,
+    "installed_operator_plugin_configured": true,
+    "firmware_compile_exit_code": 0,
+    "relocatable_runtime_checks": 5,
+    "mission_order_and_c_approach": "Actual Mission.run with mocked hardware endpoints passed; reversed input still ABCD, 19 goals, 9 cargo updates"
+  },
+  "source_sha256": {
+    "ros_ws/src/decision/decision/mission.py": "2c27ef63e3c73b2adf56bf0fa9f885902851689032aea6d2f97e4a24ad5dd69d",
+    "ros_ws/src/decision/decision/cargo_support.py": "05700500a497a1c81e820bb688cbd5a07c8cdb235131807dc23de6af0cc20edb",
+    "ros_ws/src/decision/decision/cargo_scene.py": "45a276812d1ac433bbe505d4057a4acdecd8069a34cef886ca161f66f710dfc4",
+    "tools/field_test/plan_four_racks.json": "9f623aa7d3acb1b6e1e8158907f4fe95f63c97e16e1551998e4188834bb371b0",
+    "tools/field_test/check_paths.py": "76cb021cc9f7a9ae7d346b3c777630156ad3b25de32adcf41a8ee49f34641c87",
+    "tools/field_test/plot_verification.py": "d053604953d092affe1ec60dcf64f27ac03087b4992335829a41fdafa61cfd64",
+    "navigation/dase7503_nav/config/nav2_params.yaml": "d1af77d64bc21630e8e0ffe5697d20a57be7da77c4c1929e00211153b42b71a9",
+    "navigation/field_mapping/maps/field_rescan_20261120_175620.yaml": "c26b84f2add244145257c34ef75689106e804039c0caa72e21290b6198f2edd8",
+    "navigation/field_mapping/maps/field_rescan_20261120_175620.pgm": "9a9e3b6e1114041df9f3a72f4bfc1cea1a5a7c47040d50fb71ebbcfebda1d3a8",
+    "simulation/navigation/gamefield/mecanum/navigation/drive_policy.py": "78ec5c31dad50b96bd7e3b785196cfabb233ad1fcd41382c5de622acf5a5b31b",
+    "simulation/navigation/gamefield/mecanum/navigation/alignment_policy.py": "6080a35b966dba8fde1ef6b5c80ab852f56093b005b022460502e555a5e68cee",
+    "simulation/navigation/gamefield/mecanum/navigation/holonomic_follower.py": "3551761bd67ebb1d44f416712db4dc161aeb86eb5a915217012109b31b52d43b",
+    "simulation/navigation/gamefield/mecanum/navigation/mission_nav2.yaml": "9679a7dfa6f33ba4400f21eff34c8dfaac5fa240766f3b026c04eae92d9b28de",
+    "simulation/navigation/gamefield/mecanum/navigation/analyze_photo.py": "1e65c1f2cd6cc0e36a787eb60ed8df8a3233d08bd8d609812c9f42321b6e9309",
+    "simulation/navigation/gamefield/mecanum/navigation/analyze_trial.py": "c5176ff58f5b95a59214490a9f1fca36a9b4245cf1406f1beb99f0c026c8cb6b",
+    "simulation/navigation/gamefield/mecanum/navigation/sim_rack_mission.py": "ab986ed309e42b24cbf834f28339d83a4ea195dac6638ae5c887588d3a37334f",
+    "simulation/navigation/gamefield/mecanum/navigation/route_policy.py": "92d54829f283528bca91c7e8a509f0183c017a1a0719c6002633599c5621a1b9",
+    "simulation/navigation/gamefield/mecanum/navigation/mission_world_audit.sdf": "f8128a42a987a1945aa0539607abf07d99238a54578b11727d97cb38f5d12c31"
+  },
+  "raw_data_directory_relative_to_course": "Group Project/Deployment/RaspberryPi/ABCD\u79bb\u7ebf\u9a8c\u8bc1_20261124",
+  "raw_gazebo_sha256": {
+    "summary.json": "5d5bcbab67b2ea87251c25a04a44eb4346795f40456b6490ae712a9357340646",
+    "audit.json": "eaba56b17276153efb68ca744e3b065f85163b69a98f8bc5e1382ac99fcd065f",
+    "commands.jsonl": "8d03c103e72f53ee04057775d7a3ae0cf51fa53652bc4f36fe9a1721cf218af1",
+    "contacts.jsonl": "6670e4d257e4254e08258afba6c120596c7fe6fa2cb0d4c343eb7c92a602f0b6",
+    "stack.log": "2615a626846d3ead97faf404c0c5fcab012d22f1a0ba2d74879e234ca4d4533c",
+    "trajectory.jsonl": "6560f78b8df49f8900eb90f7e326f86a642d41986c703e3ff9d5e64dfb223c97",
+    "recorder.ready": "abc12f8d666517c35280bf220f5390b1f0ef4bdbbc794ac59c95bba0381bf91b",
+    "photo_summary.json": "ef7855b5a6525745d843a660e83a559e7af70575f09533d1df0c85e1e345694f",
+    "mission.log": "ec8d343ecd31c7089a32065b59277e767e63e0edd1cedce8897e14354d8cb2fb",
+    "recorder.log": "36b22590ac5c1b8393015659e7e56d0a7dbff030713f68355b28f7335ea07691",
+    "photo_summary_original_110s_target.json": "cd8181f08e0b5deaf4b69756c6ab2e8b0bdb8ec05d7d3e801396374f94a4cba7"
+  }
+}

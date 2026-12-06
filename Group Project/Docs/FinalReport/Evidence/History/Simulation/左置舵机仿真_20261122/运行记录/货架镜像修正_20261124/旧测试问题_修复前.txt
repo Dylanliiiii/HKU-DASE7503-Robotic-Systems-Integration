@@ -1,0 +1,17 @@
+........E...........................................................
+======================================================================
+ERROR: test_prestart_rotates_without_navigation_before_start_scan (test_adaptive_evidence.AdaptiveEvidenceTests.test_prestart_rotates_without_navigation_before_start_scan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Simulation/左置舵机仿真_20261122/source/gamefield/mecanum/navigation/test_adaptive_evidence.py", line 159, in test_prestart_rotates_without_navigation_before_start_scan
+    scope['prestart'](fake)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/dylanli/Education/HKU/Courses/DASE 7503/Group Project/Simulation/左置舵机仿真_20261122/source/gamefield/mecanum/navigation/sim_rack_mission.py", line 140, in prestart
+    if math.hypot(x-2.7,y-1.0)>.012 or abs(angle(heading-yaw))>.025:
+                                           ^^^^^
+NameError: name 'angle' is not defined. Did you mean: 'range'?
+
+----------------------------------------------------------------------
+Ran 68 tests in 0.090s
+
+FAILED (errors=1)

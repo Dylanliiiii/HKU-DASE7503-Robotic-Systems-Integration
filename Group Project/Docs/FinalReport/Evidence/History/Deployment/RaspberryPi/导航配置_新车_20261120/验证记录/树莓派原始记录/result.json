@@ -1,0 +1,20 @@
+{
+  "lifecycle": {
+    "amcl": "active",
+    "smoother_server": "active",
+    "controller_server": "active",
+    "behavior_server": "active",
+    "velocity_smoother": "active",
+    "collision_monitor": "active",
+    "map_server": "active",
+    "planner_server": "active",
+    "bt_navigator": "active"
+  },
+  "planned_path_points": 69,
+  "max_observed_linear": 0.09249736521860655,
+  "guard_envelope_cases": 250,
+  "command_timeout": "pass",
+  "guard_watchdog": "pass",
+  "stale_scan_stop": "pass",
+  "physical_motion_test": false
+}

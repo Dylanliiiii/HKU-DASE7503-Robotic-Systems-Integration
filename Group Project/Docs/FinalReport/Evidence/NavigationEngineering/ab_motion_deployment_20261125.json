@@ -1,0 +1,124 @@
+{
+  "release": "f71584140a7964a0",
+  "installation": "/home/ray/dase7503_full_mission/installations/build-ZCp2CVPn/install",
+  "files": {
+    "ros_ws/src/decision/decision/mission.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/ros_ws/src/decision/decision/mission.py",
+      "sha256": "d7623a95fbf4e7759205955965e6a9a9a1c5a64b9a4ab07c467ed1c3de3dda53"
+    },
+    "ros_ws/src/decision/decision/docking.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/ros_ws/src/decision/decision/docking.py",
+      "sha256": "d3a8b82dd6161d14c83f7db42ab4e2343e2c01b9a1958313b33ebc1e7f3dd55c"
+    },
+    "ros_ws/src/decision/decision/navigation_recovery.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/ros_ws/src/decision/decision/navigation_recovery.py",
+      "sha256": "418806fb9b3c3851371e561bc167f8f8ead5ca444fd68a726b2ae5c24f470e08"
+    },
+    "ros_ws/src/decision/decision/cargo_scan.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/ros_ws/src/decision/decision/cargo_scan.py",
+      "sha256": "5cfb750edca35eeb997e0df43dfe31dd5d169b2567a28d8921e07ee219638086"
+    },
+    "ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/ros_ws/src/dase7503_chassis_bridge/dase7503_chassis_bridge/protocol.py",
+      "sha256": "67be2445d94ca28d66f0a952c8de86bcd850fdd700094c7afe1ee00d2ec80137"
+    },
+    "navigation/dase7503_nav/scripts/navigation_scan.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/navigation/dase7503_nav/scripts/navigation_scan.py",
+      "sha256": "b13595a62ed9497c316c7d6e8431b40b8e7627e39c12fbaea813ca76e02af08f"
+    },
+    "navigation/dase7503_nav/config/speed_profiles.yaml": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/navigation/dase7503_nav/config/speed_profiles.yaml",
+      "sha256": "cec2aa23b3ef8de51c6771bddc36ea101dce6326e1eb8e21d4c9f972c73f0fdc"
+    },
+    "navigation/dase7503_nav/launch/navigation.launch.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/navigation/dase7503_nav/launch/navigation.launch.py",
+      "sha256": "5a4bfd0f765f1bacf0ddd9f161dd92c19d07574aac89f4a973e0b0dade2a83f7"
+    },
+    "tools/full_mission/plan.json": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/tools/full_mission/plan.json",
+      "sha256": "1b87a38ccfba7f720ff63077c8dc02e345e1903babc17e490162a8ea5349ec0f"
+    },
+    "tools/full_mission/runtime.py": {
+      "loaded_path": "/home/ray/dase7503_full_mission/releases/f71584140a7964a0/source/tools/full_mission/runtime.py",
+      "sha256": "d430f7bd03bae29ecde23932b6f6b19d2a3343fcc902d30cd431d8e558a40ade"
+    }
+  },
+  "recovery": {
+    "attempts": 2,
+    "replan_attempts": 2,
+    "distance_m": 0.08,
+    "speed_mps": 0.04,
+    "stalled_seconds": 3.0
+  },
+  "exit_distance_m": 0.36,
+  "tests": [
+    {
+      "suite": "ros_ws/src/decision/test/test_motion_smoothness.py",
+      "exit_code": 0,
+      "count": 8,
+      "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 1.280s\n\nOK\n"
+    },
+    {
+      "suite": "ros_ws/src/decision/test/test_navigation_recovery.py",
+      "exit_code": 0,
+      "count": 27,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 1.858s\n\nOK\n"
+    },
+    {
+      "suite": "ros_ws/src/dase7503_chassis_bridge/test/test_speed_limits.py",
+      "exit_code": 0,
+      "count": 3,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "suite": "navigation/dase7503_nav/test/test*.py",
+      "exit_code": 0,
+      "count": 16,
+      "output": "................\n----------------------------------------------------------------------\nRan 16 tests in 0.669s\n\nOK\n"
+    }
+  ],
+  "all_loaded_files_match_local": true,
+  "local_checks": {
+    "decision_tests": 111,
+    "chassis_bridge_tests": 76,
+    "navigation_tests": 16,
+    "firmware_scenarios": 1,
+    "geometry_segments": 48,
+    "passed": true
+  },
+  "physical_mission_started": false,
+  "firmware": {
+    "backup": "/home/ray/dase7503_data/full_mission/firmware_20261125_motion040",
+    "application_offset": "0x10000",
+    "sha256": "f61ed133e121a9a8e5dd7a207c16c3b6126ed187a18bf4ab4ab29953be21d17a",
+    "readback_match": true,
+    "partitions_unchanged": true,
+    "static_plan_400_and_1400_accepted": true,
+    "physical_motion_or_lift_command_sent": false
+  },
+  "live_parameters": {
+    "FollowPath.max_vel_x": 0.4,
+    "FollowPath.max_vel_y": 0.4,
+    "FollowPath.max_speed_xy": 0.4,
+    "FollowPath.max_vel_theta": 1.4,
+    "FollowPath.min_speed_theta": 0.05
+  },
+  "loaded_translation_only": {
+    "FollowPath.max_vel_theta": 0.0,
+    "FollowPath.min_speed_theta": 0.0
+  },
+  "restored_parameters": {
+    "FollowPath.max_vel_theta": 1.4,
+    "FollowPath.min_speed_theta": 0.05
+  },
+  "services_before_validation": {
+    "dase7503-full-run.service": "inactive",
+    "dase7503-full-stack.service": "inactive"
+  },
+  "final_services": {
+    "dase7503-full-run.service": "inactive",
+    "dase7503-full-stack.service": "active"
+  },
+  "final_motion_enabled": false,
+  "controller_final_state": 1
+}

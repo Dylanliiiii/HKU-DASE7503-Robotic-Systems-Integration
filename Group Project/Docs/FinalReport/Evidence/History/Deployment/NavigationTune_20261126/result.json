@@ -1,0 +1,24 @@
+{
+  "workspace": "/home/ray/dase7503_offline_timing/round6-ALLWZTTV",
+  "software_installed": true,
+  "firmware_verified": true,
+  "physical_motion_started": false,
+  "baseline_run_completed_seconds": 172.115185,
+  "values": {
+    "d_scan_angular_radps": 1.8,
+    "d_drop_additional_inward_m": 0.03,
+    "a_scan_additional_forward_m": 0.02,
+    "empty_sideways_mps": 0.65,
+    "empty_short_move_mps": 0.4
+  },
+  "decision_tests": 206,
+  "bridge_tests": 79,
+  "static_segments": 40,
+  "all_geometry_sensitivity_cases_passed": false,
+  "d_placement_sensitivity_failures": 27,
+  "d_placement_sensitivity_cases": 216,
+  "two_cm_sensitivity_passed": true,
+  "firmware_sha256": "9091f8f3dfe50a0663b84e8591502ca6267616fed7988f7966a5136777ea10c0",
+  "archive_sha256": "9d28a62b61302dc4c9d9d27df3222dc8b8d4cf46e33f6d70db1eb5e4fae9a34a",
+  "previous_software_preserved": true
+}

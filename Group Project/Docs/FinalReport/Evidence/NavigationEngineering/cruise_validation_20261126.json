@@ -1,0 +1,32 @@
+{
+  "local_tests": {
+    "decision": 113,
+    "bridge": 79,
+    "navigation": 16,
+    "firmware_scenarios": 1,
+    "total": 209
+  },
+  "geometry_segments": 48,
+  "recorded_drop_scene_checked": true,
+  "staging_perturbations_passed": 27,
+  "plan_reproducible": true,
+  "dwb_regression": {
+    "open": [
+      0.6,
+      0,
+      0
+    ],
+    "blocked": [
+      0,
+      0.12,
+      0
+    ],
+    "recorded_a_near_goal": [
+      -0.048,
+      -0.072,
+      0
+    ]
+  },
+  "motion_or_lift_commands_sent": false,
+  "new_physical_mission_completed": false
+}

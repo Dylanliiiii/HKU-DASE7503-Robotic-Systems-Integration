@@ -1,0 +1,166 @@
+{
+  "success": true,
+  "manual_low_confirmed_by_user": true,
+  "physical_height_verified": false,
+  "initialization": {
+    "request_id": 1,
+    "operation": "INIT",
+    "command_completed": false,
+    "estimated_position": "down",
+    "source": "manual",
+    "position_verified": false
+  },
+  "counts": {
+    "wheels": 171,
+    "scan": 134,
+    "bridge": 67,
+    "camera": 117,
+    "odom": 141
+  },
+  "age_s": {
+    "wheels": 0.07941141899993909,
+    "scan": 7.458599998244608e-05,
+    "bridge": 0.12316378100001657,
+    "camera": 0.02871632699998372,
+    "odom": 0.07765989500001069
+  },
+  "latest": {
+    "wheels": {
+      "battery_mv": 6834,
+      "active": false,
+      "fault": false,
+      "command": [
+        0,
+        0,
+        0
+      ],
+      "target_mm_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "speed_mm_s": [
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "s1_gpio_level": 0,
+      "encoder_counts": [
+        -137,
+        -51,
+        -311,
+        54
+      ],
+      "boot_id": 48527745,
+      "drive_fault": false,
+      "received_ros_ns": 1795516427783401330,
+      "received_monotonic_ns": 860297474698,
+      "wheel_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "wheel_speed_mps": [
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "physical_wheel_mapping_verified": false,
+      "board_sample_timestamp_available": false
+    },
+    "scan": {
+      "frame": "laser",
+      "stamp": 1795516427.7639775,
+      "valid_ranges": 421,
+      "ranges": 450,
+      "min_range": 0.05299999937415123
+    },
+    "bridge": {
+      "phase": "READY",
+      "motion_enabled": false,
+      "latched_fault": "",
+      "reason": "lift_request",
+      "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+      "firmware": "DASE7503-PI-KEYS-5 READY",
+      "state_age_s": 0.004,
+      "command_age_s": null,
+      "last_wheel_scaling": 1.0,
+      "rejected_commands": 0,
+      "fault_events": 0,
+      "odometry_published": false,
+      "lift_supported": true
+    },
+    "camera": {
+      "width": 1280,
+      "height": 720
+    },
+    "odom": {
+      "frame": "odom",
+      "child_frame": "base_link",
+      "x": 0.0,
+      "y": 0.0,
+      "linear": [
+        0.0,
+        0.0
+      ],
+      "angular": 0.0
+    }
+  },
+  "lift": {
+    "session_id": "fa7cd53f5dc04120bedfd4de21ca7ff2",
+    "fresh": true,
+    "initialized": true,
+    "busy": false,
+    "estimated_position": "down",
+    "position_verified": false,
+    "reason": "manual_low_assumed",
+    "board": {
+      "boot": 48527745,
+      "id": 1,
+      "phase": "assumed",
+      "target": "down",
+      "estimate": "down",
+      "source": "manual",
+      "complete": false,
+      "verified": false,
+      "fault": false,
+      "pulse_us": 0,
+      "duration_ms": 5000,
+      "error": "none"
+    },
+    "pending": null,
+    "last_result": {
+      "session_id": "fa7cd53f5dc04120bedfd4de21ca7ff2",
+      "boot_id": 48527745,
+      "request_id": 1,
+      "operation": "INIT",
+      "success": true,
+      "reason": "manual_low_assumed",
+      "command_completed": false,
+      "estimated_position": "down",
+      "position_verified": false,
+      "source": "manual"
+    },
+    "results": [
+      {
+        "session_id": "fa7cd53f5dc04120bedfd4de21ca7ff2",
+        "boot_id": 48527745,
+        "request_id": 1,
+        "operation": "INIT",
+        "success": true,
+        "reason": "manual_low_assumed",
+        "command_completed": false,
+        "estimated_position": "down",
+        "position_verified": false,
+        "source": "manual"
+      }
+    ]
+  },
+  "maximum_wheel_speed_mm_s": 0.0,
+  "scan_hz": 10.036594295276059,
+  "motor_input_publishers": 0
+}

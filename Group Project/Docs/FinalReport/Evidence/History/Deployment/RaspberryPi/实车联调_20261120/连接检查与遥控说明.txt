@@ -1,0 +1,40 @@
+实车连接检查与 Mac 键盘遥控 — 2026-11-20
+
+历史首次连接记录（以下.5地址和v2身份为当时记录，当前见末段）：
+Mac 经 DylanLI 热点 SSH 登录 ray@172.20.10.5，使用已有项目密钥和已知树莓派主机密钥。
+树莓派外接无线网卡 wlxe89c255da5f5 在线；USB 网络 usb0 已断开。
+CP2102 串口：/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 -> /dev/ttyUSB0。
+树莓派 ~/dase7503-keys/bridge.py、wheel_map.py 与同学交接包 SHA256 一致。
+bridge.py --check 确认 DASE7503-PI-KEYS-2 READY，并通过 8 组 PLAN 纯计算响应。
+停止状态样本：STATE mv=7301 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=0,-0,0,-0 s1=0。
+检查只发送 ID、STOP、PLAN、STATUS；没有发送非零运动指令，没有烧录固件。
+Mac 窗口已通过真实 SSH 串口链路持续收到静止 STATE，日志 keyboard_20261120_151439.log。
+以上不代表实物轮位、方向、电机跟踪或地面运动已验证。
+
+Mac 启动入口（双击）：
+/Users/dylanli/Education/HKU/Courses/DASE 7503/Environment/raspberry-pi/键盘遥控.command
+实现：Group Project/Software/MotionControl/MacTeleop/keyboard_mac.py。
+复用原始交接GUI；现车使用独立speed250_v4固件，原交接目录保留。
+如热点 IP 改变，可在 Mac 终端给启动入口追加 --host 新地址。
+
+操作：
+先架空四轮，窗口显示已连接和静止状态后点击“启用键盘”。
+W/S 前进后退；A/D 左右平移；Q/E 左右旋转。
+平移目标及合成速度上限为 0.25 m/s，旋转目标为 0.7 rad/s。组合动作会受固件统一轮速限幅影响。
+每次先短按一个方向再松开；松键停车，空格停车并禁用，Esc 退出。
+离开窗口、链路断开、反馈超过 0.6 s、故障或低电压会禁用键盘。
+恢复后仍需明确点击启用并重新按键；低于 6.5 V 不允许启用。
+先确认实际轮向，再落地检查横移和转向。
+
+本窗口运行时独占串口；不要同时启动 ROS serial_bridge 或另一个键盘/轮位检查程序。
+退出窗口会发送STOP并释放串口；轮位检查入口使用v4。ROS适配器需兼容当前固件，当前未启用。
+Mac 保护逻辑 8 项测试通过；同学原始键盘逻辑 4 项测试仍通过。
+这些软件测试不替代实车停止、断线保护和方向验收。
+
+当前连接（2026-11-20 17:02）
+Mac → DylanLI热点 → ray@172.20.10.2（Pi内置wlan0）→ CP2102 → ESP32-S3。
+新版固件身份 DASE7503-PI-KEYS-4 READY，Pi桥 ~/dase7503-keys-speed250/bridge.py。
+原v2和v3程序及固件备份均可用于回退。
+本次平移从0.15提高到0.25 m/s，旋转从0.35提高到0.7 rad/s。21项Mac键盘检查通过。
+程序启动仍禁用键盘；固件更新静止验收未发送非零V，真实提速表现待用户测试。
+更新证据与原固件备份：同目录 速度250更新/。

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "startup_enable_and_no_replay",
+    "velocity_and_state_chain",
+    "invalid_input_stop",
+    "command_timeout",
+    "fault_latch_and_recovery",
+    "feedback_timeout",
+    "explicit_stop",
+    "reconnection",
+    "shutdown_stop"
+  ],
+  "physical_serial_opened": false,
+  "physical_motion_test": false,
+  "ros_domain": 91,
+  "odom_or_tf_published": false
+}

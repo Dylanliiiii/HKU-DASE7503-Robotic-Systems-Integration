@@ -1,0 +1,40 @@
+记录时间(Mac): 2026-11-24 22:33:07 HKT
+Pi 时间: 2026-11-24 22:33:07 HKT
+供电: throttled=0x0
+MAC: 74:4d:bd:3f:4d:a4
+新固件 SHA256: a92e7f1775e06e56634c5a3ee71f7c58f12ff1bf8c51535e01fc8f6adc36aa6f
+烧录前 4MB 备份 SHA256: 49103f3caf62cb89474008011d4e53677541175e2f91a31a43ab276900e74fde  /home/ray/dase7503-backups/speed300_20261124/before_flash_4MB.bin
+
+--- CMD: ID
+DASE7503-PI-KEYS-5 READY
+STATE mv=4812 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4800 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+--- CMD: STATUS
+STATE mv=4813 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4781 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4787 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4787 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4775 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+--- CMD: PLAN 300 0 0
+PLAN 300 0 0 -> 300.0 300.0 300.0 300.0
+STATE mv=4795 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4803 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4785 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+--- CMD: PLAN 250 0 0
+PLAN 250 0 0 -> 250.0 250.0 250.0 250.0
+STATE mv=4780 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4785 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none
+STATE mv=4785 active=0 fault=0 cmd=0,0,0 t=0,0,0,0 speed=-0,0,-0,-0 s1=0 enc=19,-1,-1,-6 boot=3352992664 drive_fault=0
+LIFT STATE boot=3352992664 id=0 phase=idle target=none estimate=unknown source=unknown complete=0 verified=0 fault=0 pulse_us=0 duration_ms=5000 error=none

@@ -1,0 +1,27 @@
+{
+  "A": {
+    "merged_x_then_y_failures": []
+  },
+  "B": {
+    "merged_x_then_y_failures": [
+      {
+        "dx": 0.0,
+        "dy": 0.06,
+        "map_x": 0.0,
+        "map_y": 0.03,
+        "error": "Footprint intersects static occupied cell at [0.4202727272727273, 0.19, 0.0]"
+      }
+    ]
+  },
+  "C": {
+    "merged_x_then_y_failures": []
+  },
+  "C_opposite_scan": {
+    "pose": [
+      1.8970000000000002,
+      -0.685,
+      3.141592653589793
+    ],
+    "free_with_padding": false
+  }
+}

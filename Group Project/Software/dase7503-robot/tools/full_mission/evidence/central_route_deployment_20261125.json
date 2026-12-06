@@ -1,0 +1,24 @@
+{
+  "release": "/home/ray/dase7503_full_mission/releases/39c0e92bc6403757/source",
+  "install": "/home/ray/dase7503_full_mission/installations/build-1l5D2Hg7/install",
+  "sha256": {
+    "ros_ws/src/decision/decision/mission.py": "0ee622afedfd7c88f5bf1b57e16a032b89a962dd44955763315fe9afbe5c0623",
+    "ros_ws/src/decision/decision/docking.py": "beebfff29827cd80086dc7af06d4445da867f88701dee74fec1b620871c3c114",
+    "ros_ws/src/decision/decision/cargo_scene.py": "0da1eb88f0b2faedf77a13ad8123ab6f03756842f0e470c42e54058a103616a1",
+    "navigation/dase7503_nav/launch/navigation.launch.py": "83ec924fe94ef6ba0af22106bf982841b3b8bca0377bf92555d65c5d6d68509e",
+    "navigation/dase7503_nav/scripts/navigation_scan.py": "d66ec624dcf99b79c87cfbfd3f1572417ab312094a9b7e2b65978e60ff18ab07",
+    "tools/full_mission/plan.json": "1ed1e0348bc4e7136fc47c999c57961912fe9074260939a2fc2e4e65a3b9e396"
+  },
+  "margin": 0.05,
+  "scan_front_gap": 0.25,
+  "transit_center": [
+    1.2,
+    0.1,
+    0.0
+  ],
+  "services": "Id=dase7503-full-stack.service\nActiveState=inactive\nSubState=dead\n\nId=dase7503-full-run.service\nActiveState=inactive\nSubState=dead\n",
+  "firmware_flashed": false,
+  "robot_started": false,
+  "build": "6 ROS packages completed in 36.1 seconds",
+  "validation": "Targeted local regressions and 48-segment static geometry only; no new Gazebo or hardware run"
+}
